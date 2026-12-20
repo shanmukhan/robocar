@@ -1,0 +1,602 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOUNT_W",
+        "expression": "68 mm",
+        "comment": "Faceplate width along X"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "MOUNT_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOUNT_H",
+        "expression": "46 mm",
+        "comment": "Faceplate height along Z"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "MOUNT_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PLATE_T",
+        "expression": "6 mm",
+        "comment": "Faceplate & ear thickness"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PLATE_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_W",
+        "expression": "24 mm",
+        "comment": "Mating side rail width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "EAR_Z0",
+        "expression": "21 mm",
+        "comment": "Top rail ear underside Z (24 - 3)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LOCAL_SHAFT_Z",
+        "expression": "23 mm",
+        "comment": "Motor axis Z above bracket bottom (26 - 3)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PILOT_D",
+        "expression": "14 mm",
+        "comment": "37D gearbox pilot boss clearance bore"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PILOT_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCD_R",
+        "expression": "15.5 mm",
+        "comment": "Pololu 37D regular hexagon bolt circle radius (31 mm PCD)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PCD_R",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 gearbox screw bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_CB_D",
+        "expression": "6.4 mm",
+        "comment": "M3 socket-head recess diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 frame mounting bore"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FaceplateSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-MOUNT_W/2",
+          "ZERO + (0 mm)"
+        ],
+        "p1": [
+          "MOUNT_W/2",
+          "PLATE_T"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FaceplateExt",
+        "distance": "MOUNT_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "MotorMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TopEarsSk",
+        "plane": "XY",
+        "offset": "EAR_Z0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-MOUNT_W/2",
+          "-RAIL_W"
+        ],
+        "p1": [
+          "ZERO + (-21 mm)",
+          "ZERO + (1 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (21 mm)",
+          "-RAIL_W"
+        ],
+        "p1": [
+          "MOUNT_W/2",
+          "ZERO + (1 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TopEarsExt",
+        "distance": "PLATE_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MountRibSk1",
+        "plane": "YZ",
+        "offset": "-23.5 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (0 mm)",
+            "EAR_Z0 + PLATE_T"
+          ],
+          [
+            "ZERO + (-12 mm)",
+            "EAR_Z0 + PLATE_T"
+          ],
+          [
+            "ZERO + (0 mm)",
+            "EAR_Z0 + PLATE_T + 12 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MountRibExt1",
+        "distance": "2.5 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MountRibSk2",
+        "plane": "YZ",
+        "offset": "21 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (0 mm)",
+            "EAR_Z0 + PLATE_T"
+          ],
+          [
+            "ZERO + (-12 mm)",
+            "EAR_Z0 + PLATE_T"
+          ],
+          [
+            "ZERO + (0 mm)",
+            "EAR_Z0 + PLATE_T + 12 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MountRibExt2",
+        "distance": "2.5 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FaceHolesSk",
+        "plane": "XZ",
+        "offset": "-1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "-LOCAL_SHAFT_Z"
+        ],
+        "diameter": "PILOT_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1.0)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.0)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1.0)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.0)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (-0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (-0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22 mm)",
+          "ZERO + (-9 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (22 mm)",
+          "ZERO + (-9 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FaceHolesCut",
+        "distance": "PLATE_T + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "M3CounterboreSk",
+        "plane": "XZ",
+        "offset": "PLATE_T - 2.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1.0)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.0)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1.0)*PCD_R",
+          "-LOCAL_SHAFT_Z - (0.0)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (-0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(0.5)*PCD_R",
+          "-LOCAL_SHAFT_Z - (-0.8660254)*PCD_R"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "M3CounterboreCut",
+        "distance": "3.5 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EarBoltsSk",
+        "plane": "XY",
+        "offset": "EAR_Z0 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-28 mm)",
+          "-RAIL_W/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (28 mm)",
+          "-RAIL_W/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EarBoltsCut",
+        "distance": "PLATE_T + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "MotorMount"
+        ],
+        "material": "Aluminum"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "MotorMount"
+        ],
+        "color": "#64748b",
+        "pbr": {
+          "metallic": 0.72,
+          "roughness": 0.32,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "MotorMount",
+        "point": [
+          0,
+          6,
+          40
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-03",
+          "description": "Rugged 37D Motor L-Bracket (R=15.5 mm 6xM3 Hex PCD, Qty 4)"
+        }
+      }
+    }
+  ]
+}

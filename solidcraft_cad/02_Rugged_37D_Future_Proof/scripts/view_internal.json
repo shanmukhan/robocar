@@ -1,0 +1,20 @@
+{
+  "commands": [
+    {
+      "command": "browser.visibility",
+      "params": {
+        "items": [
+          "ElectronicsTray",
+          "Pi5Mount",
+          "Esp32Mount",
+          "RuggedCameraMount",
+          "LidarMast",
+          "LidarPlate",
+          "SidePanel",
+          "SidePanel (side_panel:2)"
+        ],
+        "visible": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,891 @@
+{
+  "vehicle": "Car 2 \u2014 Rugged 37D 4WD Rover",
+  "native_assembly": "rugged_rover_assembly.scasm",
+  "assembly_bounds_mm": {
+    "min": [
+      -180.0,
+      -161.0,
+      -24.0
+    ],
+    "max": [
+      180.0,
+      161.0,
+      166.0
+    ],
+    "extents": [
+      360.0,
+      322.0,
+      190.0
+    ]
+  },
+  "total_bodies": 36,
+  "total_volume_mm3": 2695542.56,
+  "estimated_mass_g": 6244.77,
+  "static_interference": {
+    "count": 0,
+    "unchecked": [],
+    "pairs_candidate": 54,
+    "pass": true
+  },
+  "kinematics": {
+    "grounded": [
+      0,
+      2
+    ],
+    "joint_count": 35,
+    "motion_links": 2,
+    "conflicts": [],
+    "floating": [],
+    "wheel_360_sweep_clear": true,
+    "pass": true
+  },
+  "stability": {
+    "stable": true,
+    "margin_mm": 114.131
+  },
+  "parametric_rebuild_test": {
+    "tested": "side_rail.scprt RAIL_L = 350 mm",
+    "errors": [],
+    "pass": true
+  },
+  "bom": {
+    "component": 0,
+    "group_by": [
+      "part_number"
+    ],
+    "group_children": false,
+    "levels": "flat",
+    "mass": false,
+    "numbered": false,
+    "rows": [
+      {
+        "bom_type": "normal",
+        "components": [
+          1
+        ],
+        "count": 2,
+        "definition": "side_rail",
+        "description": "Rugged 37D Structural Aluminium Side Rail (330x24x24 mm, Qty 2)",
+        "finish": "",
+        "item": 1,
+        "material": "Aluminum",
+        "part_number": "C2-01",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          5
+        ],
+        "count": 2,
+        "definition": "cross_member",
+        "description": "Rugged 37D Structural Aluminium Cross Member (194x24x24 mm, Qty 2)",
+        "finish": "",
+        "item": 2,
+        "material": "Aluminum",
+        "part_number": "C2-02",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          9
+        ],
+        "count": 4,
+        "definition": "motor_mount",
+        "description": "Rugged 37D Motor L-Bracket (R=15.5 mm 6xM3 Hex PCD, Qty 4)",
+        "finish": "",
+        "item": 3,
+        "material": "Aluminum",
+        "part_number": "C2-03",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          15
+        ],
+        "count": 4,
+        "definition": "motor_37d_envelope",
+        "description": "37D 12V Quadrature Encoder Gearmotor Reference Envelope (Do Not Print)",
+        "finish": "",
+        "item": 4,
+        "material": "Steel",
+        "part_number": "C2-04",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          21
+        ],
+        "count": 4,
+        "definition": "wheel_hub",
+        "description": "Rugged 37D 6 mm True D-Shaft Locking Wheel Hub (Qty 4)",
+        "finish": "",
+        "item": 5,
+        "material": "Aluminum",
+        "part_number": "C2-05",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          27
+        ],
+        "count": 4,
+        "definition": "wheel",
+        "description": "Rugged 37D 100x32 mm 18-Lug Off-Road Wheel (Qty 4)",
+        "finish": "",
+        "item": 6,
+        "material": "TPU_RUBBER",
+        "part_number": "C2-06",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          33
+        ],
+        "count": 1,
+        "definition": "battery_tray",
+        "description": "Rugged 37D Low-CoG Central Battery Tray (200x80 mm Cavity)",
+        "finish": "",
+        "item": 7,
+        "material": "PETG_ASA",
+        "part_number": "C2-08",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          36
+        ],
+        "count": 4,
+        "definition": "deck_standoff",
+        "description": "Rugged 37D 60 mm Structural Deck Standoff Pillar (Qty 4)",
+        "finish": "",
+        "item": 8,
+        "material": "Aluminum",
+        "part_number": "C2-09",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          42
+        ],
+        "count": 1,
+        "definition": "electronics_tray",
+        "description": "Rugged 37D Upper Electronics & Compute Deck (220x180x6 mm)",
+        "finish": "",
+        "item": 9,
+        "material": "PETG_ASA (linked 1)",
+        "part_number": "C2-10",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          45
+        ],
+        "count": 1,
+        "definition": "pi5_mount",
+        "description": "Raspberry Pi 5 Carrier with True 49x58 mm M2.5 Risers & Through-Vent",
+        "finish": "",
+        "item": 10,
+        "material": "PETG_ASA (linked 2)",
+        "part_number": "C2-11",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          48
+        ],
+        "count": 1,
+        "definition": "esp32_mount",
+        "description": "Rugged 37D ESP32-S3 Real-Time Controller Carrier",
+        "finish": "",
+        "item": 11,
+        "material": "PETG_ASA (linked 3)",
+        "part_number": "C2-12",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          51
+        ],
+        "count": 1,
+        "definition": "camera_mount",
+        "description": "Rugged 37D Forward Deck Camera Bracket",
+        "finish": "",
+        "item": 12,
+        "material": "PETG_ASA (linked 4)",
+        "part_number": "C2-13",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          54
+        ],
+        "count": 1,
+        "definition": "tof_bracket",
+        "description": "Rugged 37D Forward 3-Sensor ToF Bumper Bracket",
+        "finish": "",
+        "item": 13,
+        "material": "PETG_ASA (linked 5)",
+        "part_number": "C2-14",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          57
+        ],
+        "count": 1,
+        "definition": "lidar_mast",
+        "description": "Rugged 37D Support-Free 70 mm LiDAR Mast with Through Cable Conduit",
+        "finish": "",
+        "item": 14,
+        "material": "PETG_ASA (linked 6)",
+        "part_number": "C2-15",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          60
+        ],
+        "count": 1,
+        "definition": "lidar_plate",
+        "description": "Rugged 37D Modular 360-Deg LiDAR Top Deck Plate (110x110x6 mm)",
+        "finish": "",
+        "item": 15,
+        "material": "PETG_ASA (linked 7)",
+        "part_number": "C2-16",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          63
+        ],
+        "count": 2,
+        "definition": "bumper",
+        "description": "Rugged 37D Front/Rear Impact Bumper with Sensor Mounts (Qty 2)",
+        "finish": "",
+        "item": 16,
+        "material": "TPU_95A",
+        "part_number": "C2-17",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          67
+        ],
+        "count": 2,
+        "definition": "side_panel",
+        "description": "Rugged 37D Vented Center-Bay Side Body Panel (Qty 2)",
+        "finish": "",
+        "item": 17,
+        "material": "PETG_ASA (linked 8)",
+        "part_number": "C2-18",
+        "properties": {},
+        "revision": ""
+      }
+    ],
+    "show_purchased_contents": false,
+    "show_suppressed_parts": false,
+    "total_occurrences": 36
+  },
+  "parts": [
+    {
+      "part": "side_rail",
+      "scprt": "parts/side_rail.scprt",
+      "step": "exports/step/side_rail.step",
+      "stl": "exports/stl/side_rail.stl",
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 8,
+      "bbox_min_mm": [
+        -165.0,
+        -12.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        165.0,
+        12.0,
+        24.0
+      ],
+      "extents_mm": [
+        330.0,
+        24.0,
+        24.0
+      ],
+      "volume_mm3": 158393.142,
+      "area_mm2": 36925.422,
+      "faces": 32,
+      "edges": 90,
+      "closed": true,
+      "print_face": "F2:cap:low:ef202c435c16a645a2c001859ad423c971166b9e0adb14069a505f795e09373d"
+    },
+    {
+      "part": "cross_member",
+      "scprt": "parts/cross_member.scprt",
+      "step": "exports/step/cross_member.step",
+      "stl": "exports/stl/cross_member.stl",
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 6,
+      "bbox_min_mm": [
+        -97.0,
+        -12.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        97.0,
+        12.0,
+        24.0
+      ],
+      "extents_mm": [
+        194.0,
+        24.0,
+        24.0
+      ],
+      "volume_mm3": 108255.604,
+      "area_mm2": 22570.205,
+      "faces": 25,
+      "edges": 57,
+      "closed": true,
+      "print_face": "F2:cap:low:85a98096dd8501cb9f15e35e36d535460e926fef927570139e18b2b170383dd1"
+    },
+    {
+      "part": "motor_mount",
+      "scprt": "parts/motor_mount.scprt",
+      "step": "exports/step/motor_mount.step",
+      "stl": "exports/stl/motor_mount.stl",
+      "sketch_count": 7,
+      "all_sketches_dof_zero": true,
+      "feature_count": 14,
+      "parameter_count": 11,
+      "bbox_min_mm": [
+        -34.0,
+        -24.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        34.0,
+        6.0,
+        46.0
+      ],
+      "extents_mm": [
+        68.0,
+        30.0,
+        46.0
+      ],
+      "volume_mm3": 20910.232,
+      "area_mm2": 10283.932,
+      "faces": 41,
+      "edges": 99,
+      "closed": true,
+      "print_face": "F2:side:l3"
+    },
+    {
+      "part": "motor_37d_envelope",
+      "scprt": "parts/motor_37d_envelope.scprt",
+      "step": "exports/step/motor_37d_envelope.step",
+      "stl": null,
+      "sketch_count": 6,
+      "all_sketches_dof_zero": true,
+      "feature_count": 12,
+      "parameter_count": 10,
+      "bbox_min_mm": [
+        -18.5,
+        -18.5,
+        -73.0
+      ],
+      "bbox_max_mm": [
+        18.5,
+        18.5,
+        20.0
+      ],
+      "extents_mm": [
+        37.0,
+        37.0,
+        93.0
+      ],
+      "volume_mm3": 73051.636,
+      "area_mm2": 10779.08,
+      "faces": 12,
+      "edges": 18,
+      "closed": true,
+      "print_face": null
+    },
+    {
+      "part": "wheel_hub",
+      "scprt": "parts/wheel_hub.scprt",
+      "step": "exports/step/wheel_hub.step",
+      "stl": "exports/stl/wheel_hub.stl",
+      "sketch_count": 8,
+      "all_sketches_dof_zero": true,
+      "feature_count": 18,
+      "parameter_count": 11,
+      "bbox_min_mm": [
+        -21.0,
+        -21.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        21.0,
+        21.0,
+        15.0
+      ],
+      "extents_mm": [
+        42.0,
+        42.0,
+        15.0
+      ],
+      "volume_mm3": 13524.151,
+      "area_mm2": 5541.96,
+      "faces": 49,
+      "edges": 130,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "wheel",
+      "scprt": "parts/wheel.scprt",
+      "step": "exports/step/wheel.step",
+      "stl": "exports/stl/wheel.stl",
+      "sketch_count": 7,
+      "all_sketches_dof_zero": true,
+      "feature_count": 17,
+      "parameter_count": 14,
+      "bbox_min_mm": [
+        -50.0,
+        -50.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        50.0,
+        50.0,
+        32.0
+      ],
+      "extents_mm": [
+        100.0,
+        100.0,
+        32.0
+      ],
+      "volume_mm3": 205674.871,
+      "area_mm2": 37320.545,
+      "faces": 97,
+      "edges": 273,
+      "closed": true,
+      "print_face": "F2:cap:high:8076742905b38d53ed4f29ec2f780edd48440dc59894b2ed31d515efff7b6d12"
+    },
+    {
+      "part": "wheel_bearing_block",
+      "scprt": "parts/wheel_bearing_block.scprt",
+      "step": "exports/step/wheel_bearing_block.step",
+      "stl": "exports/stl/wheel_bearing_block.stl",
+      "sketch_count": 2,
+      "all_sketches_dof_zero": true,
+      "feature_count": 4,
+      "parameter_count": 7,
+      "bbox_min_mm": [
+        -24.0,
+        -24.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        24.0,
+        24.0,
+        10.0
+      ],
+      "extents_mm": [
+        48.0,
+        48.0,
+        10.0
+      ],
+      "volume_mm3": 19752.053,
+      "area_mm2": 7026.722,
+      "faces": 17,
+      "edges": 42,
+      "closed": true,
+      "print_face": "F2:cap:low:ca2c103e7d868f12906012ae6cf53317a8d730083301df7854c2463555299063"
+    },
+    {
+      "part": "battery_tray",
+      "scprt": "parts/battery_tray.scprt",
+      "step": "exports/step/battery_tray.step",
+      "stl": "exports/stl/battery_tray.stl",
+      "sketch_count": 5,
+      "all_sketches_dof_zero": true,
+      "feature_count": 10,
+      "parameter_count": 8,
+      "bbox_min_mm": [
+        -104.0,
+        -61.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        104.0,
+        61.0,
+        20.0
+      ],
+      "extents_mm": [
+        208.0,
+        122.0,
+        20.0
+      ],
+      "volume_mm3": 110368.276,
+      "area_mm2": 58765.826,
+      "faces": 58,
+      "edges": 168,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "deck_standoff",
+      "scprt": "parts/deck_standoff.scprt",
+      "step": "exports/step/deck_standoff.step",
+      "stl": "exports/stl/deck_standoff.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 3,
+      "bbox_min_mm": [
+        -7.0,
+        -7.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        7.0,
+        7.0,
+        60.0
+      ],
+      "extents_mm": [
+        14.0,
+        14.0,
+        60.0
+      ],
+      "volume_mm3": 8323.964,
+      "area_mm2": 3745.784,
+      "faces": 4,
+      "edges": 6,
+      "closed": true,
+      "print_face": "F2:cap:low:8076742905b38d53ed4f29ec2f780edd48440dc59894b2ed31d515efff7b6d12"
+    },
+    {
+      "part": "electronics_tray",
+      "scprt": "parts/electronics_tray.scprt",
+      "step": "exports/step/electronics_tray.step",
+      "stl": "exports/stl/electronics_tray.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -110.0,
+        -90.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        110.0,
+        90.0,
+        6.0
+      ],
+      "extents_mm": [
+        220.0,
+        180.0,
+        6.0
+      ],
+      "volume_mm3": 229469.767,
+      "area_mm2": 84643.338,
+      "faces": 51,
+      "edges": 147,
+      "closed": true,
+      "print_face": "F2:cap:low:60d18382804fd8519e1831856218b2b6b85073acf7f7a8cc55ea780ca8efdf72"
+    },
+    {
+      "part": "pi5_mount",
+      "scprt": "parts/pi5_mount.scprt",
+      "step": "exports/step/pi5_mount.step",
+      "stl": "exports/stl/pi5_mount.stl",
+      "sketch_count": 2,
+      "all_sketches_dof_zero": true,
+      "feature_count": 4,
+      "parameter_count": 8,
+      "bbox_min_mm": [
+        -35.0,
+        -45.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        35.0,
+        45.0,
+        9.0
+      ],
+      "extents_mm": [
+        70.0,
+        90.0,
+        9.0
+      ],
+      "volume_mm3": 22864.257,
+      "area_mm2": 12241.02,
+      "faces": 30,
+      "edges": 72,
+      "closed": true,
+      "print_face": "F2:cap:low:c230964b1aee926c38b5760bbdde1c43627d2d220ae3f9d7b1b57e35173bbbf3"
+    },
+    {
+      "part": "esp32_mount",
+      "scprt": "parts/esp32_mount.scprt",
+      "step": "exports/step/esp32_mount.step",
+      "stl": "exports/stl/esp32_mount.stl",
+      "sketch_count": 2,
+      "all_sketches_dof_zero": true,
+      "feature_count": 4,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -21.0,
+        -32.5,
+        0.0
+      ],
+      "bbox_max_mm": [
+        21.0,
+        32.5,
+        8.0
+      ],
+      "extents_mm": [
+        42.0,
+        65.0,
+        8.0
+      ],
+      "volume_mm3": 11159.035,
+      "area_mm2": 6703.384,
+      "faces": 34,
+      "edges": 84,
+      "closed": true,
+      "print_face": "F2:cap:low:cdd72c979368bb4a8743aca5831f47259bbd222f2b05dda3a242db5e49d1bb5f"
+    },
+    {
+      "part": "camera_mount",
+      "scprt": "parts/camera_mount.scprt",
+      "step": "exports/step/camera_mount.step",
+      "stl": "exports/stl/camera_mount.stl",
+      "sketch_count": 5,
+      "all_sketches_dof_zero": true,
+      "feature_count": 10,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -12.0,
+        -28.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        12.0,
+        28.0,
+        38.0
+      ],
+      "extents_mm": [
+        24.0,
+        56.0,
+        38.0
+      ],
+      "volume_mm3": 13255.102,
+      "area_mm2": 7739.214,
+      "faces": 30,
+      "edges": 84,
+      "closed": true,
+      "print_face": "F2:side:l4"
+    },
+    {
+      "part": "tof_bracket",
+      "scprt": "parts/tof_bracket.scprt",
+      "step": "exports/step/tof_bracket.step",
+      "stl": "exports/stl/tof_bracket.stl",
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 7,
+      "bbox_min_mm": [
+        -7.0,
+        -70.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        7.0,
+        70.0,
+        26.0
+      ],
+      "extents_mm": [
+        14.0,
+        140.0,
+        26.0
+      ],
+      "volume_mm3": 23040.249,
+      "area_mm2": 12083.766,
+      "faces": 43,
+      "edges": 129,
+      "closed": true,
+      "print_face": "F2:side:l4"
+    },
+    {
+      "part": "lidar_mast",
+      "scprt": "parts/lidar_mast.scprt",
+      "step": "exports/step/lidar_mast.step",
+      "stl": "exports/stl/lidar_mast.stl",
+      "sketch_count": 6,
+      "all_sketches_dof_zero": true,
+      "feature_count": 11,
+      "parameter_count": 7,
+      "bbox_min_mm": [
+        -27.0,
+        -27.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        27.0,
+        27.0,
+        70.0
+      ],
+      "extents_mm": [
+        54.0,
+        54.0,
+        70.0
+      ],
+      "volume_mm3": 105243.892,
+      "area_mm2": 22408.713,
+      "faces": 44,
+      "edges": 107,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "lidar_plate",
+      "scprt": "parts/lidar_plate.scprt",
+      "step": "exports/step/lidar_plate.step",
+      "stl": "exports/stl/lidar_plate.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -55.0,
+        -55.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        55.0,
+        55.0,
+        6.0
+      ],
+      "extents_mm": [
+        110.0,
+        110.0,
+        6.0
+      ],
+      "volume_mm3": 68900.071,
+      "area_mm2": 27220.743,
+      "faces": 31,
+      "edges": 87,
+      "closed": true,
+      "print_face": "F2:cap:low:fbf06a06c48f79b93204f8efb168f5dc834fedf720b680ba45d46123241c8b61"
+    },
+    {
+      "part": "bumper",
+      "scprt": "parts/bumper.scprt",
+      "step": "exports/step/bumper.step",
+      "stl": "exports/stl/bumper.stl",
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 7,
+      "bbox_min_mm": [
+        -15.0,
+        -121.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        14.0,
+        121.0,
+        30.0
+      ],
+      "extents_mm": [
+        29.0,
+        242.0,
+        30.0
+      ],
+      "volume_mm3": 111279.757,
+      "area_mm2": 25145.694,
+      "faces": 26,
+      "edges": 72,
+      "closed": true,
+      "print_face": "F2:top"
+    },
+    {
+      "part": "side_panel",
+      "scprt": "parts/side_panel.scprt",
+      "step": "exports/step/side_panel.step",
+      "stl": "exports/stl/side_panel.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -57.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        57.0,
+        4.0,
+        80.0
+      ],
+      "extents_mm": [
+        114.0,
+        4.0,
+        80.0
+      ],
+      "volume_mm3": 34722.747,
+      "area_mm2": 19582.754,
+      "faces": 24,
+      "edges": 66,
+      "closed": true,
+      "print_face": "F2:cap:low:987e025b0cfa7fce8c57d24d061b8dd095f9825fc1762c6a4a0c08490dbba149"
+    }
+  ],
+  "renders": [
+    "01_isometric.png",
+    "02_front.png",
+    "03_rear.png",
+    "04_left.png",
+    "05_right.png",
+    "06_top.png",
+    "07_exploded.png",
+    "08_internal_components.png"
+  ]
+}

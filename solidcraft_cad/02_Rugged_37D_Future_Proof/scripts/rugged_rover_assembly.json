@@ -1,0 +1,1171 @@
+{
+  "commands": [
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/side_rail.scprt",
+        "translate": [
+          0.0,
+          -109.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/side_rail.scprt",
+        "reuse": true,
+        "translate": [
+          0.0,
+          109.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/cross_member.scprt",
+        "matrix": [
+          0.0,
+          -1.0,
+          0,
+          -66.0,
+          1.0,
+          0.0,
+          0,
+          0.0,
+          0,
+          0,
+          1,
+          0.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/cross_member.scprt",
+        "reuse": true,
+        "matrix": [
+          0.0,
+          -1.0,
+          0,
+          66.0,
+          1.0,
+          0.0,
+          0,
+          0.0,
+          0,
+          0,
+          1,
+          0.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_mount.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          -115.0,
+          0.0,
+          -1.0,
+          0,
+          -121.0,
+          0,
+          0,
+          1,
+          3.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_mount.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          115.0,
+          0.0,
+          -1.0,
+          0,
+          -121.0,
+          0,
+          0,
+          1,
+          3.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_mount.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          -115.0,
+          0.0,
+          1.0,
+          0,
+          121.0,
+          0,
+          0,
+          1,
+          3.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_mount.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          115.0,
+          0.0,
+          1.0,
+          0,
+          121.0,
+          0,
+          0,
+          1,
+          3.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_37d_envelope.scprt",
+        "reuse": false,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          -1.0,
+          -121.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_37d_envelope.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          -1.0,
+          -121.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_37d_envelope.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          1.0,
+          121.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/motor_37d_envelope.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          1.0,
+          121.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel_hub.scprt",
+        "reuse": false,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          -1.0,
+          -129.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          -1.0,
+          -129.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          1.0,
+          129.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          1.0,
+          129.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel.scprt",
+        "reuse": false,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          -1.0,
+          -129.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          -1.0,
+          -129.0,
+          0,
+          1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -115.0,
+          0,
+          0.0,
+          1.0,
+          129.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/wheel.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          115.0,
+          0,
+          0.0,
+          1.0,
+          129.0,
+          0,
+          -1.0,
+          0.0,
+          26.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/battery_tray.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/deck_standoff.scprt",
+        "reuse": false,
+        "translate": [
+          -66.0,
+          -78.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          -66.0,
+          78.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          66.0,
+          -78.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          66.0,
+          78.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/electronics_tray.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          84.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/pi5_mount.scprt",
+        "translate": [
+          70.0,
+          0.0,
+          90.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/esp32_mount.scprt",
+        "translate": [
+          -56.0,
+          0.0,
+          90.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/camera_mount.scprt",
+        "translate": [
+          -98.0,
+          0.0,
+          90.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/tof_bracket.scprt",
+        "translate": [
+          -172.5,
+          0.0,
+          30.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/lidar_mast.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          90.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/lidar_plate.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          160.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/bumper.scprt",
+        "translate": [
+          -165.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/bumper.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          165.0,
+          0.0,
+          -1.0,
+          0,
+          0.0,
+          0,
+          0,
+          1,
+          0.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/side_panel.scprt",
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          0.0,
+          0.0,
+          -1.0,
+          0,
+          -121.0,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof/parts/side_panel.scprt",
+        "reuse": true,
+        "translate": [
+          0.0,
+          121.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "occurrence.ground",
+      "params": {
+        "occurrence": "side_rail:1",
+        "grounded": true
+      }
+    },
+    {
+      "command": "joint.rigid_group",
+      "params": {
+        "occurrences": [
+          "side_rail:1",
+          "side_rail:2",
+          "cross_member:1",
+          "cross_member:2",
+          "motor_mount:1",
+          "motor_mount:2",
+          "motor_mount:3",
+          "motor_mount:4",
+          "motor_37d_envelope:1",
+          "motor_37d_envelope:2",
+          "motor_37d_envelope:3",
+          "motor_37d_envelope:4",
+          "battery_tray:1",
+          "deck_standoff:1",
+          "deck_standoff:2",
+          "deck_standoff:3",
+          "deck_standoff:4",
+          "electronics_tray:1",
+          "pi5_mount:1",
+          "esp32_mount:1",
+          "camera_mount:1",
+          "tof_bracket:1",
+          "lidar_mast:1",
+          "lidar_plate:1",
+          "bumper:1",
+          "bumper:2",
+          "side_panel:1",
+          "side_panel:2"
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle37D_FL",
+        "a": "motor_37d_envelope:1",
+        "b": "wheel_hub:1",
+        "at": {
+          "occurrence": "motor_37d_envelope:1",
+          "point": [
+            -115.0,
+            -129.0,
+            26.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts37D_FL",
+        "a": "wheel_hub:1",
+        "b": "wheel:1"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle37D_RL",
+        "a": "motor_37d_envelope:2",
+        "b": "wheel_hub:2",
+        "at": {
+          "occurrence": "motor_37d_envelope:2",
+          "point": [
+            115.0,
+            -129.0,
+            26.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts37D_RL",
+        "a": "wheel_hub:2",
+        "b": "wheel:2"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle37D_FR",
+        "a": "motor_37d_envelope:3",
+        "b": "wheel_hub:3",
+        "at": {
+          "occurrence": "motor_37d_envelope:3",
+          "point": [
+            -115.0,
+            129.0,
+            26.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts37D_FR",
+        "a": "wheel_hub:3",
+        "b": "wheel:3"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle37D_RR",
+        "a": "motor_37d_envelope:4",
+        "b": "wheel_hub:4",
+        "at": {
+          "occurrence": "motor_37d_envelope:4",
+          "point": [
+            115.0,
+            129.0,
+            26.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts37D_RR",
+        "a": "wheel_hub:4",
+        "b": "wheel:4"
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle37D_FL",
+        "b": "Axle37D_RL",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle37D_FR",
+        "b": "Axle37D_RR",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "explode.create",
+      "params": {
+        "name": "Exploded Assembly",
+        "moves": [
+          {
+            "occurrence": "side_rail:1",
+            "translate": [
+              0,
+              -18,
+              -22
+            ]
+          },
+          {
+            "occurrence": "side_rail:2",
+            "translate": [
+              0,
+              18,
+              -22
+            ]
+          },
+          {
+            "occurrence": "cross_member:1",
+            "translate": [
+              -16,
+              0,
+              -22
+            ]
+          },
+          {
+            "occurrence": "cross_member:2",
+            "translate": [
+              16,
+              0,
+              -22
+            ]
+          },
+          {
+            "occurrence": "motor_37d_envelope:1",
+            "translate": [
+              -16,
+              -10,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_37d_envelope:2",
+            "translate": [
+              16,
+              -10,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_37d_envelope:3",
+            "translate": [
+              -16,
+              10,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_37d_envelope:4",
+            "translate": [
+              16,
+              10,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_mount:1",
+            "translate": [
+              -16,
+              -36,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_mount:2",
+            "translate": [
+              16,
+              -36,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_mount:3",
+            "translate": [
+              -16,
+              36,
+              0
+            ]
+          },
+          {
+            "occurrence": "motor_mount:4",
+            "translate": [
+              16,
+              36,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:1",
+            "translate": [
+              -16,
+              -66,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:2",
+            "translate": [
+              16,
+              -66,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:3",
+            "translate": [
+              -16,
+              66,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:4",
+            "translate": [
+              16,
+              66,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel:1",
+            "translate": [
+              -16,
+              -102,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel:2",
+            "translate": [
+              16,
+              -102,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel:3",
+            "translate": [
+              -16,
+              102,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel:4",
+            "translate": [
+              16,
+              102,
+              0
+            ]
+          },
+          {
+            "occurrence": "battery_tray:1",
+            "translate": [
+              0,
+              0,
+              18
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:1",
+            "translate": [
+              -14,
+              -14,
+              34
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:2",
+            "translate": [
+              -14,
+              14,
+              34
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:3",
+            "translate": [
+              14,
+              -14,
+              34
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:4",
+            "translate": [
+              14,
+              14,
+              34
+            ]
+          },
+          {
+            "occurrence": "electronics_tray:1",
+            "translate": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "occurrence": "pi5_mount:1",
+            "translate": [
+              24,
+              0,
+              102
+            ]
+          },
+          {
+            "occurrence": "esp32_mount:1",
+            "translate": [
+              -16,
+              0,
+              102
+            ]
+          },
+          {
+            "occurrence": "camera_mount:1",
+            "translate": [
+              -36,
+              0,
+              106
+            ]
+          },
+          {
+            "occurrence": "tof_bracket:1",
+            "translate": [
+              -64,
+              0,
+              22
+            ]
+          },
+          {
+            "occurrence": "lidar_mast:1",
+            "translate": [
+              0,
+              0,
+              104
+            ]
+          },
+          {
+            "occurrence": "lidar_plate:1",
+            "translate": [
+              0,
+              0,
+              156
+            ]
+          },
+          {
+            "occurrence": "bumper:1",
+            "translate": [
+              -68,
+              0,
+              0
+            ]
+          },
+          {
+            "occurrence": "bumper:2",
+            "translate": [
+              68,
+              0,
+              0
+            ]
+          },
+          {
+            "occurrence": "side_panel:1",
+            "translate": [
+              0,
+              -78,
+              12
+            ]
+          },
+          {
+            "occurrence": "side_panel:2",
+            "translate": [
+              0,
+              78,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-ASM-001",
+          "description": "Rugged 37D 4WD Rover \u2014 Complete Constrained SolidCraft Assembly"
+        }
+      }
+    }
+  ]
+}

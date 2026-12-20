@@ -1,0 +1,138 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_D",
+        "expression": "8 mm",
+        "comment": "Standoff outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "STAND_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_H",
+        "expression": "34 mm",
+        "comment": "Standoff height (DECK_Z - BASE_T)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "STAND_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 axial through-bore"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "StandoffRingSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "STAND_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "StandoffExt",
+        "distance": "STAND_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Standoff"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Standoff"
+        ],
+        "material": "Nylon"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Standoff"
+        ],
+        "color": "#a16207",
+        "pbr": {
+          "metallic": 0.2,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Standoff",
+        "point": [
+          2.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-07",
+          "description": "Cute N20 34 mm Upper Deck Standoff Spacer (Qty 4)"
+        }
+      }
+    }
+  ]
+}

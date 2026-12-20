@@ -1,0 +1,357 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PLATE_W",
+        "expression": "110 mm",
+        "comment": "LiDAR top deck width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PLATE_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PLATE_T",
+        "expression": "6 mm",
+        "comment": "LiDAR plate thickness"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PLATE_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CABLE_D",
+        "expression": "22 mm",
+        "comment": "Central cable exit diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MAST_BOLT",
+        "expression": "21 mm",
+        "comment": "Mast M3 hole half-pitch"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#475569",
+        "pbr": {
+          "metallic": 0.22,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LidarPlateSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-PLATE_W/2",
+          "-PLATE_W/2"
+        ],
+        "p1": [
+          "PLATE_W/2",
+          "PLATE_W/2"
+        ],
+        "radius": "ZERO + (8 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "CABLE_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*MAST_BOLT",
+          "(-1)*MAST_BOLT"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*MAST_BOLT",
+          "(1)*MAST_BOLT"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*MAST_BOLT",
+          "(-1)*MAST_BOLT"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*MAST_BOLT",
+          "(1)*MAST_BOLT"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (-40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (-20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-20 mm)",
+          "ZERO + (-40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-20 mm)",
+          "ZERO + (40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (-40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (20 mm)",
+          "ZERO + (-40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (20 mm)",
+          "ZERO + (40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "ZERO + (-40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "ZERO + (-20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "ZERO + (20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "ZERO + (40 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LidarPlateExt",
+        "distance": "PLATE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "LidarPlate"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "LidarPlate"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "LidarPlate",
+        "point": [
+          30,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-16",
+          "description": "Rugged 37D Modular 360-Deg LiDAR Top Deck Plate (110x110x6 mm)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_W",
+        "expression": "54 mm",
+        "comment": "Top & bottom mounting flange width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FLANGE_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COL_W",
+        "expression": "38 mm",
+        "comment": "Central column width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "COL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MAST_H",
+        "expression": "70 mm",
+        "comment": "Total LiDAR mast height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "MAST_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_T",
+        "expression": "5 mm",
+        "comment": "Flange thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BORE_D",
+        "expression": "16 mm",
+        "comment": "Full-height central cable conduit diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BORE_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_XY",
+        "expression": "21 mm",
+        "comment": "Flange M3 bolt half-pitch"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#475569",
+        "pbr": {
+          "metallic": 0.18,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastBotFlangeSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-FLANGE_W/2",
+          "-FLANGE_W/2"
+        ],
+        "p1": [
+          "FLANGE_W/2",
+          "FLANGE_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BORE_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_XY",
+          "(-1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_XY",
+          "(1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_XY",
+          "(-1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_XY",
+          "(1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MastBotFlangeExt",
+        "distance": "FLANGE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "LidarMast"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastColSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-COL_W/2",
+          "-COL_W/2"
+        ],
+        "p1": [
+          "COL_W/2",
+          "COL_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BORE_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MastColExt",
+        "distance": "MAST_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastLoftBotSk",
+        "plane": "XY",
+        "offset": "MAST_H - 13 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-COL_W/2",
+          "-COL_W/2"
+        ],
+        "p1": [
+          "COL_W/2",
+          "COL_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastLoftTopSk",
+        "plane": "XY",
+        "offset": "MAST_H - FLANGE_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-FLANGE_W/2",
+          "-FLANGE_W/2"
+        ],
+        "p1": [
+          "FLANGE_W/2",
+          "FLANGE_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "name": "MastTopChamfer",
+        "sections": [
+          {
+            "sketch": "MastLoftBotSk"
+          },
+          {
+            "sketch": "MastLoftTopSk"
+          }
+        ],
+        "operation": "join"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastTopFlangeSk",
+        "plane": "XY",
+        "offset": "MAST_H - FLANGE_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-FLANGE_W/2",
+          "-FLANGE_W/2"
+        ],
+        "p1": [
+          "FLANGE_W/2",
+          "FLANGE_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MastTopFlangeExt",
+        "distance": "FLANGE_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MastTopHolesSk",
+        "plane": "XY",
+        "offset": "MAST_H"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BORE_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_XY",
+          "(-1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_XY",
+          "(1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_XY",
+          "(-1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_XY",
+          "(1)*BOLT_XY"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MastTopHolesCut",
+        "distance": "15 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "LidarMast"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "LidarMast",
+        "point": [
+          15,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-15",
+          "description": "Rugged 37D Support-Free 70 mm LiDAR Mast with Through Cable Conduit"
+        }
+      }
+    }
+  ]
+}

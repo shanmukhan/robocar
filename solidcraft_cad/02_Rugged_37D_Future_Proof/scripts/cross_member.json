@@ -1,0 +1,309 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CROSS_L",
+        "expression": "194 mm",
+        "comment": "Flush rail-to-rail span"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CROSS_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CROSS_W",
+        "expression": "24 mm",
+        "comment": "Crossmember width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CROSS_H",
+        "expression": "24 mm",
+        "comment": "Crossmember height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_Y",
+        "expression": "54 mm",
+        "comment": "Battery tray external tab offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_Y",
+        "expression": "78 mm",
+        "comment": "Upper deck standoff offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 clearance / tap pilot bore"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CrossPlanSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CROSS_L/2",
+          "-CROSS_W/2"
+        ],
+        "p1": [
+          "CROSS_L/2",
+          "CROSS_W/2"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-STAND_Y",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-BATT_Y",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-20 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (20 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "BATT_Y",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "STAND_Y",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CrossBaseExt",
+        "distance": "CROSS_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "CrossMember"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EndBoresNegSk",
+        "plane": "YZ",
+        "offset": "-CROSS_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-6 mm)",
+          "CROSS_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (6 mm)",
+          "CROSS_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EndBoresNegCut",
+        "distance": "15 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EndBoresPosSk",
+        "plane": "YZ",
+        "offset": "CROSS_L/2 - 14 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-6 mm)",
+          "CROSS_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (6 mm)",
+          "CROSS_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EndBoresPosCut",
+        "distance": "15 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "CrossMember"
+        ],
+        "material": "Aluminum"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "CrossMember"
+        ],
+        "color": "#94a3b8",
+        "pbr": {
+          "metallic": 0.8,
+          "roughness": 0.3,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "CrossMember",
+        "point": [
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-02",
+          "description": "Rugged 37D Structural Aluminium Cross Member (194x24x24 mm, Qty 2)"
+        }
+      }
+    }
+  ]
+}

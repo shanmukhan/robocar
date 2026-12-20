@@ -1,0 +1,355 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DECK_L",
+        "expression": "120 mm",
+        "comment": "Upper electronics deck length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "DECK_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DECK_W",
+        "expression": "98 mm",
+        "comment": "Widened upper deck width (zero USB-C overhang)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "DECK_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DECK_T",
+        "expression": "3 mm",
+        "comment": "Upper deck thickness"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "DECK_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CORNER_R",
+        "expression": "5 mm",
+        "comment": "Deck corner fillet radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance hole diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M25_D",
+        "expression": "2.9 mm",
+        "comment": "M2.5 clearance hole for optional Pi Zero 2 W expansion"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#facc15",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "DeckProfileSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-DECK_L/2",
+          "-DECK_W/2"
+        ],
+        "p1": [
+          "DECK_L/2",
+          "DECK_W/2"
+        ],
+        "radius": "CORNER_R"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-28 mm) - (14 mm)/2)",
+          "ZERO + ((0 mm) - (24 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-28 mm) + (14 mm)/2)",
+          "ZERO + ((0 mm) + (24 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-50 mm)",
+          "ZERO + (-14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-50 mm)",
+          "ZERO + (14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (50 mm)",
+          "ZERO + (-14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (50 mm)",
+          "ZERO + (14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-7 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-7 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (39 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (39 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (27 mm)",
+          "ZERO + (-28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (27 mm)",
+          "ZERO + (28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (51 mm)",
+          "ZERO + (-28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (51 mm)",
+          "ZERO + (28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22 mm)",
+          "ZERO + (-43.5 mm)"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22 mm)",
+          "ZERO + (-20.5 mm)"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (36 mm)",
+          "ZERO + (-43.5 mm)"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (36 mm)",
+          "ZERO + (-20.5 mm)"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "DeckExt",
+        "distance": "DECK_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "TopDeck"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "TopDeck"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "TopDeck",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-08",
+          "description": "Cute N20 Upper Electronics & Expansion Deck (120x98x3 mm)"
+        }
+      }
+    }
+  ]
+}

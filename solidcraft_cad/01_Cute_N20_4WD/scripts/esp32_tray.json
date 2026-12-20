@@ -1,0 +1,205 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TRAY_L",
+        "expression": "58 mm",
+        "comment": "ESP32 carrier length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "TRAY_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TRAY_W",
+        "expression": "32 mm",
+        "comment": "ESP32 carrier width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "TRAY_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TRAY_T",
+        "expression": "3 mm",
+        "comment": "Carrier plate thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#f97316",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EspTraySk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-TRAY_L/2",
+          "-TRAY_W/2"
+        ],
+        "p1": [
+          "TRAY_L/2",
+          "TRAY_W/2"
+        ],
+        "radius": "ZERO + (4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-23 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-23 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (23 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (23 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (18 mm)/2)",
+          "ZERO + ((-12 mm) - (2.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (18 mm)/2)",
+          "ZERO + ((-12 mm) + (2.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (18 mm)/2)",
+          "ZERO + ((12 mm) - (2.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (18 mm)/2)",
+          "ZERO + ((12 mm) + (2.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EspTrayExt",
+        "distance": "TRAY_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Esp32Tray"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Esp32Tray"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Esp32Tray",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-09",
+          "description": "Cute N20 ESP32-S3 Generic Controller Carrier"
+        }
+      }
+    }
+  ]
+}

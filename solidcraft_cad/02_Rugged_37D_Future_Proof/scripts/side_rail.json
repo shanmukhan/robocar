@@ -1,0 +1,436 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_L",
+        "expression": "330 mm",
+        "comment": "Longitudinal aluminium rail length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RAIL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_W",
+        "expression": "24 mm",
+        "comment": "Rail profile width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RAIL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_H",
+        "expression": "24 mm",
+        "comment": "Rail profile height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RAIL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEEL_X",
+        "expression": "115 mm",
+        "comment": "Front/rear axle X offset (wheelbase = 230 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WHEEL_X",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_Z",
+        "expression": "26 mm",
+        "comment": "Motor shaft height above rail underside"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "POCKET_D",
+        "expression": "39 mm",
+        "comment": "37D motor semicircular clearance pocket diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CROSS_X",
+        "expression": "66 mm",
+        "comment": "Crossmember X center offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 clearance bore"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RailPlanSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-RAIL_L/2",
+          "-RAIL_W/2"
+        ],
+        "p1": [
+          "RAIL_L/2",
+          "RAIL_W/2"
+        ],
+        "radius": "ZERO + (3 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (-28 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (28 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(RAIL_L/2 - 7 mm)",
+          "ZERO + (-6 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(RAIL_L/2 - 7 mm)",
+          "ZERO + (6 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (-28 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (28 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(RAIL_L/2 - 7 mm)",
+          "ZERO + (-6 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(RAIL_L/2 - 7 mm)",
+          "ZERO + (6 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailBaseExt",
+        "distance": "RAIL_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "SideRail"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MotorPocketsSk",
+        "plane": "XZ",
+        "offset": "-RAIL_W/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-WHEEL_X",
+          "-SHAFT_Z"
+        ],
+        "diameter": "POCKET_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "WHEEL_X",
+          "-SHAFT_Z"
+        ],
+        "diameter": "POCKET_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MotorPocketsCut",
+        "distance": "RAIL_W + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideBoltsSk",
+        "plane": "XZ",
+        "offset": "-RAIL_W/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-WHEEL_X - 22 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-WHEEL_X + 22 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "WHEEL_X - 22 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "WHEEL_X + 22 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-CROSS_X - 6 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-CROSS_X + 6 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "CROSS_X - 6 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "CROSS_X + 6 mm",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40 mm)",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40 mm)",
+          "-RAIL_H/2"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideBoltsCut",
+        "distance": "RAIL_W + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "SideRail"
+        ],
+        "material": "Aluminum"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "SideRail"
+        ],
+        "color": "#cbd5e1",
+        "pbr": {
+          "metallic": 0.82,
+          "roughness": 0.28,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "SideRail",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-01",
+          "description": "Rugged 37D Structural Aluminium Side Rail (330x24x24 mm, Qty 2)"
+        }
+      }
+    }
+  ]
+}

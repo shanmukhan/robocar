@@ -1,0 +1,361 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BRK_L",
+        "expression": "14 mm",
+        "comment": "ToF foot depth along X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BRK_W",
+        "expression": "140 mm",
+        "comment": "ToF bracket span along Y"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BRK_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_T",
+        "expression": "6 mm",
+        "comment": "Mounting foot thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_T",
+        "expression": "5 mm",
+        "comment": "Sensor wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_H",
+        "expression": "26 mm",
+        "comment": "Sensor wall height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WALL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OPTIC_D",
+        "expression": "10 mm",
+        "comment": "ToF optical aperture diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "OPTIC_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 bumper mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#ea580c",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.42,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofFootSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-BRK_L/2",
+          "-BRK_W/2"
+        ],
+        "p1": [
+          "BRK_L/2",
+          "BRK_W/2"
+        ],
+        "radius": "ZERO + (3 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (-58 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (58 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofFootExt",
+        "distance": "FOOT_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "RuggedTofBracket"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofWallSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-BRK_L/2",
+          "-BRK_W/2"
+        ],
+        "p1": [
+          "-BRK_L/2 + WALL_T",
+          "BRK_W/2"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofWallExt",
+        "distance": "WALL_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofAperturesSk",
+        "plane": "YZ",
+        "offset": "-BRK_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-45 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-56.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (-53.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-36.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (-33.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-11.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (-8.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (8.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (11.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (45 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (33.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (36.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (53.5 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (56.5 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofAperturesCut",
+        "distance": "WALL_T + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "RuggedTofBracket"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "RuggedTofBracket",
+        "point": [
+          -7,
+          20,
+          15
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-14",
+          "description": "Rugged 37D Forward 3-Sensor ToF Bumper Bracket"
+        }
+      }
+    }
+  ]
+}

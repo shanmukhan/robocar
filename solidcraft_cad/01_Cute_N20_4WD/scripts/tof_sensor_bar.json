@@ -1,0 +1,391 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BAR_W",
+        "expression": "90 mm",
+        "comment": "ToF beam width along Y"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BAR_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BAR_T",
+        "expression": "4 mm",
+        "comment": "Beam & foot thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BAR_Z0",
+        "expression": "4 mm",
+        "comment": "Raised beam underside Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BAR_H",
+        "expression": "26 mm",
+        "comment": "Beam vertical height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BAR_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OPTIC_D",
+        "expression": "8 mm",
+        "comment": "ToF optical aperture diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "OPTIC_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#ea580c",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofFeetSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-2 mm)",
+          "ZERO + (-17 mm)"
+        ],
+        "p1": [
+          "ZERO + (15 mm)",
+          "ZERO + (-7 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-2 mm)",
+          "ZERO + (7 mm)"
+        ],
+        "p1": [
+          "ZERO + (15 mm)",
+          "ZERO + (17 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofFeetExt",
+        "distance": "BAR_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "TofSensorBar"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofBeamSk",
+        "plane": "XY",
+        "offset": "BAR_Z0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-2 mm)",
+          "-BAR_W/2"
+        ],
+        "p1": [
+          "ZERO + (2 mm)",
+          "BAR_W/2"
+        ],
+        "radius": "ZERO + (1.95 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofBeamExt",
+        "distance": "BAR_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofFootHoleSk",
+        "plane": "XY",
+        "offset": "BAR_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (11 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (11 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofFootHoleCut",
+        "distance": "BAR_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TofOpticSk",
+        "plane": "YZ",
+        "offset": "-3 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-32 mm)",
+          "ZERO + (22 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-40.5 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (-37.9 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-26.1 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (-23.5 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (22 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-8.5 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (-5.9 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (5.9 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (8.5 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (32 mm)",
+          "ZERO + (22 mm)"
+        ],
+        "diameter": "OPTIC_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (23.5 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (26.1 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (37.9 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "p1": [
+          "ZERO + (40.5 mm)",
+          "ZERO + (28 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TofOpticCut",
+        "distance": "6 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "TofSensorBar"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "TofSensorBar",
+        "point": [
+          -2,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-11",
+          "description": "Cute N20 Forward 3-Position VL53L0X ToF Sensor Carrier"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_L",
+        "expression": "70 mm",
+        "comment": "Pi 5 carrier X span"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_W",
+        "expression": "90 mm",
+        "comment": "Pi 5 carrier Y span"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_T",
+        "expression": "5 mm",
+        "comment": "Base plate thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RISER_H",
+        "expression": "4 mm",
+        "comment": "Integral PCB standoff height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RISER_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PI_DX",
+        "expression": "24.5 mm",
+        "comment": "Raspberry Pi 5 hole half-pitch (49 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PI_DY",
+        "expression": "29 mm",
+        "comment": "Raspberry Pi 5 hole half-pitch (58 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M25_D",
+        "expression": "2.9 mm",
+        "comment": "True M2.5 clearance hole for Pi 5 PCB"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 carrier-to-deck mounting hole"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#16a34a",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "PiBaseSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CARRIER_L/2",
+          "-CARRIER_W/2"
+        ],
+        "p1": [
+          "CARRIER_L/2",
+          "CARRIER_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (36 mm)/2)",
+          "ZERO + ((0 mm) - (48 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (36 mm)/2)",
+          "ZERO + ((0 mm) + (48 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-28 mm)",
+          "ZERO + (-38 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-28 mm)",
+          "ZERO + (38 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (28 mm)",
+          "ZERO + (-38 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (28 mm)",
+          "ZERO + (38 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PiBaseExt",
+        "distance": "BASE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Pi5Mount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "PiRisersSk",
+        "plane": "XY",
+        "offset": "BASE_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "ZERO + (6.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "ZERO + (6.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "ZERO + (6.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(-1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "ZERO + (6.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*PI_DX",
+          "(1)*PI_DY"
+        ],
+        "diameter": "M25_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PiRisersExt",
+        "distance": "RISER_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Pi5Mount"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Pi5Mount",
+        "point": [
+          25,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-11",
+          "description": "Raspberry Pi 5 Carrier with True 49x58 mm M2.5 Risers & Through-Vent"
+        }
+      }
+    }
+  ]
+}

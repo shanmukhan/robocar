@@ -1,0 +1,242 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BODY_L",
+        "expression": "25 mm",
+        "comment": "Generic N20 can length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BODY_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BODY_W",
+        "expression": "12 mm",
+        "comment": "Generic N20 can width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BODY_H",
+        "expression": "10 mm",
+        "comment": "Generic N20 can height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GBOX_L",
+        "expression": "6 mm",
+        "comment": "Generic N20 gearbox length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "GBOX_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GBOX_W",
+        "expression": "12 mm",
+        "comment": "Generic N20 gearbox width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GBOX_H",
+        "expression": "12 mm",
+        "comment": "Generic N20 gearbox height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_D",
+        "expression": "3 mm",
+        "comment": "Output shaft diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_L",
+        "expression": "8 mm",
+        "comment": "Output shaft projection"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "AXIS_Z",
+        "expression": "11.5 mm",
+        "comment": "Shaft axis Z in mount frame"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CanSk",
+        "plane": "XY",
+        "offset": "AXIS_Z - BODY_H/2"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BODY_W/2",
+          "-BODY_L - GBOX_L"
+        ],
+        "p1": [
+          "BODY_W/2",
+          "-GBOX_L"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CanBody",
+        "distance": "BODY_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "N20Envelope"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "GboxSk",
+        "plane": "XY",
+        "offset": "AXIS_Z - GBOX_H/2"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-GBOX_W/2",
+          "-GBOX_L"
+        ],
+        "p1": [
+          "GBOX_W/2",
+          "ZERO + (0 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "GboxBody",
+        "distance": "GBOX_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShaftSk",
+        "plane": "XZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "-AXIS_Z"
+        ],
+        "diameter": "SHAFT_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShaftBody",
+        "distance": "SHAFT_L",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "N20Envelope"
+        ],
+        "material": "Steel"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "N20Envelope"
+        ],
+        "color": "#94a3b8",
+        "pbr": {
+          "metallic": 0.82,
+          "roughness": 0.25,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-03",
+          "description": "Generic N20 Geared Motor Clearance Envelope (Reference Only \u2014 Do Not Print)"
+        }
+      }
+    }
+  ]
+}

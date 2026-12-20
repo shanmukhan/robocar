@@ -1,0 +1,16 @@
+{
+  "commands": [
+    {
+      "command": "browser.visibility",
+      "params": {
+        "items": [
+          "TopDeck",
+          "Esp32Tray",
+          "CameraMount",
+          "UsbChargerMount"
+        ],
+        "visible": false
+      }
+    }
+  ]
+}

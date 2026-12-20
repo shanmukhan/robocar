@@ -1,0 +1,426 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEEL_D",
+        "expression": "45 mm",
+        "comment": "Nominal wheel outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WHEEL_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEEL_W",
+        "expression": "14 mm",
+        "comment": "Wheel axial width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WHEEL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "POCKET_CLR",
+        "expression": "0.4 mm",
+        "comment": "Diametral hub fit clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_D",
+        "expression": "30 mm",
+        "comment": "Mating hub flange diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_H",
+        "expression": "9 mm",
+        "comment": "Mating hub flange depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_D",
+        "expression": "14 mm",
+        "comment": "Mating hub sleeve diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_H",
+        "expression": "10.2 mm",
+        "comment": "Mating hub sleeve pocket depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEEL_BORE",
+        "expression": "3.4 mm",
+        "comment": "Central clearance bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_R",
+        "expression": "9 mm",
+        "comment": "Axial M3 bolt circle radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 bolt hole diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DRIVER_D",
+        "expression": "4.4 mm",
+        "comment": "Radial Allen-driver window diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "TPU_PETG",
+        "density_g_cm3": 1.24,
+        "color": "#1e293b",
+        "pbr": {
+          "metallic": 0.06,
+          "roughness": 0.78,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "WheelDiscSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "WHEEL_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "WHEEL_BORE"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "WheelDiscExt",
+        "distance": "WHEEL_W",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Wheel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FlangePocketSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "FLANGE_D + POCKET_CLR"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FlangePocketCut",
+        "distance": "FLANGE_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BossPocketSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BOSS_D + POCKET_CLR"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BossPocketCut",
+        "distance": "BOSS_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "WheelBoltSk",
+        "plane": "XY",
+        "offset": "WHEEL_W"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "BOLT_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "WheelBolt1",
+        "distance": "WHEEL_W + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "WheelBoltPat",
+        "features": [
+          "WheelBolt1"
+        ],
+        "axis": "Z",
+        "count": 3,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TreadGrooveSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (19.22378 mm)",
+            "ZERO + (3.59808 mm)"
+          ],
+          [
+            "ZERO + (23.08749 mm)",
+            "ZERO + (4.63336 mm)"
+          ],
+          [
+            "ZERO + (22.31103 mm)",
+            "ZERO + (7.53114 mm)"
+          ],
+          [
+            "ZERO + (18.44733 mm)",
+            "ZERO + (6.49586 mm)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TreadGroove1",
+        "distance": "WHEEL_W",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "TreadGroovePat",
+        "features": [
+          "TreadGroove1"
+        ],
+        "axis": "Z",
+        "count": 12,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "DriverWinSk",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            4.5
+          ],
+          "x_dir": [
+            -0.49999999999999994,
+            0.8660254037844387,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "DRIVER_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "DriverWinCut",
+        "distance": "WHEEL_D/2 + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Wheel"
+        ],
+        "material": "TPU_PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Wheel",
+        "point": [
+          18,
+          0,
+          14
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-05",
+          "description": "Cute N20 45x14 mm 12-Lug Grooved Wheel"
+        }
+      }
+    }
+  ]
+}

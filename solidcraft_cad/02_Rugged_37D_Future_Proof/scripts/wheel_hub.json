@@ -1,0 +1,497 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_D",
+        "expression": "42 mm",
+        "comment": "Hub flange outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FLANGE_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_H",
+        "expression": "10 mm",
+        "comment": "Hub flange thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_D",
+        "expression": "20 mm",
+        "comment": "Wheel locating boss diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "HUB_H",
+        "expression": "15 mm",
+        "comment": "Total hub length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "HUB_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BORE_D",
+        "expression": "6.25 mm",
+        "comment": "6 mm shaft clearance bore"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BORE_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "D_CHORD_X",
+        "expression": "2.65 mm",
+        "comment": "Positive-lock D-flat X plane (5.65 mm across D)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_R",
+        "expression": "15 mm",
+        "comment": "4x M4 wheel bolt circle radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 clearance bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "NUT_AF",
+        "expression": "7.2 mm",
+        "comment": "M4 captured hex nut across-flats pocket"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "NUT_H",
+        "expression": "3.4 mm",
+        "comment": "M4 captured hex nut pocket depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SET_Z",
+        "expression": "5 mm",
+        "comment": "Radial M4 set-screw axial position"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HubFlangeSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "FLANGE_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HubFlangeExt",
+        "distance": "FLANGE_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "WheelHub37D"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HubBossSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BOSS_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HubBossExt",
+        "distance": "HUB_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RoundBoreSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BORE_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RoundBoreCut",
+        "distance": "HUB_H + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "DKeySk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "D_CHORD_X",
+          "ZERO + (-2.2 mm)"
+        ],
+        "p1": [
+          "ZERO + (5 mm)",
+          "ZERO + (2.2 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "DKeyJoin",
+        "distance": "HUB_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HubBoltSk",
+        "plane": "XY",
+        "offset": "FLANGE_H"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(0.70710678)*BOLT_R",
+          "(0.70710678)*BOLT_R"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HubBolt1",
+        "distance": "FLANGE_H + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "HubBoltPat",
+        "features": [
+          "HubBolt1"
+        ],
+        "axis": "Z",
+        "count": 4,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HubNutSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.polygon.circumscribed",
+      "params": {
+        "center": [
+          "(0.70710678)*BOLT_R",
+          "(0.70710678)*BOLT_R"
+        ],
+        "diameter": "NUT_AF",
+        "sides": 6,
+        "angle": 30
+      }
+    },
+    {
+      "command": "sketch.constraint.horizontal",
+      "params": {
+        "line": "l1"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HubNut1",
+        "distance": "NUT_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "HubNutPat",
+        "features": [
+          "HubNut1"
+        ],
+        "axis": "Z",
+        "count": 4,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RadialSetSk",
+        "plane": "YZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "SET_Z"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RadialSetCut",
+        "distance": "FLANGE_D/2 + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RadialM4NutSk",
+        "plane": "YZ",
+        "offset": "10 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (-4.1569 mm)",
+            "SET_Z"
+          ],
+          [
+            "ZERO + (-2.0785 mm)",
+            "SET_Z - NUT_AF/2"
+          ],
+          [
+            "ZERO + (2.0785 mm)",
+            "SET_Z - NUT_AF/2"
+          ],
+          [
+            "ZERO + (4.1569 mm)",
+            "SET_Z"
+          ],
+          [
+            "ZERO + (4.1569 mm)",
+            "FLANGE_H + 1 mm"
+          ],
+          [
+            "ZERO + (-4.1569 mm)",
+            "FLANGE_H + 1 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RadialM4NutCut",
+        "distance": "NUT_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "WheelHub37D"
+        ],
+        "material": "Aluminum"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "WheelHub37D"
+        ],
+        "color": "#d97706",
+        "pbr": {
+          "metallic": 0.72,
+          "roughness": 0.28,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "WheelHub37D",
+        "point": [
+          18,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-05",
+          "description": "Rugged 37D 6 mm True D-Shaft Locking Wheel Hub (Qty 4)"
+        }
+      }
+    }
+  ]
+}

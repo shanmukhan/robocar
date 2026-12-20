@@ -1,0 +1,214 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_L",
+        "expression": "114 mm",
+        "comment": "Center-bay panel length (8 mm tyre clearance)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_H",
+        "expression": "80 mm",
+        "comment": "Panel height (Z=4..84)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_T",
+        "expression": "4 mm",
+        "comment": "Panel thickness"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_X",
+        "expression": "40 mm",
+        "comment": "M4 rail bolt half-pitch"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#334155",
+        "pbr": {
+          "metallic": 0.15,
+          "roughness": 0.46,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SidePanelSk",
+        "plane": "XZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-PANEL_L/2",
+          "-PANEL_H"
+        ],
+        "p1": [
+          "PANEL_L/2",
+          "ZERO + (0 mm)"
+        ],
+        "radius": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "-BOLT_X",
+          "ZERO + (-8 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "BOLT_X",
+          "ZERO + (-8 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-30 mm) - (18 mm)/2)",
+          "ZERO + ((-52 mm) - (7 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-30 mm) + (18 mm)/2)",
+          "ZERO + ((-52 mm) + (7 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (18 mm)/2)",
+          "ZERO + ((-52 mm) - (7 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (18 mm)/2)",
+          "ZERO + ((-52 mm) + (7 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((30 mm) - (18 mm)/2)",
+          "ZERO + ((-52 mm) - (7 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((30 mm) + (18 mm)/2)",
+          "ZERO + ((-52 mm) + (7 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SidePanelExt",
+        "distance": "PANEL_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "SidePanel"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "SidePanel"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "SidePanel",
+        "point": [
+          0,
+          0,
+          30
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-18",
+          "description": "Rugged 37D Vented Center-Bay Side Body Panel (Qty 2)"
+        }
+      }
+    }
+  ]
+}

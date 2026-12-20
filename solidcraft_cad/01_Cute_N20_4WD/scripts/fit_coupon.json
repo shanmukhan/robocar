@@ -1,0 +1,167 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COUPON_L",
+        "expression": "60 mm",
+        "comment": "Coupon length"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COUPON_W",
+        "expression": "20 mm",
+        "comment": "Coupon width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COUPON_T",
+        "expression": "5 mm",
+        "comment": "Coupon thickness"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#eab308",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CouponSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-COUPON_L/2",
+          "-COUPON_W/2"
+        ],
+        "p1": [
+          "COUPON_L/2",
+          "COUPON_W/2"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ZERO + (3.1 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-10 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ZERO + (3.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (2 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ZERO + (3.3 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (14 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ZERO + (3.4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (24 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ZERO + (3.25 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CouponExt",
+        "distance": "COUPON_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "FitCoupon"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "FitCoupon"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "FitCoupon",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-14",
+          "description": "Cute N20 Printer Hole & Shaft Fit Calibration Coupon"
+        }
+      }
+    }
+  ]
+}

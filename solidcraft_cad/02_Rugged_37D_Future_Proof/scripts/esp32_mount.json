@@ -1,0 +1,291 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_L",
+        "expression": "42 mm",
+        "comment": "ESP32 carrier X width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_W",
+        "expression": "65 mm",
+        "comment": "ESP32 carrier Y length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_T",
+        "expression": "5 mm",
+        "comment": "Carrier plate thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RISER_H",
+        "expression": "3 mm",
+        "comment": "PCB clearance riser height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#0284c7",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EspBaseSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CARRIER_L/2",
+          "-CARRIER_W/2"
+        ],
+        "p1": [
+          "CARRIER_L/2",
+          "CARRIER_W/2"
+        ],
+        "radius": "ZERO + (4 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (16 mm)/2)",
+          "ZERO + ((0 mm) - (24 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (16 mm)/2)",
+          "ZERO + ((0 mm) + (24 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (22 mm)/2)",
+          "ZERO + ((-16 mm) - (3 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (22 mm)/2)",
+          "ZERO + ((-16 mm) + (3 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (22 mm)/2)",
+          "ZERO + ((16 mm) - (3 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (22 mm)/2)",
+          "ZERO + ((16 mm) + (3 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-15 mm)",
+          "ZERO + (-26 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-15 mm)",
+          "ZERO + (26 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (15 mm)",
+          "ZERO + (-26 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (15 mm)",
+          "ZERO + (26 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EspBaseExt",
+        "distance": "BASE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Esp32Mount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EspRisersSk",
+        "plane": "XY",
+        "offset": "BASE_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-14 mm)",
+          "ZERO + (-20 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-14 mm)",
+          "ZERO + (20 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (14 mm)",
+          "ZERO + (-20 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (14 mm)",
+          "ZERO + (20 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EspRisersExt",
+        "distance": "RISER_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Esp32Mount"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Esp32Mount",
+        "point": [
+          15,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-12",
+          "description": "Rugged 37D ESP32-S3 Real-Time Controller Carrier"
+        }
+      }
+    }
+  ]
+}

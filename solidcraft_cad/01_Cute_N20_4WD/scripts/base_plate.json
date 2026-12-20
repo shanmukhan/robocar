@@ -1,0 +1,593 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHASSIS_L",
+        "expression": "150 mm",
+        "comment": "Overall base plate length (>=120 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHASSIS_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHASSIS_W",
+        "expression": "105 mm",
+        "comment": "Overall base plate width (>=85 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHASSIS_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_T",
+        "expression": "4 mm",
+        "comment": "Base plate thickness (3..6 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BASE_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CORNER_R",
+        "expression": "5 mm",
+        "comment": "Outer corner fillet radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance hole diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEEL_X",
+        "expression": "52 mm",
+        "comment": "Axle longitudinal offset from center"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WHEEL_X",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_DX",
+        "expression": "12 mm",
+        "comment": "Motor saddle bolt half-pitch along X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_Y",
+        "expression": "37 mm",
+        "comment": "Motor saddle bolt Y offset from centerline (52.5 - 15.5)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_X",
+        "expression": "50 mm",
+        "comment": "Deck standoff X coordinate"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_Y",
+        "expression": "14 mm",
+        "comment": "Deck standoff Y coordinate"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_X",
+        "expression": "40 mm",
+        "comment": "Battery tray tab X coordinate"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_Y",
+        "expression": "10 mm",
+        "comment": "Battery tray tab Y coordinate"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#eab308",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChassisProfile",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CHASSIS_L/2",
+          "-CHASSIS_W/2"
+        ],
+        "p1": [
+          "CHASSIS_L/2",
+          "CHASSIS_W/2"
+        ],
+        "radius": "CORNER_R"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-20 mm) - (8 mm)/2)",
+          "ZERO + ((0 mm) - (24 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-20 mm) + (8 mm)/2)",
+          "ZERO + ((0 mm) + (24 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (8 mm)/2)",
+          "ZERO + ((0 mm) - (24 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (8 mm)/2)",
+          "ZERO + ((0 mm) + (24 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((20 mm) - (8 mm)/2)",
+          "ZERO + ((0 mm) - (24 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((20 mm) + (8 mm)/2)",
+          "ZERO + ((0 mm) + (24 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-20 mm) - (8 mm)/2)",
+          "ZERO + ((-17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-20 mm) + (8 mm)/2)",
+          "ZERO + ((-17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-20 mm) - (8 mm)/2)",
+          "ZERO + ((17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-20 mm) + (8 mm)/2)",
+          "ZERO + ((17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((20 mm) - (8 mm)/2)",
+          "ZERO + ((-17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((20 mm) + (8 mm)/2)",
+          "ZERO + ((-17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((20 mm) - (8 mm)/2)",
+          "ZERO + ((17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((20 mm) + (8 mm)/2)",
+          "ZERO + ((17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BaseExtrude",
+        "distance": "BASE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "BasePlate"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BaseMountingHoles",
+        "plane": "XY",
+        "offset": "BASE_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (-FOOT_DX)",
+          "(-1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (FOOT_DX)",
+          "(-1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BATT_X",
+          "(-1)*BATT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (-FOOT_DX)",
+          "(1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*WHEEL_X + (FOOT_DX)",
+          "(1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BATT_X",
+          "(1)*BATT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (-FOOT_DX)",
+          "(-1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (FOOT_DX)",
+          "(-1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BATT_X",
+          "(-1)*BATT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (-FOOT_DX)",
+          "(1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*WHEEL_X + (FOOT_DX)",
+          "(1)*FOOT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BATT_X",
+          "(1)*BATT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-69 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-69 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-71 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-63 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-20 mm)",
+          "ZERO + (-30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-20 mm)",
+          "ZERO + (30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (-30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (20 mm)",
+          "ZERO + (-30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (20 mm)",
+          "ZERO + (30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CutMountingHoles",
+        "distance": "BASE_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "BasePlate"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "BasePlate",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-01",
+          "description": "Cute N20 4WD Main Base Chassis Plate (150x105x4 mm PETG)"
+        }
+      }
+    }
+  ]
+}

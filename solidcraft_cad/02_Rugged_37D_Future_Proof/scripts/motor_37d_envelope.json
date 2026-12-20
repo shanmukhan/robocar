@@ -1,0 +1,363 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GBOX_D",
+        "expression": "37 mm",
+        "comment": "37D gearbox outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "GBOX_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GBOX_L",
+        "expression": "26.5 mm",
+        "comment": "37D gearbox length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "GBOX_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CAN_D",
+        "expression": "34.5 mm",
+        "comment": "Motor can diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CAN_L",
+        "expression": "37.5 mm",
+        "comment": "Motor can length"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ENC_D",
+        "expression": "35 mm",
+        "comment": "Rear quadrature encoder cap diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ENC_L",
+        "expression": "9 mm",
+        "comment": "Rear encoder length"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_D",
+        "expression": "12 mm",
+        "comment": "Front pilot boss diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_H",
+        "expression": "3.5 mm",
+        "comment": "Front pilot boss projection"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_D",
+        "expression": "6 mm",
+        "comment": "Output D-shaft diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHAFT_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_L",
+        "expression": "20 mm",
+        "comment": "Output shaft projection from gearbox face"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHAFT_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "GboxSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "GBOX_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "GboxExt",
+        "distance": "GBOX_L",
+        "operation": "new",
+        "direction": "negative",
+        "body_name": "Motor37D"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CanSk",
+        "plane": "XY",
+        "offset": "-GBOX_L"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "CAN_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CanExt",
+        "distance": "CAN_L",
+        "operation": "join",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "EncSk",
+        "plane": "XY",
+        "offset": "-GBOX_L - CAN_L"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "ENC_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "EncExt",
+        "distance": "ENC_L",
+        "operation": "join",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BossSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BOSS_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BossExt",
+        "distance": "BOSS_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShaftSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "SHAFT_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShaftExt",
+        "distance": "SHAFT_L",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "DFlatSk",
+        "plane": "XY",
+        "offset": "BOSS_H"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (2.5 mm)",
+          "ZERO + (-4 mm)"
+        ],
+        "p1": [
+          "ZERO + (4 mm)",
+          "ZERO + (4 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "DFlatCut",
+        "distance": "SHAFT_L",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Motor37D"
+        ],
+        "material": "Steel"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Motor37D"
+        ],
+        "color": "#e2e8f0",
+        "pbr": {
+          "metallic": 0.86,
+          "roughness": 0.22,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-04",
+          "description": "37D 12V Quadrature Encoder Gearmotor Reference Envelope (Do Not Print)"
+        }
+      }
+    }
+  ]
+}

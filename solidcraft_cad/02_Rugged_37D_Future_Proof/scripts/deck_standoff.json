@@ -1,0 +1,138 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_D",
+        "expression": "14 mm",
+        "comment": "Pillar outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "STAND_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_H",
+        "expression": "60 mm",
+        "comment": "Pillar height (DECK_Z 84 - CROSS_H 24)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "STAND_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 through-bore"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "PillarSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "STAND_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PillarExt",
+        "distance": "STAND_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "DeckStandoff"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "DeckStandoff"
+        ],
+        "material": "Aluminum"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "DeckStandoff"
+        ],
+        "color": "#94a3b8",
+        "pbr": {
+          "metallic": 0.72,
+          "roughness": 0.3,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "DeckStandoff",
+        "point": [
+          4.5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-09",
+          "description": "Rugged 37D 60 mm Structural Deck Standoff Pillar (Qty 4)"
+        }
+      }
+    }
+  ]
+}

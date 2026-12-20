@@ -1,0 +1,460 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_D",
+        "expression": "30 mm",
+        "comment": "Hub flange outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FLANGE_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_H",
+        "expression": "9 mm",
+        "comment": "Hub flange height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOSS_D",
+        "expression": "14 mm",
+        "comment": "Locating boss outer diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "HUB_H",
+        "expression": "10 mm",
+        "comment": "Total hub adapter height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHAFT_BORE",
+        "expression": "3.25 mm",
+        "comment": "Prototype shaft clearance bore"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHAFT_BORE",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_R",
+        "expression": "9 mm",
+        "comment": "Axial wheel bolt circle radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "NUT_AF",
+        "expression": "5.7 mm",
+        "comment": "M3 captured hex nut across-flats pocket"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "NUT_H",
+        "expression": "2.7 mm",
+        "comment": "M3 captured hex nut pocket depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SET_Z",
+        "expression": "4.5 mm",
+        "comment": "Radial grub screw height"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#d97706",
+        "pbr": {
+          "metallic": 0.12,
+          "roughness": 0.34,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FlangeSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "FLANGE_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "SHAFT_BORE"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FlangeExt",
+        "distance": "FLANGE_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "WheelHub"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BossSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "BOSS_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "SHAFT_BORE"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BossExt",
+        "distance": "HUB_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "AxialHoleSk",
+        "plane": "XY",
+        "offset": "FLANGE_H"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "BOLT_R"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "AxialHole1",
+        "distance": "FLANGE_H + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "AxialHolePat",
+        "features": [
+          "AxialHole1"
+        ],
+        "axis": "Z",
+        "count": 3,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "AxialNutSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.polygon.circumscribed",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "BOLT_R"
+        ],
+        "diameter": "NUT_AF",
+        "sides": 6,
+        "angle": 30
+      }
+    },
+    {
+      "command": "sketch.constraint.horizontal",
+      "params": {
+        "line": "l1"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "AxialNut1",
+        "distance": "NUT_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "solid.pattern.circular",
+      "params": {
+        "name": "AxialNutPat",
+        "features": [
+          "AxialNut1"
+        ],
+        "axis": "Z",
+        "count": 3,
+        "angle": "360 deg"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RadialBoreSk",
+        "plane": {
+          "origin": [
+            0.0,
+            0.0,
+            4.5
+          ],
+          "x_dir": [
+            -0.49999999999999994,
+            0.8660254037844387,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RadialBoreCut",
+        "distance": "FLANGE_D/2 + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RadialNutSlotSk",
+        "plane": {
+          "origin": [
+            6.92820323027551,
+            3.9999999999999996,
+            4.5
+          ],
+          "x_dir": [
+            -0.49999999999999994,
+            0.8660254037844387,
+            0.0
+          ],
+          "y_dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (-3.2909 mm)",
+            "ZERO + (0 mm)"
+          ],
+          [
+            "ZERO + (-1.6455 mm)",
+            "-NUT_AF/2"
+          ],
+          [
+            "ZERO + (1.6455 mm)",
+            "-NUT_AF/2"
+          ],
+          [
+            "ZERO + (3.2909 mm)",
+            "ZERO + (0 mm)"
+          ],
+          [
+            "ZERO + (3.2909 mm)",
+            "ZERO + (5.5 mm)"
+          ],
+          [
+            "ZERO + (-3.2909 mm)",
+            "ZERO + (5.5 mm)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RadialNutSlotCut",
+        "distance": "NUT_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "WheelHub"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "WheelHub",
+        "point": [
+          11,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-04",
+          "description": "Cute N20 Connected Wheel Hub Adapter with 30-deg Radial M3 Lock"
+        }
+      }
+    }
+  ]
+}

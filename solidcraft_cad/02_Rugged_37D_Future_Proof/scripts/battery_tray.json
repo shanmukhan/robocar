@@ -1,0 +1,499 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_L",
+        "expression": "200 mm",
+        "comment": "Clear internal battery cavity length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_W",
+        "expression": "80 mm",
+        "comment": "Clear internal battery cavity width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL",
+        "expression": "4 mm",
+        "comment": "Tray wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLOOR_T",
+        "expression": "4 mm",
+        "comment": "Solid tray floor thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RIM_H",
+        "expression": "20 mm",
+        "comment": "Total tray height (16 mm retaining rim)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RIM_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TAB_X",
+        "expression": "66 mm",
+        "comment": "Crossmember X center for mounting ears"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TAB_Y",
+        "expression": "54 mm",
+        "comment": "External M4 mounting ear Y center"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M4_D",
+        "expression": "4.4 mm",
+        "comment": "M4 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#ea580c",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattOuterSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-(BATT_L + 2*WALL)/2",
+          "-(BATT_W + 2*WALL)/2"
+        ],
+        "p1": [
+          "(BATT_L + 2*WALL)/2",
+          "(BATT_W + 2*WALL)/2"
+        ],
+        "radius": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattOuterExt",
+        "distance": "RIM_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "RuggedBatteryTray"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattEarsSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (14 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-1)*TAB_X - 7 mm",
+          "ZERO + ((-1)*36 mm)"
+        ],
+        "p1": [
+          "(-1)*TAB_X + 7 mm",
+          "(-1)*TAB_Y"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (14 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-1)*TAB_X - 7 mm",
+          "ZERO + ((1)*36 mm)"
+        ],
+        "p1": [
+          "(-1)*TAB_X + 7 mm",
+          "(1)*TAB_Y"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (14 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(1)*TAB_X - 7 mm",
+          "ZERO + ((-1)*36 mm)"
+        ],
+        "p1": [
+          "(1)*TAB_X + 7 mm",
+          "(-1)*TAB_Y"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (14 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(1)*TAB_X - 7 mm",
+          "ZERO + ((1)*36 mm)"
+        ],
+        "p1": [
+          "(1)*TAB_X + 7 mm",
+          "(1)*TAB_Y"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattEarsExt",
+        "distance": "6 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattCavSk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BATT_L/2",
+          "-BATT_W/2"
+        ],
+        "p1": [
+          "BATT_L/2",
+          "BATT_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattCavCut",
+        "distance": "RIM_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattHolesSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*35 mm) - (20 mm)/2)",
+          "ZERO + (((-1)*32 mm) - (4.5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((-1)*35 mm) + (20 mm)/2)",
+          "ZERO + (((-1)*32 mm) + (4.5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*35 mm) - (20 mm)/2)",
+          "ZERO + (((1)*32 mm) - (4.5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((-1)*35 mm) + (20 mm)/2)",
+          "ZERO + (((1)*32 mm) + (4.5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*35 mm) - (20 mm)/2)",
+          "ZERO + (((-1)*32 mm) - (4.5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((1)*35 mm) + (20 mm)/2)",
+          "ZERO + (((-1)*32 mm) + (4.5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "M4_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*35 mm) - (20 mm)/2)",
+          "ZERO + (((1)*32 mm) - (4.5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((1)*35 mm) + (20 mm)/2)",
+          "ZERO + (((1)*32 mm) + (4.5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattHolesCut",
+        "distance": "RIM_H + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattWireNotchSk",
+        "plane": "XY",
+        "offset": "FLOOR_T + 4 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(BATT_L + 2*WALL)/2 - 1 mm",
+          "ZERO + (-13 mm)"
+        ],
+        "p1": [
+          "-BATT_L/2 + 1 mm",
+          "ZERO + (13 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "BATT_L/2 - 1 mm",
+          "ZERO + (-13 mm)"
+        ],
+        "p1": [
+          "(BATT_L + 2*WALL)/2 + 1 mm",
+          "ZERO + (13 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattWireNotchCut",
+        "distance": "RIM_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "RuggedBatteryTray"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "RuggedBatteryTray",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-08",
+          "description": "Rugged 37D Low-CoG Central Battery Tray (200x80 mm Cavity)"
+        }
+      }
+    }
+  ]
+}

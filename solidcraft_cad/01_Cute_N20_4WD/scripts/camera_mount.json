@@ -1,0 +1,385 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_L",
+        "expression": "24 mm",
+        "comment": "Camera foot length along X"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BASE_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_W",
+        "expression": "36 mm",
+        "comment": "Camera carrier width along Y"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BASE_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_T",
+        "expression": "3 mm",
+        "comment": "Plate and upright wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "UPRIGHT_H",
+        "expression": "26 mm",
+        "comment": "Upright camera wall height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "UPRIGHT_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 deck mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#f97316",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamBaseSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-BASE_L/2",
+          "-BASE_W/2"
+        ],
+        "p1": [
+          "BASE_L/2",
+          "BASE_W/2"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-2 mm)",
+          "ZERO + (-14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-2 mm)",
+          "ZERO + (14 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (8 mm)",
+          "ZERO + (-10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (8 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamBaseExt",
+        "distance": "WALL_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "CameraMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamWallSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BASE_L/2",
+          "-BASE_W/2"
+        ],
+        "p1": [
+          "-BASE_L/2 + WALL_T",
+          "BASE_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamWallExt",
+        "distance": "UPRIGHT_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamGussetSk1",
+        "plane": "XZ",
+        "offset": "-5 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T + 7 mm",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T - 7 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamGussetExt1",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamGussetSk2",
+        "plane": "XZ",
+        "offset": "2 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T + 7 mm",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T - 7 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamGussetExt2",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamApertureSk",
+        "plane": "YZ",
+        "offset": "-BASE_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-10 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "p1": [
+          "ZERO + (10 mm)",
+          "ZERO + (22 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-15.3 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (-12.7 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (12.7 mm)",
+          "ZERO + (9 mm)"
+        ],
+        "p1": [
+          "ZERO + (15.3 mm)",
+          "ZERO + (23 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamApertureCut",
+        "distance": "WALL_T + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "CameraMount"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "CameraMount",
+        "point": [
+          -12,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-10",
+          "description": "Cute N20 Forward Upright Camera Carrier"
+        }
+      }
+    }
+  ]
+}

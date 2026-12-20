@@ -1,0 +1,385 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_L",
+        "expression": "24 mm",
+        "comment": "Camera bracket base depth"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BASE_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_W",
+        "expression": "56 mm",
+        "comment": "Camera bracket width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BASE_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_T",
+        "expression": "5 mm",
+        "comment": "Bracket wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "UPRIGHT_H",
+        "expression": "38 mm",
+        "comment": "Upright wall height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "UPRIGHT_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 deck mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_ASA",
+        "density_g_cm3": 1.2,
+        "color": "#f97316",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.42,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RuggedCamBaseSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-BASE_L/2",
+          "-BASE_W/2"
+        ],
+        "p1": [
+          "BASE_L/2",
+          "BASE_W/2"
+        ],
+        "radius": "ZERO + (3 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-5 mm)",
+          "ZERO + (-20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-5 mm)",
+          "ZERO + (20 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (6 mm)",
+          "ZERO + (-16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (6 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RuggedCamBaseExt",
+        "distance": "WALL_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "RuggedCameraMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RuggedCamWallSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BASE_L/2",
+          "-BASE_W/2"
+        ],
+        "p1": [
+          "-BASE_L/2 + WALL_T",
+          "BASE_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RuggedCamWallExt",
+        "distance": "UPRIGHT_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RuggedCamRibSk1",
+        "plane": "XZ",
+        "offset": "-28 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T + 14 mm",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T - 18 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RuggedCamRibExt1",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RuggedCamRibSk2",
+        "plane": "XZ",
+        "offset": "25 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T + 14 mm",
+            "-WALL_T"
+          ],
+          [
+            "-BASE_L/2 + WALL_T",
+            "-WALL_T - 18 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RuggedCamRibExt2",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RuggedCamWinSk",
+        "plane": "YZ",
+        "offset": "-BASE_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-13 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "p1": [
+          "ZERO + (13 mm)",
+          "ZERO + (31 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-20.5 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "p1": [
+          "ZERO + (-17.5 mm)",
+          "ZERO + (32 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (17.5 mm)",
+          "ZERO + (10 mm)"
+        ],
+        "p1": [
+          "ZERO + (20.5 mm)",
+          "ZERO + (32 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RuggedCamWinCut",
+        "distance": "WALL_T + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "RuggedCameraMount"
+        ],
+        "material": "PETG_ASA"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "RuggedCameraMount",
+        "point": [
+          -12,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C2-13",
+          "description": "Rugged 37D Forward Deck Camera Bracket"
+        }
+      }
+    }
+  ]
+}

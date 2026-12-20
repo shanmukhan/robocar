@@ -1,0 +1,569 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_L",
+        "expression": "39 mm",
+        "comment": "SoBotz SBTZ00017 PCB length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PCB_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_W",
+        "expression": "18 mm",
+        "comment": "SoBotz SBTZ00017 PCB width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PCB_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CLR",
+        "expression": "0.5 mm",
+        "comment": "Per-edge PCB clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL",
+        "expression": "2.4 mm",
+        "comment": "Cradle wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLOOR_T",
+        "expression": "3 mm",
+        "comment": "Cradle floor thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SEAT_Z",
+        "expression": "7 mm",
+        "comment": "PCB underside seat Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_H",
+        "expression": "17 mm",
+        "comment": "End guard height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PORT_W",
+        "expression": "14 mm",
+        "comment": "Open-top USB-C rear notch width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PORT_Z0",
+        "expression": "5 mm",
+        "comment": "USB-C notch lower sill Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 deck mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#0284c7",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChargerFloorSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR + 2*WALL)/2",
+          "-(PCB_W + 2*CLR + 2*WALL + 6 mm)/2"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR + 2*WALL)/2",
+          "(PCB_W + 2*CLR + 2*WALL + 6 mm)/2"
+        ],
+        "radius": "ZERO + (1 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ChargerFloorExt",
+        "distance": "FLOOR_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "UsbChargerMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChargerSeatSk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2",
+          "PCB_W/2 - 0.5 mm"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2",
+          "PCB_W/2 + CLR + WALL"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2",
+          "-(PCB_W/2 + CLR + WALL)"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2",
+          "-(PCB_W/2 - 0.5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ChargerSeatExt",
+        "distance": "SEAT_Z - FLOOR_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChargerRailsSk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2",
+          "PCB_W/2 + CLR"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2",
+          "PCB_W/2 + CLR + WALL"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2",
+          "-(PCB_W/2 + CLR + WALL)"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2",
+          "-(PCB_W/2 + CLR)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ChargerRailsExt",
+        "distance": "SEAT_Z + 1.6 mm - FLOOR_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChargerGuardsSk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2 - WALL",
+          "-(PCB_W/2 + CLR + WALL)"
+        ],
+        "p1": [
+          "-(PCB_L + 2*CLR)/2",
+          "PCB_W/2 + CLR + WALL"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(PCB_L + 2*CLR)/2",
+          "-(PCB_W/2 + CLR + WALL)"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2 + WALL",
+          "PCB_W/2 + CLR + WALL"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ChargerGuardsExt",
+        "distance": "PANEL_H - FLOOR_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ChargerHolesSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-12 mm)",
+          "ZERO + (-4 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (12 mm)",
+          "ZERO + (-4 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-6 mm) - (2.8 mm)/2)",
+          "((-1)*(PCB_W/2 + CLR + WALL + 1 mm)) - (1.4 mm)/2"
+        ],
+        "p1": [
+          "ZERO + ((-6 mm) + (2.8 mm)/2)",
+          "((-1)*(PCB_W/2 + CLR + WALL + 1 mm)) + (1.4 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-6 mm) - (2.8 mm)/2)",
+          "((1)*(PCB_W/2 + CLR + WALL + 1 mm)) - (1.4 mm)/2"
+        ],
+        "p1": [
+          "ZERO + ((-6 mm) + (2.8 mm)/2)",
+          "((1)*(PCB_W/2 + CLR + WALL + 1 mm)) + (1.4 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((6 mm) - (2.8 mm)/2)",
+          "((-1)*(PCB_W/2 + CLR + WALL + 1 mm)) - (1.4 mm)/2"
+        ],
+        "p1": [
+          "ZERO + ((6 mm) + (2.8 mm)/2)",
+          "((-1)*(PCB_W/2 + CLR + WALL + 1 mm)) + (1.4 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((6 mm) - (2.8 mm)/2)",
+          "((1)*(PCB_W/2 + CLR + WALL + 1 mm)) - (1.4 mm)/2"
+        ],
+        "p1": [
+          "ZERO + ((6 mm) + (2.8 mm)/2)",
+          "((1)*(PCB_W/2 + CLR + WALL + 1 mm)) + (1.4 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ChargerHolesCut",
+        "distance": "PANEL_H + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "UnderTieSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-7.4 mm)",
+          "-(PCB_W + 2*CLR + 2*WALL + 6 mm)/2 + 1.3 mm"
+        ],
+        "p1": [
+          "ZERO + (-4.6 mm)",
+          "(PCB_W + 2*CLR + 2*WALL + 6 mm)/2 - 1.3 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (4.6 mm)",
+          "-(PCB_W + 2*CLR + 2*WALL + 6 mm)/2 + 1.3 mm"
+        ],
+        "p1": [
+          "ZERO + (7.4 mm)",
+          "(PCB_W + 2*CLR + 2*WALL + 6 mm)/2 - 1.3 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "UnderTieCut",
+        "distance": "1.4 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontWireExitSk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(PCB_L + 2*CLR)/2 - WALL - 0.5 mm",
+          "ZERO + (-5 mm)"
+        ],
+        "p1": [
+          "-(PCB_L + 2*CLR)/2 + 0.5 mm",
+          "ZERO + (5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontWireExitCut",
+        "distance": "PANEL_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPortNotchSk",
+        "plane": "XY",
+        "offset": "PORT_Z0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(PCB_L + 2*CLR)/2 - 0.5 mm",
+          "-PORT_W/2"
+        ],
+        "p1": [
+          "(PCB_L + 2*CLR)/2 + WALL + 0.5 mm",
+          "PORT_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPortNotchCut",
+        "distance": "PANEL_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "UsbChargerMount"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "UsbChargerMount",
+        "point": [
+          0,
+          -10,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-13",
+          "description": "Cute N20 Rear-Right USB-C 2S Charger Cradle (SoBotz SBTZ00017)"
+        }
+      }
+    }
+  ]
+}
