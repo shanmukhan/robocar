@@ -1,24 +1,25 @@
-# Complete Rover CAD Pack
+# Complete Rover CAD Pack & Interactive 3D Showcase
 
-Two independent parametric CAD designs are included.
+Two independent, audited parametric CAD rover designs plus a local interactive Three.js 3D engineering showcase.
 
-1. `01_Cute_N20_4WD` — 150 mm-class compact 4WD rover using N20 motors.
-2. `02_Rugged_37D_Future_Proof` — 360 x 290 mm modular 4WD rover using 37D-class encoder motors.
+1. **`01_Cute_N20_4WD`** — 150 mm-class compact indoor 4WD rover (`164.0 × 137.0 × 73.95 mm` overall; 13 validated printable STL exports; 378/378 assembly pairs with 0 interferences).
+2. **`02_Rugged_37D_Future_Proof`** — 360 mm-class modular all-terrain 4WD rover (`360.0 × 322.0 × 190.0 mm` overall; aluminium ladder frame + PETG/ASA modules; 17 validated printable/fabricable STL exports; 630/630 assembly pairs with 0 interferences).
+3. **`showcase/`** — Interactive HTML5 / Three.js 3D CAD showcase for both vehicles with exact mm dimension overlays, camera presets, Open View, Exploded View, component inspector, and side-by-side comparison.
+4. **`ENGINEERING_AUDIT_REPORT.md`** — Complete engineering audit, before-and-after issue summary, dimensional specification sheet, and robotics terrain evaluation.
 
-The SCAD files are intended to be edited in OpenSCAD and exported to STL/3MF.
+## Run the Interactive 3D Showcase Locally
 
-## Important engineering note
-No exact motors have been purchased yet. Therefore both motor interfaces are parameterized/generic rather than pretending that every N20 or 37D motor has identical dimensions.
+```bash
+python3 -m http.server 8000
+```
 
-For the rugged rover, the geometry follows the published 37D family envelope, but the exact purchased motor should be checked before final printing.
+Open **`http://localhost:8000/showcase/`** in any modern browser. All Three.js modules and binary STL meshes are stored locally (no build step or internet connection required).
 
-## Workflow
-1. Open the master SCAD.
-2. Inspect `assembly()`.
-3. Select an individual module.
-4. F6 render.
-5. Export STL.
-6. Print one fit-check part.
-7. Verify the purchased motor/wheel/battery.
-8. Freeze dimensions.
-9. Print the complete set.
+## Important Engineering Note
+Both designs are geometrically validated parametric prototypes (**0 solid interferences**, **0 triangle self-intersections**, all individual exports watertight and manifold at `Z_min = 0`). Exact purchased motor SKUs (N20 and 37D/JGB37-520), battery packs, controller/driver PCBs, and printer tolerances must still be measured and verified with a fit-test print before final full-set production.
+
+## CAD Workflow
+1. Inspect `ENGINEERING_AUDIT_REPORT.md` and each rover's `README.md`.
+2. Verify purchased motor, wheel/hub, battery, and PCB measurements; update centralized parameters in the master `.scad` if needed.
+3. Re-export and validate using each project's `audit/tooling/` scripts (`OpenSCAD --backend=Manifold`).
+4. Print a fit coupon and one motor mount + wheel hub test set before printing the complete vehicle.

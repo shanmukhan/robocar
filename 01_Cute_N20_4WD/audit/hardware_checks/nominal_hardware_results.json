@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-10-10T10:57:40.767251+00:00",
-  "source_sha256": "5b93f8ecde6941c00b0bfbacb356c0b4777d9e04ad2e35564c2c5153b0b3768a",
+  "generated_at_utc": "2026-12-20T19:03:25.975611+00:00",
+  "source_sha256": "034699deb45916d8234925ff7032a1ef3ba50f09d201f7b00232c143f331cd4b",
   "source_changed_during_checks": false,
   "method": "OpenSCAD Manifold solid intersections against an untouched source snapshot.",
   "assumptions": [
@@ -17,15 +17,15 @@
     {
       "name": "camera_heads_tools",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/camera_heads_tools.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
@@ -33,12 +33,12 @@
       "positive_volume_collision": false,
       "bounds_mm": [
         [
-          -5.1875552267539256,
-          -16.386981401023103,
+          -5.23659142533066,
+          -16.474309896188423,
           3.0
         ],
         [
-          11.204611866704173,
+          11.299515421040637,
           16.472116199150506,
           3.0
         ]
@@ -50,15 +50,15 @@
     {
       "name": "tof_heads_tools",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/tof_heads_tools.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
@@ -83,15 +83,15 @@
     {
       "name": "bumper_heads_tools",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/bumper_heads_tools.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
@@ -116,28 +116,28 @@
     {
       "name": "motor_heads_allen_tools",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/motor_heads_allen_tools.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
-      "intersection_volume_mm3": 3.789561257387201e-14,
+      "intersection_volume_mm3": 0.0,
       "positive_volume_collision": false,
       "bounds_mm": [
         [
-          -15.27443693427675,
-          -18.797778552979533,
+          -15.275324513005565,
+          -18.77735356545581,
           3.0
         ],
         [
-          15.269766217193617,
+          15.27955400900463,
           -13.605426016809181,
           6.0
         ]
@@ -149,15 +149,15 @@
     {
       "name": "hub_hardware_printed_material",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_hardware_printed_material.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
@@ -182,15 +182,15 @@
     {
       "name": "hub_radial_vs_axial_hardware",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.scad"
       ],
       "returncode": 1,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/hub_radial_vs_axial_hardware.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": true,
@@ -202,15 +202,15 @@
     {
       "name": "flush_hub_bolts_vs_saddles",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.scad"
       ],
       "returncode": 1,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/flush_hub_bolts_vs_saddles.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": true,
@@ -222,15 +222,15 @@
     {
       "name": "control_bad_radial_angle_zero",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_bad_radial_angle_zero.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
@@ -255,30 +255,30 @@
     {
       "name": "control_unspaced_m3x16_vs_saddles",
       "command": [
-        "/private/tmp/cute-OpenSCAD.app/Contents/MacOS/OpenSCAD",
+        "/tmp/openscad-tool/openscad-cli",
         "--backend=Manifold",
         "-o",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.stl",
-        "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.scad"
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.stl",
+        "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.scad"
       ],
       "returncode": 0,
-      "log": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.log",
-      "source": "/Users/shanmukhan/Developer/repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.scad",
+      "log": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.log",
+      "source": "/home/kesava/Repo/robocar/01_Cute_N20_4WD/audit/hardware_checks/control_unspaced_m3x16_vs_saddles.scad",
       "diagnostics": [],
       "renderer_ok": true,
       "empty": false,
-      "intersection_volume_mm3": 63.5717709038174,
+      "intersection_volume_mm3": 63.57177090381746,
       "positive_volume_collision": true,
       "bounds_mm": [
         [
           -61.29422863405995,
           -54.0,
-          7.0
+          5.0
         ],
         [
           61.29422863405995,
           54.0,
-          14.5
+          12.5
         ]
       ],
       "watertight": true,

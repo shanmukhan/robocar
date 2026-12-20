@@ -19,6 +19,7 @@ def load_mesh(p):
     return trimesh.Trimesh(vertices=v,faces=inv[raw.faces],process=False)
 def solid(mesh):
     return m.Manifold(m.Mesh64(vert_properties=np.ascontiguousarray(mesh.vertices,dtype=np.float64),tri_verts=np.ascontiguousarray(mesh.faces,dtype=np.uint64)))
+NO_ERROR={'Error.NoError','No error'}
 def matrix(i):
     a=np.eye(4)
     if 1<=i<=16:
@@ -27,7 +28,7 @@ def matrix(i):
             a[1,1]=sy;a[:3,3]=[sx*52,sy*52.5,4]
         else:
             a[:3,:3]=[[1,0,0],[0,0,sy],[0,-sy,0]]
-            a[:3,3]=[sx*52,sy*54.5,17.5]
+            a[:3,3]=[sx*52,sy*54.5,15.5]
     elif i==17:a[:3,3]=[0,0,4]
     elif i==18:a[:3,3]=[0,0,38]
     elif 19<=i<=22:a[:3,3]=[[-50,-14],[-50,14],[50,-14],[50,14]][i-19]+[4]
@@ -57,7 +58,7 @@ def main():
         if p.stem=='assembly':continue
         r=inspect(p);r['path']=str(p.relative_to(PROJECT))
         expected=EXPECTED_SOLIDS.get(p.stem,1)
-        ok=(r['watertight'] and r['winding_consistent'] and r['is_volume'] and r['all_edges_have_two_faces'] and r['zero_area_faces']==0 and r['duplicate_faces_ignoring_winding']==0 and r['finite_vertex_coordinates'] and r['connected_closed_positive_solids']==expected and abs(r['bounds_mm'][0][2])<1e-6 and r['manifold3d_import_status']=='Error.NoError')
+        ok=(r['watertight'] and r['winding_consistent'] and r['is_volume'] and r['all_edges_have_two_faces'] and r['zero_area_faces']==0 and r['duplicate_faces_ignoring_winding']==0 and r['finite_vertex_coordinates'] and r['connected_closed_positive_solids']==expected and abs(r['bounds_mm'][0][2])<1e-6 and r['manifold3d_import_status'] in NO_ERROR)
         r['expected_solids']=expected;r['pass']=bool(ok)
         if not ok:failures.append(f'Printable topology/origin failed: {p.stem}')
         parts.append(r)
@@ -107,7 +108,7 @@ def main():
         if np.any(high<=low+1e-8):excluded_aabb+=1;continue
         overlap=solids[i]^solids[j]
         volume=abs(overlap.volume());status=str(overlap.status())
-        item={'a':NAMES[i],'b':NAMES[j],'volume_mm3':volume,'status':status,'pass':volume<0.001 and status=='Error.NoError'}
+        item={'a':NAMES[i],'b':NAMES[j],'volume_mm3':volume,'status':status,'pass':volume<0.001 and status in NO_ERROR}
         intersections.append(item)
         if not item['pass']:failures.append(f'Interference {NAMES[i]} / {NAMES[j]}: {volume:.6f} mm3 ({status})')
     master=inspect(PROJECT/'cute_rover_complete.stl');master['path']='cute_rover_complete.stl'
@@ -149,7 +150,7 @@ def main():
         'printable_parts':parts,'placed_components':component_reports,'local_placed_equivalence':equivalence,
         'assembly_pair_count':pairs,'pairs_excluded_by_nonoverlapping_aabbs':excluded_aabb,'boolean_intersections':intersections,
         'service_paths':service_checks,'sampled_wheel_rotations':rotation_checks,
-        'nominal_dimensions_mm':{'chassis':[150,105,4],'wheel':[45,14],'wheelbase':104,'track':123,'nominal_ground_clearance':5,'shaft_height_above_base':17.5,'gearbox_face_to_wheel':2,'generic_shaft_engagement':6,'deck':[120,76,3],'deck_bottom_z':38,'spacer_height':34,'battery_clear_cavity':[62,32],'battery_floor':2.4,'battery_max_pack_height_with_3mm_top_margin':28.6},
+        'nominal_dimensions_mm':{'chassis':[150,105,4],'wheel':[45,14],'wheelbase':104,'track':123,'nominal_ground_clearance':7,'shaft_height_above_base':15.5,'gearbox_face_to_wheel':2,'generic_shaft_engagement':6,'deck':[120,98,3],'deck_bottom_z':38,'spacer_height':34,'battery_clear_cavity':[62,32],'battery_floor':2.4,'battery_max_pack_height_with_3mm_top_margin':28.6},
         'measured_assembly_bounds_mm':[minimum.tolist(),maximum.tolist()],'measured_assembly_extents_mm':(maximum-minimum).tolist(),
         'static_ground_clearance_mm':float(base.bounds[0][2]-wheel_bounds[:,2].min()),
         'visual_assembly_mesh':master,'failures':failures,'pass':not failures}

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robocar CAD Engineering Showcase — Cute N20 &amp; Rugged 37D 4WD Rovers</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#overview">
+        <span class="brand-mark">RC</span>
+        <span>Robocar CAD Engineering Showcase</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#vehicle-cute">Cute N20 4WD</a>
+        <a href="#vehicle-rugged">Rugged 37D 4WD</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#audit-summary">Audit &amp; Fixes</a>
+      </nav>
+      <span class="nav-badge">0 Solid Interferences · CAD Verified</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Overview -->
+    <section id="overview" class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <span class="eyebrow">Parametric OpenSCAD · Manifold STL · Engineering Audit</span>
+            <h1>Dual 4WD Robotics Platform<br />Interactive 3D CAD Showcase</h1>
+            <p class="hero-desc">
+              Complete mechanical inspection, parametric CAD correction, and interactive 3D engineering presentation
+              for two complementary 4WD rovers. Every dimension, bounding box, exploded assembly, and component
+              specification below is derived directly from validated OpenSCAD Manifold exports in millimetres.
+            </p>
+          </div>
+          <div class="kpi-grid" aria-label="Validation metrics">
+            <div class="kpi-card">
+              <div class="kpi-val">1,008 / 0</div>
+              <div class="kpi-label">Component pairs checked / solid interferences</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">30 Parts</div>
+              <div class="kpi-label">Watertight, manifold, 0-crossing STL exports</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">64 Solids</div>
+              <div class="kpi-label">Individually inspectable 3D assembly components</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">mm (Z-Up)</div>
+              <div class="kpi-label">Unified CAD datum: Front −X, Axle Y, Base Z=0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="overview-grid">
+          <article class="overview-card">
+            <div class="overview-thumb">
+              <img src="../01_Cute_N20_4WD/cute_rover_assembled_preview.png" alt="Cute N20 4WD Rover corrected CAD render" loading="eager" />
+            </div>
+            <div class="overview-body">
+              <div>
+                <span class="tag-pill tag-cute">Vehicle 01 · Compact Indoor</span>
+                <h2>Cute N20 4WD Rover</h2>
+                <p>
+                  Compact 150 mm-class PETG desktop rover with four N20 geared motors, 45 mm grooved wheels,
+                  98 mm supported upper deck, USB-C 2S charger cradle, ESP32-S3 carrier, forward camera, and 3× ToF bar.
+                </p>
+              </div>
+              <div class="mini-metrics">
+                <span><strong>L×W×H</strong>164 × 137 × 74.0 mm</span>
+                <span><strong>WB</strong>104 mm</span>
+                <span><strong>Track</strong>123 mm</span>
+                <span><strong>Clear</strong>7.0 mm</span>
+              </div>
+              <div>
+                <a class="btn-primary btn-cute" href="#vehicle-cute">Inspect Cute N20 in 3D →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="overview-card">
+            <div class="overview-thumb">
+              <img src="../02_Rugged_37D_Future_Proof/rugged_rover_assembled_preview.png" alt="Rugged 37D 4WD Rover corrected CAD render" loading="eager" />
+            </div>
+            <div class="overview-body">
+              <div>
+                <span class="tag-pill tag-rugged">Vehicle 02 · All-Terrain Modular</span>
+                <h2>Rugged 37D 4WD Rover</h2>
+                <p>
+                  Modular 360 mm-class outdoor rover with machined 24 × 24 mm aluminium ladder frame, four 37D
+                  encoder motors, 100 mm off-road tyres, low-CoG battery bay, Pi 5 + ESP32-S3 deck, and 360° LiDAR mast.
+                </p>
+              </div>
+              <div class="mini-metrics">
+                <span><strong>L×W×H</strong>360 × 322 × 190 mm</span>
+                <span><strong>WB</strong>230 mm</span>
+                <span><strong>Track</strong>290 mm</span>
+                <span><strong>Clear</strong>24.0 mm</span>
+              </div>
+              <div>
+                <a class="btn-primary btn-rugged" href="#vehicle-rugged">Inspect Rugged 37D in 3D →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- VEHICLE 1: CUTE N20 4WD ROVER -->
+    <!-- ================================================================== -->
+    <section id="vehicle-cute" class="vehicle-section" data-vehicle="cute">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="tag-pill tag-cute">Vehicle 01 · 01_Cute_N20_4WD</span>
+            <h2>Cute N20 4WD Rover — Interactive 3D CAD Studio</h2>
+            <p>150 mm-class indoor differential-drive platform with 28 placed CAD solids, zero-overhang 98 mm deck, and 7 mm ground clearance.</p>
+          </div>
+          <div class="verified-strip" data-role="verified-chips"></div>
+        </div>
+
+        <div class="studio-shell">
+          <div class="viewer-card">
+            <div class="viewer-toolbar">
+              <div class="btn-group" role="group" aria-label="Cute rover view mode">
+                <span class="toolbar-label">Mode</span>
+                <button type="button" class="ctrl-btn mode-btn active" data-mode="standard">Standard</button>
+                <button type="button" class="ctrl-btn mode-btn" data-mode="open">Open View</button>
+                <button type="button" class="ctrl-btn mode-btn" data-mode="exploded">Exploded View</button>
+              </div>
+              <div class="btn-group" role="group" aria-label="Cute rover camera views">
+                <span class="toolbar-label">Camera</span>
+                <button type="button" class="ctrl-btn active" data-cam="iso">Iso</button>
+                <button type="button" class="ctrl-btn" data-cam="front">Front</button>
+                <button type="button" class="ctrl-btn" data-cam="rear">Rear</button>
+                <button type="button" class="ctrl-btn" data-cam="left">Left</button>
+                <button type="button" class="ctrl-btn" data-cam="right">Right</button>
+                <button type="button" class="ctrl-btn" data-cam="top">Top</button>
+                <button type="button" class="ctrl-btn" data-cam="bottom">Bottom</button>
+                <button type="button" class="ctrl-btn" data-cam="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="open-bar" data-role="open-bar">
+              <span><strong>Open View:</strong> Upper deck, ESP32 carrier, camera &amp; USB-C cradle opened to expose lower battery tray, N20 saddles &amp; motor envelopes.</span>
+              <div class="btn-group">
+                <button type="button" class="ctrl-btn active" data-open-style="hide">Remove Deck</button>
+                <button type="button" class="ctrl-btn" data-open-style="ghost">Ghost Deck (14%)</button>
+              </div>
+            </div>
+
+            <div class="explode-bar" data-role="explode-bar">
+              <label for="cute-explode"><strong>Explode Separation:</strong></label>
+              <input id="cute-explode" type="range" min="0" max="100" value="100" data-role="explode-slider" />
+              <span class="mono" data-role="explode-pct">100%</span>
+              <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+                <input type="checkbox" checked data-role="explode-labels" />
+                <span>Part Labels</span>
+              </label>
+            </div>
+
+            <div class="viewport-stage" data-role="viewport-stage">
+              <div class="loading-overlay" data-role="loading-overlay">
+                <div class="mono" data-role="loading-text">Loading Cute N20 STL geometry…</div>
+                <div class="progress-track"><div class="progress-fill" data-role="progress-fill"></div></div>
+              </div>
+              <div class="error-overlay hidden" data-role="error-overlay">
+                <strong>3D Model Load Error</strong>
+                <p data-role="error-msg" style="max-width:44ch;margin:0;font-size:0.84rem;color:var(--ink-muted);"></p>
+              </div>
+              <div class="viewport-hud">
+                <span class="hud-pill">Drag: Rotate · Scroll: Zoom · Right-Drag: Pan · Click Part: Inspect</span>
+                <span class="hud-pill mono">Front: −X · Units: mm</span>
+              </div>
+            </div>
+
+            <div class="viewer-footer">
+              <div class="dim-legend">
+                <span class="legend-dot overall">Overall Dimensions</span>
+                <span class="legend-dot drivetrain">Drivetrain / Clearance</span>
+                <span class="legend-dot component">Component Dimensions</span>
+              </div>
+              <span class="mono">Source: 01_Cute_N20_4WD/cute_rover_complete.scad</span>
+            </div>
+          </div>
+
+          <aside class="studio-sidebar">
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>CAD Dimension Overlays (mm)</h3>
+                <div class="btn-group">
+                  <button type="button" class="ctrl-btn" data-action="dims-all">Show All</button>
+                  <button type="button" class="ctrl-btn" data-action="dims-none">Hide All</button>
+                </div>
+              </div>
+              <div class="side-panel-body">
+                <div class="dim-toggle-grid" data-role="dim-toggles"></div>
+              </div>
+            </div>
+
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>Component Inspector</h3>
+                <button type="button" class="ctrl-btn" data-action="parts-show-all">Show All Parts</button>
+              </div>
+              <div class="side-panel-body">
+                <div class="inspector-box" data-role="inspector-box">
+                  <p class="inspector-empty">Click any 3D component on the rover or select a part below to inspect its exact CAD dimensions, volume, and visibility.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>Assembly Tree (28 CAD Solids)</h3>
+                <span class="mono" style="font-size:0.72rem;color:var(--ink-soft);">Click to highlight</span>
+              </div>
+              <div class="side-panel-body" style="padding:0.5rem;">
+                <div class="part-list" data-role="part-list"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="details-grid">
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Technical Specifications — Cute N20 4WD</h3>
+              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft);">Derived from validated CAD</span>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table">
+                <tbody data-role="spec-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Orthographic CAD Verification</h3>
+              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft);">Top (XY) &amp; Side (XZ)</span>
+            </div>
+            <figure class="ortho-figure">
+              <img src="../01_Cute_N20_4WD/audit/assembly_dimensions.png" alt="Cute N20 orthographic CAD dimensions" loading="lazy" />
+              <figcaption>
+                Generated directly from exported component STLs. Silver rectangular blocks represent generic N20
+                motor clearance envelopes; actual purchased PCBs, battery pack, wiring, and M3 fasteners are omitted
+                and flagged as pending physical hardware freeze.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- VEHICLE 2: RUGGED 37D 4WD ROVER -->
+    <!-- ================================================================== -->
+    <section id="vehicle-rugged" class="vehicle-section" data-vehicle="rugged">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="tag-pill tag-rugged">Vehicle 02 · 02_Rugged_37D_Future_Proof</span>
+            <h2>Rugged 37D 4WD Rover — Interactive 3D CAD Studio</h2>
+            <p>360 mm-class modular outdoor autonomy platform with aluminium ladder frame, 36 placed CAD solids, 24 mm clearance, and 360° LiDAR mast.</p>
+          </div>
+          <div class="verified-strip" data-role="verified-chips"></div>
+        </div>
+
+        <div class="studio-shell">
+          <div class="viewer-card">
+            <div class="viewer-toolbar">
+              <div class="btn-group" role="group" aria-label="Rugged rover view mode">
+                <span class="toolbar-label">Mode</span>
+                <button type="button" class="ctrl-btn mode-btn active" data-mode="standard">Standard</button>
+                <button type="button" class="ctrl-btn mode-btn" data-mode="open">Open View</button>
+                <button type="button" class="ctrl-btn mode-btn" data-mode="exploded">Exploded View</button>
+              </div>
+              <div class="btn-group" role="group" aria-label="Rugged rover camera views">
+                <span class="toolbar-label">Camera</span>
+                <button type="button" class="ctrl-btn active" data-cam="iso">Iso</button>
+                <button type="button" class="ctrl-btn" data-cam="front">Front</button>
+                <button type="button" class="ctrl-btn" data-cam="rear">Rear</button>
+                <button type="button" class="ctrl-btn" data-cam="left">Left</button>
+                <button type="button" class="ctrl-btn" data-cam="right">Right</button>
+                <button type="button" class="ctrl-btn" data-cam="top">Top</button>
+                <button type="button" class="ctrl-btn" data-cam="bottom">Bottom</button>
+                <button type="button" class="ctrl-btn" data-cam="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="open-bar" data-role="open-bar">
+              <span><strong>Open View:</strong> Upper electronics deck, Pi 5 / ESP32 / LiDAR stack &amp; side panels opened to expose aluminium frame, 4× 37D motors, L-brackets &amp; low-CoG battery bay.</span>
+              <div class="btn-group">
+                <button type="button" class="ctrl-btn active" data-open-style="hide">Remove Deck &amp; Panels</button>
+                <button type="button" class="ctrl-btn" data-open-style="ghost">Ghost Shell (14%)</button>
+              </div>
+            </div>
+
+            <div class="explode-bar" data-role="explode-bar">
+              <label for="rugged-explode"><strong>Explode Separation:</strong></label>
+              <input id="rugged-explode" type="range" min="0" max="100" value="100" data-role="explode-slider" />
+              <span class="mono" data-role="explode-pct">100%</span>
+              <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+                <input type="checkbox" checked data-role="explode-labels" />
+                <span>Part Labels</span>
+              </label>
+            </div>
+
+            <div class="viewport-stage" data-role="viewport-stage">
+              <div class="loading-overlay" data-role="loading-overlay">
+                <div class="mono" data-role="loading-text">Loading Rugged 37D STL geometry…</div>
+                <div class="progress-track"><div class="progress-fill" data-role="progress-fill"></div></div>
+              </div>
+              <div class="error-overlay hidden" data-role="error-overlay">
+                <strong>3D Model Load Error</strong>
+                <p data-role="error-msg" style="max-width:44ch;margin:0;font-size:0.84rem;color:var(--ink-muted);"></p>
+              </div>
+              <div class="viewport-hud">
+                <span class="hud-pill">Drag: Rotate · Scroll: Zoom · Right-Drag: Pan · Click Part: Inspect</span>
+                <span class="hud-pill mono">Front: −X · Units: mm</span>
+              </div>
+            </div>
+
+            <div class="viewer-footer">
+              <div class="dim-legend">
+                <span class="legend-dot overall">Overall Dimensions</span>
+                <span class="legend-dot drivetrain">Drivetrain / Clearance</span>
+                <span class="legend-dot component">Component Dimensions</span>
+              </div>
+              <span class="mono">Source: 02_Rugged_37D_Future_Proof/rugged_rover_complete.scad</span>
+            </div>
+          </div>
+
+          <aside class="studio-sidebar">
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>CAD Dimension Overlays (mm)</h3>
+                <div class="btn-group">
+                  <button type="button" class="ctrl-btn" data-action="dims-all">Show All</button>
+                  <button type="button" class="ctrl-btn" data-action="dims-none">Hide All</button>
+                </div>
+              </div>
+              <div class="side-panel-body">
+                <div class="dim-toggle-grid" data-role="dim-toggles"></div>
+              </div>
+            </div>
+
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>Component Inspector</h3>
+                <button type="button" class="ctrl-btn" data-action="parts-show-all">Show All Parts</button>
+              </div>
+              <div class="side-panel-body">
+                <div class="inspector-box" data-role="inspector-box">
+                  <p class="inspector-empty">Click any 3D component on the rover or select a part below to inspect its exact CAD dimensions, volume, and visibility.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="side-panel-card">
+              <div class="side-panel-head">
+                <h3>Assembly Tree (36 CAD Solids)</h3>
+                <span class="mono" style="font-size:0.72rem;color:var(--ink-soft);">Click to highlight</span>
+              </div>
+              <div class="side-panel-body" style="padding:0.5rem;">
+                <div class="part-list" data-role="part-list"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="details-grid">
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Technical Specifications — Rugged 37D 4WD</h3>
+              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft);">Derived from validated CAD</span>
+            </div>
+            <div class="table-wrap">
+              <table class="spec-table">
+                <tbody data-role="spec-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Orthographic CAD Verification</h3>
+              <span class="mono" style="font-size:0.74rem;color:var(--ink-soft);">Top (XY) &amp; Side (XZ)</span>
+            </div>
+            <figure class="ortho-figure">
+              <img src="../02_Rugged_37D_Future_Proof/audit/assembly_dimensions.png" alt="Rugged 37D orthographic CAD dimensions" loading="lazy" />
+              <figcaption>
+                Generated directly from exported component STLs. All 630 placed-part pairs pass Boolean intersection
+                checks (&lt;0.001 mm³). Optional 626-2RS shaft bearing block is exported separately for extended-shaft
+                builds and omitted from the default 20 mm direct-drive shaft to preserve 12 mm D-hub engagement.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SIDE-BY-SIDE VEHICLE COMPARISON -->
+    <!-- ================================================================== -->
+    <section id="comparison" class="compare-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Direct Engineering Matrix</span>
+            <h2>Side-by-Side Vehicle Comparison</h2>
+            <p>Measured geometry, structural mechanics, compute stack, sensor expandability, and terrain suitability derived from both corrected CAD masters.</p>
+          </div>
+        </div>
+
+        <div class="data-card">
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Engineering Axis</th>
+                  <th scope="col" class="col-cute">Car 1: Cute N20 4WD</th>
+                  <th scope="col" class="col-rugged">Car 2: Rugged 37D 4WD</th>
+                  <th scope="col">Key Engineering Distinction</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- ENGINEERING AUDIT & BEFORE/AFTER SUMMARY -->
+    <!-- ================================================================== -->
+    <section id="audit-summary" class="audit-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Phase 2 &amp; Phase 3 Validation</span>
+            <h2>Key Engineering Defects Resolved</h2>
+            <p>Original baselines are preserved intact under each project's <span class="mono">audit/baseline/</span> directory. Full report: <span class="mono">ENGINEERING_AUDIT_REPORT.md</span>.</p>
+          </div>
+        </div>
+
+        <div class="audit-grid">
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Car 1 — Cute N20 4WD Improvements</h3>
+              <span class="tag-pill tag-cute">378 pairs · 0 collisions</span>
+            </div>
+            <ul class="audit-list">
+              <li><strong>Eliminated 9.4 mm USB-C cradle overhang:</strong> Widened upper electronics deck from 76 mm to 98 mm (still 7 mm inside 105 mm chassis and 5.5 mm clear of tyres) with symmetrical rear-left M3 accessory holes for DRV8833 motor drivers.</li>
+              <li><strong>Calibrated N20 axial fit &amp; rear stop wall:</strong> Added <span class="mono">MOTOR_AXIAL_CLEARANCE = 0.4 mm</span> (replacing 0.02 mm Boolean EPS) and doubled rear stop wall thickness from fragile 0.98 mm to 2.0 mm (4 nozzle perimeters) while preserving 1.1 mm standoff clearance.</li>
+              <li><strong>Increased practical ground clearance:</strong> Raised nominal underside clearance from 5.0 mm to 7.0 mm (6.95 mm static tread) so standard M3 nuts below the 4 mm base retain ~4.5 mm clearance over indoor tile seams.</li>
+              <li><strong>Cleaned dead code &amp; re-validated:</strong> Removed unused <span class="mono">camera_front_mount()</span> alias and passed all 13/13 manifold/self-intersection checks, 9/9 nominal hardware tool probes, and 31/31 USB-C charger access checks.</li>
+            </ul>
+          </div>
+
+          <div class="data-card">
+            <div class="data-card-head">
+              <h3>Car 2 — Rugged 37D 4WD Complete Rebuild</h3>
+              <span class="tag-pill tag-rugged">630 pairs · 0 collisions</span>
+            </div>
+            <ul class="audit-list">
+              <li><strong>Unified axes &amp; real aluminium ladder frame:</strong> Rotated crossmembers 90° to connect rails flush at X = ±66 mm, milled Ø39 mm semicircular motor clearance pockets into side rails (6.5 mm solid aluminium web beneath), and raised ground clearance from 0 mm to 24.0 mm.</li>
+              <li><strong>Fixed 37D drivetrain &amp; wheel coupling:</strong> Corrected Pololu 37D bolt circle from wrong R=17.9 mm to exact R=15.5 mm hexagon (Ø31 mm PCD) with Ø14 mm pilot bore, built 6 mm L-brackets with recessed M3 counterbores, true 6 mm D-shaft locking hubs + radial M4 set screw, and matched 100 mm wheel hub pockets/bolt patterns.</li>
+              <li><strong>Grounded floating stacks &amp; fixed cavities:</strong> Flipped inverted battery tray to solid 4 mm floor with external M4 mounting ears centered low between motors, added 4× 60 mm deck standoffs, true M2.5 Pi 5 risers + through-ventilation, and through-cut cable slots.</li>
+              <li><strong>Corrected LiDAR, sensors, bumpers &amp; panels:</strong> Seated LiDAR mast on deck with full-height Ø16 mm cable bore and support-free 45° top flange under LiDAR plate; moved bumpers, 3× ToF bar, and camera to true −X front; fixed 4 mm wheel-clearing side panels and `$fn=96` across all 18 wrappers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Robocar Dual-Vehicle Engineering Audit &amp; 3D CAD Showcase · All dimensions verified in millimetres from OpenSCAD Manifold exports.</div>
+      <div>Run locally: <span class="code-pill">python3 -m http.server 8000</span> → <span class="code-pill">http://localhost:8000/showcase/</span></div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

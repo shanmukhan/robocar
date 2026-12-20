@@ -1,0 +1,2083 @@
+{
+  "generated_at_utc": "2026-12-20T19:09:46.535556+00:00",
+  "method": "Independent float64 triangle-level inspection: BVH/AABB broad phase; mutual plane/line interval overlap for transverse crossings; projected convex polygon clipping for coplanar positive-area overlap. Exact-equal vertices are indexed together without changing coordinates. Shared-edge intersections are excluded only when limited to their expected common edge. Shared-vertex pairs remain checked for overlap beyond their common vertex. No repair, mesh simplification, approximate welding, or normal correction is performed.",
+  "epsilon_mm": 1e-08,
+  "scope": "Individual exports/*.stl printable meshes only; complete assembled STL is visual-only and excluded.",
+  "limitations": "Numerical diagnostic, not an exact-predicate CGAL certificate. Positive-length crossings <= epsilon, coplanar overlap areas <= epsilon times the larger triangle extent, isolated point/edge contacts, and near-parallel normals below 1e-12 may remain unreported. ASCII STL rounding is preserved. Separate topology/normal checks, hardware interference checks and manufacturing review remain necessary.",
+  "reference_definition": "https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__intersection__grp.html",
+  "numpy_version": "2.5.5",
+  "trimesh_version": "5.2.5",
+  "controls": {
+    "purpose": "Mechanically relevant detection controls: two 10 mm solids overlapping by 1 mm with offset faces, two with aligned coplanar faces overlapping by 1 mm, and two separated by 0.1 mm. These synthetic controls do not modify project meshes.",
+    "overlapping_boxes": {
+      "triangles": 24,
+      "candidate_triangle_pairs": 132,
+      "pairs_with_shared_exact_vertices": 92,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 14,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 14,
+      "examples_first_25": [
+        {
+          "triangle_ids": [
+            10,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.25,
+                -4.75
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                5.25,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.5
+        },
+        {
+          "triangle_ids": [
+            11,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.25,
+                -4.75
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                5.25,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.25
+        },
+        {
+          "triangle_ids": [
+            13,
+            10
+          ],
+          "triangles_mm": [
+            [
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ],
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            17,
+            10
+          ],
+          "triangles_mm": [
+            [
+              [
+                14.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ]
+            ],
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.5
+        },
+        {
+          "triangle_ids": [
+            17,
+            11
+          ],
+          "triangles_mm": [
+            [
+              [
+                14.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ]
+            ],
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.25
+        },
+        {
+          "triangle_ids": [
+            10,
+            15
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.25,
+                -4.75
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            9,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.25,
+                -4.75
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                5.25,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.75
+        },
+        {
+          "triangle_ids": [
+            6,
+            13
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.25
+        },
+        {
+          "triangle_ids": [
+            6,
+            17
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.75
+        },
+        {
+          "triangle_ids": [
+            9,
+            15
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.25,
+                -4.75
+              ],
+              [
+                14.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 0.25
+        },
+        {
+          "triangle_ids": [
+            6,
+            12
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                5.25,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 8.75
+        },
+        {
+          "triangle_ids": [
+            14,
+            7
+          ],
+          "triangles_mm": [
+            [
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                5.25,
+                5.25
+              ],
+              [
+                4.0,
+                5.25,
+                -4.75
+              ]
+            ],
+            [
+              [
+                -5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            14,
+            9
+          ],
+          "triangles_mm": [
+            [
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ],
+              [
+                4.0,
+                5.25,
+                5.25
+              ],
+              [
+                4.0,
+                5.25,
+                -4.75
+              ]
+            ],
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 8.75
+        },
+        {
+          "triangle_ids": [
+            4,
+            12
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                -4.75,
+                5.25
+              ],
+              [
+                4.0,
+                5.25,
+                5.25
+              ],
+              [
+                4.0,
+                -4.75,
+                -4.75
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        }
+      ],
+      "elapsed_seconds": 0.018
+    },
+    "coplanar_overlap_boxes": {
+      "triangles": 24,
+      "candidate_triangle_pairs": 188,
+      "pairs_with_shared_exact_vertices": 92,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 36,
+      "coplanar_overlap_pairs": 12,
+      "transverse_crossing_pairs": 24,
+      "examples_first_25": [
+        {
+          "triangle_ids": [
+            10,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            11,
+            18
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            11,
+            19
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            11,
+            21
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            13,
+            10
+          ],
+          "triangles_mm": [
+            [
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            17,
+            10
+          ],
+          "triangles_mm": [
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            10,
+            15
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            11,
+            16
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 9.0
+        },
+        {
+          "triangle_ids": [
+            6,
+            18
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            8,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            8,
+            21
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            7,
+            19
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            9,
+            20
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            9,
+            19
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 9.0,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            9,
+            21
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            6,
+            17
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            6,
+            16
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 9.0,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            8,
+            15
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                5.0,
+                -5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 9.0,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            7,
+            16
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            5,
+            18
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            4,
+            19
+          ],
+          "triangles_mm": [
+            [
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                5.0,
+                5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                5.0
+              ],
+              [
+                14.0,
+                5.0,
+                5.0
+              ],
+              [
+                4.0,
+                5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            1,
+            13
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            1,
+            15
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                5.0,
+                -5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "transverse_segment_intersection",
+          "intersection_length_mm": 1.0
+        },
+        {
+          "triangle_ids": [
+            5,
+            13
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 9.0,
+          "area_detection_threshold_mm2": 1e-07
+        },
+        {
+          "triangle_ids": [
+            5,
+            17
+          ],
+          "triangles_mm": [
+            [
+              [
+                5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                -5.0,
+                -5.0,
+                5.0
+              ],
+              [
+                5.0,
+                -5.0,
+                -5.0
+              ]
+            ],
+            [
+              [
+                14.0,
+                -5.0,
+                5.0
+              ],
+              [
+                4.0,
+                -5.0,
+                5.0
+              ],
+              [
+                14.0,
+                -5.0,
+                -5.0
+              ]
+            ]
+          ],
+          "shared_exact_vertices": 0,
+          "type": "coplanar_area_overlap",
+          "projected_overlap_area_mm2": 0.5,
+          "area_detection_threshold_mm2": 1e-07
+        }
+      ],
+      "elapsed_seconds": 0.024
+    },
+    "separated_boxes": {
+      "triangles": 24,
+      "candidate_triangle_pairs": 108,
+      "pairs_with_shared_exact_vertices": 92,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 0.015
+    },
+    "passed": true
+  },
+  "meshes": [
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/battery_tray.stl",
+      "sha256": "baf3d601748019c12aba887e9da140c69632f743200301353aecf6cd5a28fc6e",
+      "unchanged_during_check": true,
+      "triangles": 2934,
+      "candidate_triangle_pairs": 89866,
+      "pairs_with_shared_exact_vertices": 52821,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 5.917
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/bumper.stl",
+      "sha256": "0dd89225ce016b9dcd5f2fb44bde4a638943aee1cd51df8f0508ecb9ee889c21",
+      "unchanged_during_check": true,
+      "triangles": 2770,
+      "candidate_triangle_pairs": 162125,
+      "pairs_with_shared_exact_vertices": 65158,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 10.271
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/camera_mount.stl",
+      "sha256": "955ac0a88503a56dd15eddd27fafd3039f53434f31808b20e70dc413770026ca",
+      "unchanged_during_check": true,
+      "triangles": 1860,
+      "candidate_triangle_pairs": 53833,
+      "pairs_with_shared_exact_vertices": 25029,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 3.712
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/cross_member.stl",
+      "sha256": "bda7a37e67753d81628f8f532e61fd7808810b624cfe71e2edad38bb985198bb",
+      "unchanged_during_check": true,
+      "triangles": 4648,
+      "candidate_triangle_pairs": 172356,
+      "pairs_with_shared_exact_vertices": 77439,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 10.429
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/deck_standoffs.stl",
+      "sha256": "1f2a0967b0fbd4f361b5cb073e6b121ddc22f5d4a7e9db962b5dd63184aef266",
+      "unchanged_during_check": true,
+      "triangles": 3072,
+      "candidate_triangle_pairs": 26048,
+      "pairs_with_shared_exact_vertices": 20528,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 1.584
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/electronics_tray.stl",
+      "sha256": "ec58710c5dd0d0ed766facfedc9593def761ea1d4ca6c6cabc5620f115522084",
+      "unchanged_during_check": true,
+      "triangles": 13240,
+      "candidate_triangle_pairs": 901796,
+      "pairs_with_shared_exact_vertices": 184152,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 47.591
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/esp32_mount.stl",
+      "sha256": "94c4d96fbe7d41280f132f8d707137fd86ea804fed5c0515ea3c8c7505345ac0",
+      "unchanged_during_check": true,
+      "triangles": 3568,
+      "candidate_triangle_pairs": 125930,
+      "pairs_with_shared_exact_vertices": 55478,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 7.143
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_mast.stl",
+      "sha256": "2111abe60ec045651ea7aa692951d537b27c3fe4412a1abaca96182942c044b7",
+      "unchanged_during_check": true,
+      "triangles": 4964,
+      "candidate_triangle_pairs": 238298,
+      "pairs_with_shared_exact_vertices": 74059,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 11.207
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_plate.stl",
+      "sha256": "51cc2b4568530ebdbea079be3c6f95f67c8c8c5a5668813f9233c23c4bd01560",
+      "unchanged_during_check": true,
+      "triangles": 8544,
+      "candidate_triangle_pairs": 344631,
+      "pairs_with_shared_exact_vertices": 100526,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 19.43
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/motor_mount.stl",
+      "sha256": "8054587ec59553ff1406e28e88dd08478615100ddee97690325d4b6f42dc7ea0",
+      "unchanged_during_check": true,
+      "triangles": 6636,
+      "candidate_triangle_pairs": 150228,
+      "pairs_with_shared_exact_vertices": 73965,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 9.244
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/pi5_mount.stl",
+      "sha256": "280543e3e82f13cd2a07e04b599e5e3e678ed6361d0dfbceafa17fc459ad3565",
+      "unchanged_during_check": true,
+      "triangles": 5058,
+      "candidate_triangle_pairs": 231468,
+      "pairs_with_shared_exact_vertices": 71414,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 13.237
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_panel.stl",
+      "sha256": "9164f1c79c206b0d0790c2db592a2d6cc3e11318b53fc7ed9f91b182fe5478e7",
+      "unchanged_during_check": true,
+      "triangles": 1232,
+      "candidate_triangle_pairs": 46878,
+      "pairs_with_shared_exact_vertices": 26634,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 2.965
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_rail.stl",
+      "sha256": "119394e545b36db94bcfe7584e39db0a42aefcf4d76bb1c9146c0980130e3b89",
+      "unchanged_during_check": true,
+      "triangles": 7756,
+      "candidate_triangle_pairs": 538685,
+      "pairs_with_shared_exact_vertices": 131017,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 29.768
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/tof_bracket.stl",
+      "sha256": "a184d3b950cb18605b515738815591ad989cc4db31862d7e198060040496cfc9",
+      "unchanged_during_check": true,
+      "triangles": 2784,
+      "candidate_triangle_pairs": 74892,
+      "pairs_with_shared_exact_vertices": 53706,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 5.009
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel.stl",
+      "sha256": "fdb9d76181ee0364639373bd710d728d8870407207e486af31b47dda1eeb1bda",
+      "unchanged_during_check": true,
+      "triangles": 6938,
+      "candidate_triangle_pairs": 77025,
+      "pairs_with_shared_exact_vertices": 53868,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 4.91
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_bearing_block.stl",
+      "sha256": "cc13f369195fa14900d035981727e8fe1f1d193009f841e8915cac1d5b6ceb4a",
+      "unchanged_during_check": true,
+      "triangles": 2720,
+      "candidate_triangle_pairs": 117837,
+      "pairs_with_shared_exact_vertices": 51834,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 6.954
+    },
+    {
+      "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_hub.stl",
+      "sha256": "7811b0b1b254e2352369373b5c20bb9e0c08b832aa5850513336b13a9e978e14",
+      "unchanged_during_check": true,
+      "triangles": 3618,
+      "candidate_triangle_pairs": 40773,
+      "pairs_with_shared_exact_vertices": 30679,
+      "degenerate_triangles": 0,
+      "finite_coordinates": true,
+      "detected_intersection_pairs": 0,
+      "coplanar_overlap_pairs": 0,
+      "transverse_crossing_pairs": 0,
+      "examples_first_25": [],
+      "elapsed_seconds": 2.646
+    }
+  ],
+  "passed": true,
+  "export_provenance": {
+    "manifest_path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/export_manifest.json",
+    "manifest_sha256": "28aac11ab48d3ee31a41a459ed1c3e06b77ce53a3d5eb8dd78a7f7773435f9bf",
+    "source_sha256": {
+      "rugged_rover_complete.scad": "9d1f183fa43594a3fed2af5a4b06081a3e8f7a5870b8ee73b6eeb5df0223ade0"
+    },
+    "all_checked_meshes_match_successful_export_manifest": true
+  }
+}

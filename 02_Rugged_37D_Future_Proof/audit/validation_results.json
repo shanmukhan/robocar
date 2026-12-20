@@ -1,0 +1,4039 @@
+{
+  "generated_at_utc": "2026-12-20T19:03:14.647200+00:00",
+  "master_source_sha256": "9d1f183fa43594a3fed2af5a4b06081a3e8f7a5870b8ee73b6eeb5df0223ade0",
+  "versions": {
+    "trimesh": "5.2.5",
+    "manifold3d": "4.0.0",
+    "numpy": "2.5.5"
+  },
+  "printable_parts": [
+    {
+      "path": "exports/battery_tray.stl",
+      "sha256": "baf3d601748019c12aba887e9da140c69632f743200301353aecf6cd5a28fc6e",
+      "bytes": 626550,
+      "triangles": 2934,
+      "raw_vertices": 8802,
+      "exact_welded_vertices": 1453,
+      "bounds_mm": [
+        [
+          -104.0,
+          -61.0,
+          0.0
+        ],
+        [
+          104.0,
+          61.0,
+          20.0
+        ]
+      ],
+      "extents_mm": [
+        208.0,
+        122.0,
+        20.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 110365.60314599937,
+      "positive_volume": true,
+      "surface_area_mm2": 58765.02422453196,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2934,
+          "bounds_mm": [
+            [
+              -104.0,
+              -61.0,
+              0.0
+            ],
+            [
+              104.0,
+              61.0,
+              20.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 110365.60314599937
+        }
+      ],
+      "exact_welded_edges": 4401,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2934,
+      "manifold3d_import_volume_mm3": 110365.60314599938,
+      "csg_sha256": "d857f8a5f9a1e79c038a1d5b37d040eebef3b1db375339e885f700706ad76a94",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/bumper.stl",
+      "sha256": "0dd89225ce016b9dcd5f2fb44bde4a638943aee1cd51df8f0508ecb9ee889c21",
+      "bytes": 601670,
+      "triangles": 2770,
+      "raw_vertices": 8310,
+      "exact_welded_vertices": 1375,
+      "bounds_mm": [
+        [
+          -15.0,
+          -121.0,
+          0.0
+        ],
+        [
+          14.0,
+          121.0,
+          30.0
+        ]
+      ],
+      "extents_mm": [
+        29.0,
+        242.0,
+        30.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 111243.45656839764,
+      "positive_volume": true,
+      "surface_area_mm2": 25192.365991776307,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2770,
+          "bounds_mm": [
+            [
+              -15.0,
+              -121.0,
+              0.0
+            ],
+            [
+              14.0,
+              121.0,
+              30.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 111243.45656839764
+        }
+      ],
+      "exact_welded_edges": 4155,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2770,
+      "manifold3d_import_volume_mm3": 111243.45656839763,
+      "csg_sha256": "bb564325d5fe306374383d02013fe8990b8671230a1e5e88b4aff98ac4271529",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/camera_mount.stl",
+      "sha256": "955ac0a88503a56dd15eddd27fafd3039f53434f31808b20e70dc413770026ca",
+      "bytes": 405143,
+      "triangles": 1860,
+      "raw_vertices": 5580,
+      "exact_welded_vertices": 918,
+      "bounds_mm": [
+        [
+          -38.0,
+          -28.0,
+          0.0
+        ],
+        [
+          0.0,
+          28.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        38.0,
+        56.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13255.180937832447,
+      "positive_volume": true,
+      "surface_area_mm2": 7739.199078068787,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1860,
+          "bounds_mm": [
+            [
+              -38.0,
+              -28.0,
+              0.0
+            ],
+            [
+              0.0,
+              28.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13255.180937832447
+        }
+      ],
+      "exact_welded_edges": 2790,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1860,
+      "manifold3d_import_volume_mm3": 13255.180937832445,
+      "csg_sha256": "6606dbe1d9646be3640160d557fc1400f38cd13bbd6e79cbddce1c37a6118e57",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/cross_member.stl",
+      "sha256": "bda7a37e67753d81628f8f532e61fd7808810b624cfe71e2edad38bb985198bb",
+      "bytes": 1050839,
+      "triangles": 4648,
+      "raw_vertices": 13944,
+      "exact_welded_vertices": 2312,
+      "bounds_mm": [
+        [
+          -97.0,
+          -12.0,
+          0.0
+        ],
+        [
+          97.0,
+          12.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        194.0,
+        24.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 108379.37534321919,
+      "positive_volume": true,
+      "surface_area_mm2": 22459.168265277745,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 4648,
+          "bounds_mm": [
+            [
+              -97.0,
+              -12.0,
+              0.0
+            ],
+            [
+              97.0,
+              12.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 108379.37534321919
+        }
+      ],
+      "exact_welded_edges": 6972,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 4648,
+      "manifold3d_import_volume_mm3": 108379.37534321917,
+      "csg_sha256": "7f865279ed9a590579eb968339aaac8e882a4694812943d38ef9193ce3ce670f",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/deck_standoffs.stl",
+      "sha256": "1f2a0967b0fbd4f361b5cb073e6b121ddc22f5d4a7e9db962b5dd63184aef266",
+      "bytes": 709197,
+      "triangles": 3072,
+      "raw_vertices": 9216,
+      "exact_welded_vertices": 1536,
+      "bounds_mm": [
+        [
+          -19.0,
+          -19.0,
+          0.0
+        ],
+        [
+          19.0,
+          19.0,
+          60.0
+        ]
+      ],
+      "extents_mm": [
+        38.0,
+        38.0,
+        60.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 33272.08919197192,
+      "positive_volume": true,
+      "surface_area_mm2": 14979.866734864889,
+      "connected_face_components": 4,
+      "connected_closed_positive_solids": 4,
+      "components": [
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              19.0,
+              19.0,
+              60.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.022297992979
+        },
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              5.0,
+              -19.0,
+              0.0
+            ],
+            [
+              19.0,
+              -5.0,
+              60.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.022297992979
+        },
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              -19.0,
+              -19.0,
+              0.0
+            ],
+            [
+              -5.0,
+              -5.0,
+              60.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.02229799298
+        },
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              -19.0,
+              5.0,
+              0.0
+            ],
+            [
+              -5.0,
+              19.0,
+              60.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.022297992977
+        }
+      ],
+      "exact_welded_edges": 4608,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3072,
+      "manifold3d_import_volume_mm3": 33272.089191971914,
+      "csg_sha256": "030a67e56610f93aa74057c6f1f165658fcbbcda6c7cb25efe036c55067f4211",
+      "expected_solids": 4,
+      "pass": true
+    },
+    {
+      "path": "exports/electronics_tray.stl",
+      "sha256": "ec58710c5dd0d0ed766facfedc9593def761ea1d4ca6c6cabc5620f115522084",
+      "bytes": 2967770,
+      "triangles": 13240,
+      "raw_vertices": 39720,
+      "exact_welded_vertices": 6552,
+      "bounds_mm": [
+        [
+          -110.0,
+          -90.0,
+          0.0
+        ],
+        [
+          110.0,
+          90.0,
+          6.0
+        ]
+      ],
+      "extents_mm": [
+        220.0,
+        180.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 229471.11576983077,
+      "positive_volume": true,
+      "surface_area_mm2": 84643.3004822106,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 13240,
+          "bounds_mm": [
+            [
+              -110.0,
+              -90.0,
+              0.0
+            ],
+            [
+              110.0,
+              90.0,
+              6.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 229471.11576983077
+        }
+      ],
+      "exact_welded_edges": 19860,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 13240,
+      "manifold3d_import_volume_mm3": 229471.11576983077,
+      "csg_sha256": "db3839fd8900f00e6eb3cbf007d22caec103d9fcd4f61f72146b4d60db065ff7",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/esp32_mount.stl",
+      "sha256": "94c4d96fbe7d41280f132f8d707137fd86ea804fed5c0515ea3c8c7505345ac0",
+      "bytes": 796092,
+      "triangles": 3568,
+      "raw_vertices": 10704,
+      "exact_welded_vertices": 1776,
+      "bounds_mm": [
+        [
+          -21.0,
+          -32.5,
+          0.0
+        ],
+        [
+          21.0,
+          32.5,
+          8.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        65.0,
+        8.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 10658.743396436701,
+      "positive_volume": true,
+      "surface_area_mm2": 6343.263180963348,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3568,
+          "bounds_mm": [
+            [
+              -21.0,
+              -32.5,
+              0.0
+            ],
+            [
+              21.0,
+              32.5,
+              8.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 10658.743396436701
+        }
+      ],
+      "exact_welded_edges": 5352,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3568,
+      "manifold3d_import_volume_mm3": 10658.743396436703,
+      "csg_sha256": "e7d881626ef7b7ce7970a8ab6c3c913539a06418115a34a6b085d4c12b1741e5",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/lidar_mast.stl",
+      "sha256": "2111abe60ec045651ea7aa692951d537b27c3fe4412a1abaca96182942c044b7",
+      "bytes": 1209280,
+      "triangles": 4964,
+      "raw_vertices": 14892,
+      "exact_welded_vertices": 2466,
+      "bounds_mm": [
+        [
+          -27.0,
+          -27.0,
+          0.0
+        ],
+        [
+          27.0,
+          27.0,
+          70.0
+        ]
+      ],
+      "extents_mm": [
+        54.0,
+        54.0,
+        70.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 105250.6599551544,
+      "positive_volume": true,
+      "surface_area_mm2": 22407.909389138684,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 4964,
+          "bounds_mm": [
+            [
+              -27.0,
+              -27.0,
+              0.0
+            ],
+            [
+              27.0,
+              27.0,
+              70.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 105250.6599551544
+        }
+      ],
+      "exact_welded_edges": 7446,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 4964,
+      "manifold3d_import_volume_mm3": 105250.6599551544,
+      "csg_sha256": "07454047fdbc1d0bd606ecdeb4c72646fd243ffafac7ed79a9bd17d8b0b17b5d",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/lidar_plate.stl",
+      "sha256": "51cc2b4568530ebdbea079be3c6f95f67c8c8c5a5668813f9233c23c4bd01560",
+      "bytes": 1943589,
+      "triangles": 8544,
+      "raw_vertices": 25632,
+      "exact_welded_vertices": 4232,
+      "bounds_mm": [
+        [
+          -55.0,
+          -55.0,
+          0.0
+        ],
+        [
+          55.0,
+          55.0,
+          6.0
+        ]
+      ],
+      "extents_mm": [
+        110.0,
+        110.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 68901.61558014133,
+      "positive_volume": true,
+      "surface_area_mm2": 27220.9015141468,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 8544,
+          "bounds_mm": [
+            [
+              -55.0,
+              -55.0,
+              0.0
+            ],
+            [
+              55.0,
+              55.0,
+              6.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 68901.61558014133
+        }
+      ],
+      "exact_welded_edges": 12816,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 8544,
+      "manifold3d_import_volume_mm3": 68901.61558014131,
+      "csg_sha256": "1484c8ff5e9d05a5aa4e46b9ac268dc26370073e9ce5b334b3f7b132c6a33c14",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/motor_mount.stl",
+      "sha256": "8054587ec59553ff1406e28e88dd08478615100ddee97690325d4b6f42dc7ea0",
+      "bytes": 1494631,
+      "triangles": 6636,
+      "raw_vertices": 19908,
+      "exact_welded_vertices": 3298,
+      "bounds_mm": [
+        [
+          -34.0,
+          0.0,
+          0.0
+        ],
+        [
+          34.0,
+          46.0,
+          30.0
+        ]
+      ],
+      "extents_mm": [
+        68.0,
+        46.0,
+        30.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 20911.63276570739,
+      "positive_volume": true,
+      "surface_area_mm2": 10284.116595408064,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6636,
+          "bounds_mm": [
+            [
+              -34.0,
+              0.0,
+              0.0
+            ],
+            [
+              34.0,
+              46.0,
+              30.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 20911.63276570739
+        }
+      ],
+      "exact_welded_edges": 9954,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6636,
+      "manifold3d_import_volume_mm3": 20911.632765707385,
+      "csg_sha256": "9d691f0a602b461d401a62896507f836ec2184be3a8d35b7d3a4341fa2419297",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/pi5_mount.stl",
+      "sha256": "280543e3e82f13cd2a07e04b599e5e3e678ed6361d0dfbceafa17fc459ad3565",
+      "bytes": 1143787,
+      "triangles": 5058,
+      "raw_vertices": 15174,
+      "exact_welded_vertices": 2513,
+      "bounds_mm": [
+        [
+          -35.0,
+          -45.0,
+          0.0
+        ],
+        [
+          35.0,
+          45.0,
+          9.0
+        ]
+      ],
+      "extents_mm": [
+        70.0,
+        90.0,
+        9.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 22863.89710109105,
+      "positive_volume": true,
+      "surface_area_mm2": 12240.814691813313,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 5058,
+          "bounds_mm": [
+            [
+              -35.0,
+              -45.0,
+              0.0
+            ],
+            [
+              35.0,
+              45.0,
+              9.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 22863.89710109105
+        }
+      ],
+      "exact_welded_edges": 7587,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 5058,
+      "manifold3d_import_volume_mm3": 22863.897101091054,
+      "csg_sha256": "3c00e1014603d727de388374feab115d27fa701a8579a785cea57bbcd3b1063a",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/side_panel.stl",
+      "sha256": "9164f1c79c206b0d0790c2db592a2d6cc3e11318b53fc7ed9f91b182fe5478e7",
+      "bytes": 265033,
+      "triangles": 1232,
+      "raw_vertices": 3696,
+      "exact_welded_vertices": 608,
+      "bounds_mm": [
+        [
+          -57.0,
+          -40.0,
+          0.0
+        ],
+        [
+          57.0,
+          40.0,
+          4.0
+        ]
+      ],
+      "extents_mm": [
+        114.0,
+        80.0,
+        4.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 34722.51078937678,
+      "positive_volume": true,
+      "surface_area_mm2": 19582.589253002476,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1232,
+          "bounds_mm": [
+            [
+              -57.0,
+              -40.0,
+              0.0
+            ],
+            [
+              57.0,
+              40.0,
+              4.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 34722.51078937678
+        }
+      ],
+      "exact_welded_edges": 1848,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1232,
+      "manifold3d_import_volume_mm3": 34722.51078937677,
+      "csg_sha256": "bc5e6b7593f07fe1e34001802e02ab66d3bd1262141a5e63d3d5a5cb61ec1c3e",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/side_rail.stl",
+      "sha256": "119394e545b36db94bcfe7584e39db0a42aefcf4d76bb1c9146c0980130e3b89",
+      "bytes": 1761202,
+      "triangles": 7756,
+      "raw_vertices": 23268,
+      "exact_welded_vertices": 3844,
+      "bounds_mm": [
+        [
+          -165.0,
+          -12.0,
+          0.0
+        ],
+        [
+          165.0,
+          12.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        330.0,
+        24.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 158416.44236748925,
+      "positive_volume": true,
+      "surface_area_mm2": 36926.61573526068,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 7756,
+          "bounds_mm": [
+            [
+              -165.0,
+              -12.0,
+              0.0
+            ],
+            [
+              165.0,
+              12.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 158416.44236748925
+        }
+      ],
+      "exact_welded_edges": 11634,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 7756,
+      "manifold3d_import_volume_mm3": 158416.44236748925,
+      "csg_sha256": "cc4b8938a4e57094f07f9f316a27f990f0b3781064d54ce4d95a4990ba2a9b65",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/tof_bracket.stl",
+      "sha256": "a184d3b950cb18605b515738815591ad989cc4db31862d7e198060040496cfc9",
+      "bytes": 598063,
+      "triangles": 2784,
+      "raw_vertices": 8352,
+      "exact_welded_vertices": 1372,
+      "bounds_mm": [
+        [
+          -26.0,
+          -70.0,
+          0.0
+        ],
+        [
+          0.0,
+          70.0,
+          14.0
+        ]
+      ],
+      "extents_mm": [
+        26.0,
+        140.0,
+        14.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 23037.983079135378,
+      "positive_volume": true,
+      "surface_area_mm2": 12084.629218225695,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2784,
+          "bounds_mm": [
+            [
+              -26.0,
+              -70.0,
+              0.0
+            ],
+            [
+              0.0,
+              70.0,
+              14.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 23037.983079135378
+        }
+      ],
+      "exact_welded_edges": 4176,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2784,
+      "manifold3d_import_volume_mm3": 23037.983079135378,
+      "csg_sha256": "76af7d02ae2865efed9ca3a1de3fe43e4112ad4d88651ec5639d139aa0763769",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/wheel.stl",
+      "sha256": "fdb9d76181ee0364639373bd710d728d8870407207e486af31b47dda1eeb1bda",
+      "bytes": 1672853,
+      "triangles": 6938,
+      "raw_vertices": 20814,
+      "exact_welded_vertices": 3451,
+      "bounds_mm": [
+        [
+          -50.0,
+          -50.0,
+          0.0
+        ],
+        [
+          50.0,
+          50.0,
+          32.0
+        ]
+      ],
+      "extents_mm": [
+        100.0,
+        100.0,
+        32.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 205362.10380498608,
+      "positive_volume": true,
+      "surface_area_mm2": 37365.77027403953,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6938,
+          "bounds_mm": [
+            [
+              -50.0,
+              -50.0,
+              0.0
+            ],
+            [
+              50.0,
+              50.0,
+              32.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 205362.10380498608
+        }
+      ],
+      "exact_welded_edges": 10407,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6938,
+      "manifold3d_import_volume_mm3": 205362.10380498608,
+      "csg_sha256": "a3a7c47e92cabc5a7ac380796acafa90298ce8c2c2abe36a80b941ccba36de24",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/wheel_bearing_block.stl",
+      "sha256": "cc13f369195fa14900d035981727e8fe1f1d193009f841e8915cac1d5b6ceb4a",
+      "bytes": 621323,
+      "triangles": 2720,
+      "raw_vertices": 8160,
+      "exact_welded_vertices": 1352,
+      "bounds_mm": [
+        [
+          -24.0,
+          -24.0,
+          0.0
+        ],
+        [
+          24.0,
+          24.0,
+          10.0
+        ]
+      ],
+      "extents_mm": [
+        48.0,
+        48.0,
+        10.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 19753.371815982548,
+      "positive_volume": true,
+      "surface_area_mm2": 7026.604335639003,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2720,
+          "bounds_mm": [
+            [
+              -24.0,
+              -24.0,
+              0.0
+            ],
+            [
+              24.0,
+              24.0,
+              10.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 19753.371815982548
+        }
+      ],
+      "exact_welded_edges": 4080,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2720,
+      "manifold3d_import_volume_mm3": 19753.371815982548,
+      "csg_sha256": "c25307e4429bfdadbe4b6d301455adb133d628a896d9e5df2dd43ded0c6e568a",
+      "expected_solids": 1,
+      "pass": true
+    },
+    {
+      "path": "exports/wheel_hub.stl",
+      "sha256": "7811b0b1b254e2352369373b5c20bb9e0c08b832aa5850513336b13a9e978e14",
+      "bytes": 868741,
+      "triangles": 3618,
+      "raw_vertices": 10854,
+      "exact_welded_vertices": 1797,
+      "bounds_mm": [
+        [
+          -21.0,
+          -21.0,
+          0.0
+        ],
+        [
+          21.0,
+          21.0,
+          15.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        42.0,
+        15.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13513.969836885068,
+      "positive_volume": true,
+      "surface_area_mm2": 5539.581030734584,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3618,
+          "bounds_mm": [
+            [
+              -21.0,
+              -21.0,
+              0.0
+            ],
+            [
+              21.0,
+              21.0,
+              15.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13513.969836885068
+        }
+      ],
+      "exact_welded_edges": 5427,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3618,
+      "manifold3d_import_volume_mm3": 13513.969836885068,
+      "csg_sha256": "cce040faaa5dc0d3bd2842cd89344636dbfcff9d35bc8fcb4749f098115e649f",
+      "expected_solids": 1,
+      "pass": true
+    }
+  ],
+  "placed_components": [
+    {
+      "path": "audit/components/component_00.stl",
+      "sha256": "3b0ee3fdb2faa1ce32bfcbf7d71e4429c00e7d0eb48d00131cfe1cf532702642",
+      "bytes": 1784009,
+      "triangles": 7756,
+      "raw_vertices": 23268,
+      "exact_welded_vertices": 3844,
+      "bounds_mm": [
+        [
+          -165.0,
+          -121.0,
+          0.0
+        ],
+        [
+          165.0,
+          -97.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        330.0,
+        24.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 158416.44236748925,
+      "positive_volume": true,
+      "surface_area_mm2": 36926.61573526068,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 7756,
+          "bounds_mm": [
+            [
+              -165.0,
+              -121.0,
+              0.0
+            ],
+            [
+              165.0,
+              -97.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 158416.44236748925
+        }
+      ],
+      "exact_welded_edges": 11634,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 7756,
+      "manifold3d_import_volume_mm3": 158416.44236748925,
+      "name": "side_rail_left"
+    },
+    {
+      "path": "audit/components/component_01.stl",
+      "sha256": "f4ea94a12d1d0668b01db6f8783ef06a85fc933fe2499bbdd3f6d83bec06aadb",
+      "bytes": 1760909,
+      "triangles": 7756,
+      "raw_vertices": 23268,
+      "exact_welded_vertices": 3844,
+      "bounds_mm": [
+        [
+          -165.0,
+          97.0,
+          0.0
+        ],
+        [
+          165.0,
+          121.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        330.0,
+        24.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 158416.44236748925,
+      "positive_volume": true,
+      "surface_area_mm2": 36926.61573526068,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 7756,
+          "bounds_mm": [
+            [
+              -165.0,
+              97.0,
+              0.0
+            ],
+            [
+              165.0,
+              121.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 158416.44236748925
+        }
+      ],
+      "exact_welded_edges": 11634,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 7756,
+      "manifold3d_import_volume_mm3": 158416.44236748922,
+      "name": "side_rail_right"
+    },
+    {
+      "path": "audit/components/component_02.stl",
+      "sha256": "5274ee023c246dda30e7f85e2f7a737eec4e3f0b8e7ce16b5e7786bad46f18d5",
+      "bytes": 1050642,
+      "triangles": 4648,
+      "raw_vertices": 13944,
+      "exact_welded_vertices": 2312,
+      "bounds_mm": [
+        [
+          -78.0,
+          -97.0,
+          0.0
+        ],
+        [
+          -54.0,
+          97.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        24.0,
+        194.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 108379.37534321919,
+      "positive_volume": true,
+      "surface_area_mm2": 22459.16826527775,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 4648,
+          "bounds_mm": [
+            [
+              -78.0,
+              -97.0,
+              0.0
+            ],
+            [
+              -54.0,
+              97.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 108379.37534321919
+        }
+      ],
+      "exact_welded_edges": 6972,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 4648,
+      "manifold3d_import_volume_mm3": 108379.37534321919,
+      "name": "cross_member_front"
+    },
+    {
+      "path": "audit/components/component_03.stl",
+      "sha256": "534bef476b61d30740c82b8706e1223c5dcb40d3516ab7296ed0df6403033aaf",
+      "bytes": 1037185,
+      "triangles": 4648,
+      "raw_vertices": 13944,
+      "exact_welded_vertices": 2312,
+      "bounds_mm": [
+        [
+          54.0,
+          -97.0,
+          0.0
+        ],
+        [
+          78.0,
+          97.0,
+          24.0
+        ]
+      ],
+      "extents_mm": [
+        24.0,
+        194.0,
+        24.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 108379.37534321919,
+      "positive_volume": true,
+      "surface_area_mm2": 22459.168265277745,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 4648,
+          "bounds_mm": [
+            [
+              54.0,
+              -97.0,
+              0.0
+            ],
+            [
+              78.0,
+              97.0,
+              24.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 108379.37534321919
+        }
+      ],
+      "exact_welded_edges": 6972,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 4648,
+      "manifold3d_import_volume_mm3": 108379.37534321919,
+      "name": "cross_member_rear"
+    },
+    {
+      "path": "audit/components/component_04.stl",
+      "sha256": "17ad97f8c7dee206fe5b60d8bf24d28df4dba63ac84b6c4c650edab7287bcea8",
+      "bytes": 1569803,
+      "triangles": 6636,
+      "raw_vertices": 19908,
+      "exact_welded_vertices": 3298,
+      "bounds_mm": [
+        [
+          -149.0,
+          -127.0,
+          3.0
+        ],
+        [
+          -81.0,
+          -97.0,
+          49.0
+        ]
+      ],
+      "extents_mm": [
+        68.0,
+        30.0,
+        46.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 20911.632765707385,
+      "positive_volume": true,
+      "surface_area_mm2": 10284.116595408066,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6636,
+          "bounds_mm": [
+            [
+              -149.0,
+              -127.0,
+              3.0
+            ],
+            [
+              -81.0,
+              -97.0,
+              49.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 20911.632765707385
+        }
+      ],
+      "exact_welded_edges": 9954,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6636,
+      "manifold3d_import_volume_mm3": 20911.63276570737,
+      "name": "motor_mount_fl"
+    },
+    {
+      "path": "audit/components/component_05.stl",
+      "sha256": "5f286d89f506e254e47cc66133e97c7ec2f871ce67bbe331a752fa30820cad42",
+      "bytes": 1549858,
+      "triangles": 6636,
+      "raw_vertices": 19908,
+      "exact_welded_vertices": 3298,
+      "bounds_mm": [
+        [
+          81.0,
+          -127.0,
+          3.0
+        ],
+        [
+          149.0,
+          -97.0,
+          49.0
+        ]
+      ],
+      "extents_mm": [
+        68.0,
+        30.0,
+        46.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 20911.632765707385,
+      "positive_volume": true,
+      "surface_area_mm2": 10284.116595408066,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6636,
+          "bounds_mm": [
+            [
+              81.0,
+              -127.0,
+              3.0
+            ],
+            [
+              149.0,
+              -97.0,
+              49.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 20911.632765707385
+        }
+      ],
+      "exact_welded_edges": 9954,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6636,
+      "manifold3d_import_volume_mm3": 20911.63276570737,
+      "name": "motor_mount_rl"
+    },
+    {
+      "path": "audit/components/component_06.stl",
+      "sha256": "55b0f7558868f31d169d57d685ff0d6efc53d5dc05c45d85ee4189866ddce3df",
+      "bytes": 1548765,
+      "triangles": 6636,
+      "raw_vertices": 19908,
+      "exact_welded_vertices": 3298,
+      "bounds_mm": [
+        [
+          -149.0,
+          97.0,
+          3.0
+        ],
+        [
+          -81.0,
+          127.0,
+          49.0
+        ]
+      ],
+      "extents_mm": [
+        68.0,
+        30.0,
+        46.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 20911.632765707385,
+      "positive_volume": true,
+      "surface_area_mm2": 10284.116595408066,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6636,
+          "bounds_mm": [
+            [
+              -149.0,
+              97.0,
+              3.0
+            ],
+            [
+              -81.0,
+              127.0,
+              49.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 20911.632765707385
+        }
+      ],
+      "exact_welded_edges": 9954,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6636,
+      "manifold3d_import_volume_mm3": 20911.632765707374,
+      "name": "motor_mount_fr"
+    },
+    {
+      "path": "audit/components/component_07.stl",
+      "sha256": "d0f2c5405c1d082013049d67f21b6ec1b4f22610949fa09054d3b37263877776",
+      "bytes": 1528820,
+      "triangles": 6636,
+      "raw_vertices": 19908,
+      "exact_welded_vertices": 3298,
+      "bounds_mm": [
+        [
+          81.0,
+          97.0,
+          3.0
+        ],
+        [
+          149.0,
+          127.0,
+          49.0
+        ]
+      ],
+      "extents_mm": [
+        68.0,
+        30.0,
+        46.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 20911.632765707385,
+      "positive_volume": true,
+      "surface_area_mm2": 10284.116595408066,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6636,
+          "bounds_mm": [
+            [
+              81.0,
+              97.0,
+              3.0
+            ],
+            [
+              149.0,
+              127.0,
+              49.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 20911.632765707385
+        }
+      ],
+      "exact_welded_edges": 9954,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6636,
+      "manifold3d_import_volume_mm3": 20911.63276570737,
+      "name": "motor_mount_rr"
+    },
+    {
+      "path": "audit/components/component_08.stl",
+      "sha256": "547c924dcdcd83735a7908123f7e5abebfd4b40afb256cb29f443322038a22b0",
+      "bytes": 444899,
+      "triangles": 1856,
+      "raw_vertices": 5568,
+      "exact_welded_vertices": 930,
+      "bounds_mm": [
+        [
+          -133.5,
+          -141.0,
+          7.5
+        ],
+        [
+          -96.5,
+          -48.0,
+          44.5
+        ]
+      ],
+      "extents_mm": [
+        37.0,
+        93.0,
+        37.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 72999.54173365344,
+      "positive_volume": true,
+      "surface_area_mm2": 10775.98264434186,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1856,
+          "bounds_mm": [
+            [
+              -133.5,
+              -141.0,
+              7.5
+            ],
+            [
+              -96.5,
+              -48.0,
+              44.5
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 72999.54173365344
+        }
+      ],
+      "exact_welded_edges": 2784,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1856,
+      "manifold3d_import_volume_mm3": 72999.54173365343,
+      "name": "motor_37d_fl"
+    },
+    {
+      "path": "audit/components/component_09.stl",
+      "sha256": "9fd2a19da1cef21ddeeea44cc48f1111ea5387808e370167163740b46a95f1b4",
+      "bytes": 439331,
+      "triangles": 1856,
+      "raw_vertices": 5568,
+      "exact_welded_vertices": 930,
+      "bounds_mm": [
+        [
+          96.5,
+          -141.0,
+          7.5
+        ],
+        [
+          133.5,
+          -48.0,
+          44.5
+        ]
+      ],
+      "extents_mm": [
+        37.0,
+        93.0,
+        37.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 72999.54173365344,
+      "positive_volume": true,
+      "surface_area_mm2": 10775.982644341864,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1856,
+          "bounds_mm": [
+            [
+              96.5,
+              -141.0,
+              7.5
+            ],
+            [
+              133.5,
+              -48.0,
+              44.5
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 72999.54173365344
+        }
+      ],
+      "exact_welded_edges": 2784,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1856,
+      "manifold3d_import_volume_mm3": 72999.54173365343,
+      "name": "motor_37d_rl"
+    },
+    {
+      "path": "audit/components/component_10.stl",
+      "sha256": "2218d73ee2593c1f9195b9cb166a4e572ac4e46d717c81ac64dcae5133f59b10",
+      "bytes": 438977,
+      "triangles": 1856,
+      "raw_vertices": 5568,
+      "exact_welded_vertices": 930,
+      "bounds_mm": [
+        [
+          -133.5,
+          48.0,
+          7.5
+        ],
+        [
+          -96.5,
+          141.0,
+          44.5
+        ]
+      ],
+      "extents_mm": [
+        37.0,
+        93.0,
+        37.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 72999.54173365344,
+      "positive_volume": true,
+      "surface_area_mm2": 10775.98264434186,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1856,
+          "bounds_mm": [
+            [
+              -133.5,
+              48.0,
+              7.5
+            ],
+            [
+              -96.5,
+              141.0,
+              44.5
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 72999.54173365344
+        }
+      ],
+      "exact_welded_edges": 2784,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1856,
+      "manifold3d_import_volume_mm3": 72999.54173365343,
+      "name": "motor_37d_fr"
+    },
+    {
+      "path": "audit/components/component_11.stl",
+      "sha256": "c762740ff8cae10c2e4074ea545c633913d532c422aefc66874311b476aadae1",
+      "bytes": 433409,
+      "triangles": 1856,
+      "raw_vertices": 5568,
+      "exact_welded_vertices": 930,
+      "bounds_mm": [
+        [
+          96.5,
+          48.0,
+          7.5
+        ],
+        [
+          133.5,
+          141.0,
+          44.5
+        ]
+      ],
+      "extents_mm": [
+        37.0,
+        93.0,
+        37.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 72999.54173365344,
+      "positive_volume": true,
+      "surface_area_mm2": 10775.982644341864,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1856,
+          "bounds_mm": [
+            [
+              96.5,
+              48.0,
+              7.5
+            ],
+            [
+              133.5,
+              141.0,
+              44.5
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 72999.54173365344
+        }
+      ],
+      "exact_welded_edges": 2784,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1856,
+      "manifold3d_import_volume_mm3": 72999.54173365343,
+      "name": "motor_37d_rr"
+    },
+    {
+      "path": "audit/components/component_12.stl",
+      "sha256": "d7f2a651b5b5dd0d5d4979fd31c74fda1a104f0c2fb57a661f6a628adff2c9e4",
+      "bytes": 1729329,
+      "triangles": 6938,
+      "raw_vertices": 20814,
+      "exact_welded_vertices": 3451,
+      "bounds_mm": [
+        [
+          -165.0,
+          -161.0,
+          -24.0
+        ],
+        [
+          -65.0,
+          -129.0,
+          76.0
+        ]
+      ],
+      "extents_mm": [
+        100.0,
+        32.0,
+        100.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 205362.1038049861,
+      "positive_volume": true,
+      "surface_area_mm2": 37365.77027403953,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6938,
+          "bounds_mm": [
+            [
+              -165.0,
+              -161.0,
+              -24.0
+            ],
+            [
+              -65.0,
+              -129.0,
+              76.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 205362.1038049861
+        }
+      ],
+      "exact_welded_edges": 10407,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6938,
+      "manifold3d_import_volume_mm3": 205362.1038049861,
+      "name": "wheel_fl"
+    },
+    {
+      "path": "audit/components/component_13.stl",
+      "sha256": "8d0f07e24aa44c1346cdad548eba14a9effa26a4464a1783da12dffe9bd5d3b3",
+      "bytes": 1709697,
+      "triangles": 6938,
+      "raw_vertices": 20814,
+      "exact_welded_vertices": 3451,
+      "bounds_mm": [
+        [
+          65.0,
+          -161.0,
+          -24.0
+        ],
+        [
+          165.0,
+          -129.0,
+          76.0
+        ]
+      ],
+      "extents_mm": [
+        100.0,
+        32.0,
+        100.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 205362.1038049861,
+      "positive_volume": true,
+      "surface_area_mm2": 37365.77027403953,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6938,
+          "bounds_mm": [
+            [
+              65.0,
+              -161.0,
+              -24.0
+            ],
+            [
+              165.0,
+              -129.0,
+              76.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 205362.1038049861
+        }
+      ],
+      "exact_welded_edges": 10407,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6938,
+      "manifold3d_import_volume_mm3": 205362.1038049861,
+      "name": "wheel_rl"
+    },
+    {
+      "path": "audit/components/component_14.stl",
+      "sha256": "d2f9b0103d3fffb0bd667d40ae3a614d1dda869360121240c67a3381234ae0f8",
+      "bytes": 1708103,
+      "triangles": 6938,
+      "raw_vertices": 20814,
+      "exact_welded_vertices": 3451,
+      "bounds_mm": [
+        [
+          -165.0,
+          129.0,
+          -24.0
+        ],
+        [
+          -65.0,
+          161.0,
+          76.0
+        ]
+      ],
+      "extents_mm": [
+        100.0,
+        32.0,
+        100.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 205362.1038049861,
+      "positive_volume": true,
+      "surface_area_mm2": 37365.77027403953,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6938,
+          "bounds_mm": [
+            [
+              -165.0,
+              129.0,
+              -24.0
+            ],
+            [
+              -65.0,
+              161.0,
+              76.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 205362.1038049861
+        }
+      ],
+      "exact_welded_edges": 10407,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6938,
+      "manifold3d_import_volume_mm3": 205362.1038049861,
+      "name": "wheel_fr"
+    },
+    {
+      "path": "audit/components/component_15.stl",
+      "sha256": "3c245f68bc3112c9b70ae84b841bf874c5e93e324e6d140fa84bc4ca6327ef70",
+      "bytes": 1688469,
+      "triangles": 6938,
+      "raw_vertices": 20814,
+      "exact_welded_vertices": 3451,
+      "bounds_mm": [
+        [
+          65.0,
+          129.0,
+          -24.0
+        ],
+        [
+          165.0,
+          161.0,
+          76.0
+        ]
+      ],
+      "extents_mm": [
+        100.0,
+        32.0,
+        100.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 205362.1038049861,
+      "positive_volume": true,
+      "surface_area_mm2": 37365.77027403953,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 6938,
+          "bounds_mm": [
+            [
+              65.0,
+              129.0,
+              -24.0
+            ],
+            [
+              165.0,
+              161.0,
+              76.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 205362.1038049861
+        }
+      ],
+      "exact_welded_edges": 10407,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 6938,
+      "manifold3d_import_volume_mm3": 205362.1038049861,
+      "name": "wheel_rr"
+    },
+    {
+      "path": "audit/components/component_16.stl",
+      "sha256": "dbfcb57782cb5abd50f033a5dcb0097a6e1366333438d0d2f846c59fe125424b",
+      "bytes": 896412,
+      "triangles": 3618,
+      "raw_vertices": 10854,
+      "exact_welded_vertices": 1797,
+      "bounds_mm": [
+        [
+          -136.0,
+          -144.0,
+          5.0
+        ],
+        [
+          -94.0,
+          -129.0,
+          47.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        15.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13513.969836885066,
+      "positive_volume": true,
+      "surface_area_mm2": 5539.581030734584,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3618,
+          "bounds_mm": [
+            [
+              -136.0,
+              -144.0,
+              5.0
+            ],
+            [
+              -94.0,
+              -129.0,
+              47.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13513.969836885066
+        }
+      ],
+      "exact_welded_edges": 5427,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3618,
+      "manifold3d_import_volume_mm3": 13513.969836885068,
+      "name": "wheel_hub_fl"
+    },
+    {
+      "path": "audit/components/component_17.stl",
+      "sha256": "1c2f9ebd7eb11ea71b60d873da35a5c0a3ac501ffbb8f3f36ca9d23eee19b6cb",
+      "bytes": 886019,
+      "triangles": 3618,
+      "raw_vertices": 10854,
+      "exact_welded_vertices": 1797,
+      "bounds_mm": [
+        [
+          94.0,
+          -144.0,
+          5.0
+        ],
+        [
+          136.0,
+          -129.0,
+          47.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        15.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13513.969836885068,
+      "positive_volume": true,
+      "surface_area_mm2": 5539.581030734585,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3618,
+          "bounds_mm": [
+            [
+              94.0,
+              -144.0,
+              5.0
+            ],
+            [
+              136.0,
+              -129.0,
+              47.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13513.969836885068
+        }
+      ],
+      "exact_welded_edges": 5427,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3618,
+      "manifold3d_import_volume_mm3": 13513.969836885068,
+      "name": "wheel_hub_rl"
+    },
+    {
+      "path": "audit/components/component_18.stl",
+      "sha256": "613c918c32e4d69f163d65479861f5653c95abed950703150d9411449ec65f6e",
+      "bytes": 885405,
+      "triangles": 3618,
+      "raw_vertices": 10854,
+      "exact_welded_vertices": 1797,
+      "bounds_mm": [
+        [
+          -136.0,
+          129.0,
+          5.0
+        ],
+        [
+          -94.0,
+          144.0,
+          47.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        15.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13513.969836885068,
+      "positive_volume": true,
+      "surface_area_mm2": 5539.581030734584,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3618,
+          "bounds_mm": [
+            [
+              -136.0,
+              129.0,
+              5.0
+            ],
+            [
+              -94.0,
+              144.0,
+              47.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13513.969836885068
+        }
+      ],
+      "exact_welded_edges": 5427,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3618,
+      "manifold3d_import_volume_mm3": 13513.969836885068,
+      "name": "wheel_hub_fr"
+    },
+    {
+      "path": "audit/components/component_19.stl",
+      "sha256": "42f95518f7d3fd1e772b2a8dc60592d627f5b61f3396e94ec75322138e16deed",
+      "bytes": 875012,
+      "triangles": 3618,
+      "raw_vertices": 10854,
+      "exact_welded_vertices": 1797,
+      "bounds_mm": [
+        [
+          94.0,
+          129.0,
+          5.0
+        ],
+        [
+          136.0,
+          144.0,
+          47.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        15.0,
+        42.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13513.969836885068,
+      "positive_volume": true,
+      "surface_area_mm2": 5539.581030734584,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3618,
+          "bounds_mm": [
+            [
+              94.0,
+              129.0,
+              5.0
+            ],
+            [
+              136.0,
+              144.0,
+              47.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13513.969836885068
+        }
+      ],
+      "exact_welded_edges": 5427,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3618,
+      "manifold3d_import_volume_mm3": 13513.969836885068,
+      "name": "wheel_hub_rr"
+    },
+    {
+      "path": "audit/components/component_20.stl",
+      "sha256": "5e7a2a55294c0c00e576b4f6d9566660cc565a66a66b732dad88b6670a6223a1",
+      "bytes": 634681,
+      "triangles": 2934,
+      "raw_vertices": 8802,
+      "exact_welded_vertices": 1453,
+      "bounds_mm": [
+        [
+          -104.0,
+          -61.0,
+          24.0
+        ],
+        [
+          104.0,
+          61.0,
+          44.0
+        ]
+      ],
+      "extents_mm": [
+        208.0,
+        122.0,
+        20.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 110365.60314599937,
+      "positive_volume": true,
+      "surface_area_mm2": 58765.02422453196,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2934,
+          "bounds_mm": [
+            [
+              -104.0,
+              -61.0,
+              24.0
+            ],
+            [
+              104.0,
+              61.0,
+              44.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 110365.60314599937
+        }
+      ],
+      "exact_welded_edges": 4401,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2934,
+      "manifold3d_import_volume_mm3": 110365.60314599937,
+      "name": "battery_tray"
+    },
+    {
+      "path": "audit/components/component_21.stl",
+      "sha256": "f0a134095a6ca3c40e8a696a64e9bc7dde0522d0847bf301a04be5920105fbeb",
+      "bytes": 177981,
+      "triangles": 768,
+      "raw_vertices": 2304,
+      "exact_welded_vertices": 384,
+      "bounds_mm": [
+        [
+          -73.0,
+          -85.0,
+          24.0
+        ],
+        [
+          -59.0,
+          -71.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        14.0,
+        14.0,
+        60.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 8318.02229799298,
+      "positive_volume": true,
+      "surface_area_mm2": 3744.9666837162213,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              -73.0,
+              -85.0,
+              24.0
+            ],
+            [
+              -59.0,
+              -71.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.02229799298
+        }
+      ],
+      "exact_welded_edges": 1152,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 768,
+      "manifold3d_import_volume_mm3": 8318.02229799298,
+      "name": "deck_standoff_fl"
+    },
+    {
+      "path": "audit/components/component_22.stl",
+      "sha256": "4f95bdfcbce56379711108d93f93c1ff29cd39a677e0994ee5f994edc2642f46",
+      "bytes": 175677,
+      "triangles": 768,
+      "raw_vertices": 2304,
+      "exact_welded_vertices": 384,
+      "bounds_mm": [
+        [
+          -73.0,
+          71.0,
+          24.0
+        ],
+        [
+          -59.0,
+          85.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        14.0,
+        14.0,
+        60.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 8318.02229799298,
+      "positive_volume": true,
+      "surface_area_mm2": 3744.9666837162213,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              -73.0,
+              71.0,
+              24.0
+            ],
+            [
+              -59.0,
+              85.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.02229799298
+        }
+      ],
+      "exact_welded_edges": 1152,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 768,
+      "manifold3d_import_volume_mm3": 8318.02229799298,
+      "name": "deck_standoff_fr"
+    },
+    {
+      "path": "audit/components/component_23.stl",
+      "sha256": "9016797b9644ed04bb2f76d6912eaee98d6a02a4d0c08bf12cbed258e77d664b",
+      "bytes": 175677,
+      "triangles": 768,
+      "raw_vertices": 2304,
+      "exact_welded_vertices": 384,
+      "bounds_mm": [
+        [
+          59.0,
+          -85.0,
+          24.0
+        ],
+        [
+          73.0,
+          -71.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        14.0,
+        14.0,
+        60.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 8318.02229799298,
+      "positive_volume": true,
+      "surface_area_mm2": 3744.9666837162213,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              59.0,
+              -85.0,
+              24.0
+            ],
+            [
+              73.0,
+              -71.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.02229799298
+        }
+      ],
+      "exact_welded_edges": 1152,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 768,
+      "manifold3d_import_volume_mm3": 8318.02229799298,
+      "name": "deck_standoff_rl"
+    },
+    {
+      "path": "audit/components/component_24.stl",
+      "sha256": "9603271deba613cf7292acc81a9a2de75ef50980cd79d27b34cf87745d1df945",
+      "bytes": 173373,
+      "triangles": 768,
+      "raw_vertices": 2304,
+      "exact_welded_vertices": 384,
+      "bounds_mm": [
+        [
+          59.0,
+          71.0,
+          24.0
+        ],
+        [
+          73.0,
+          85.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        14.0,
+        14.0,
+        60.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 8318.02229799298,
+      "positive_volume": true,
+      "surface_area_mm2": 3744.9666837162213,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 768,
+          "bounds_mm": [
+            [
+              59.0,
+              71.0,
+              24.0
+            ],
+            [
+              73.0,
+              85.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 8318.02229799298
+        }
+      ],
+      "exact_welded_edges": 1152,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 768,
+      "manifold3d_import_volume_mm3": 8318.02229799298,
+      "name": "deck_standoff_rr"
+    },
+    {
+      "path": "audit/components/component_25.stl",
+      "sha256": "e7cf857249c1a2f32683f0233aa499e2b8da6851e0f644a8f2d757d9cdfcd494",
+      "bytes": 3007490,
+      "triangles": 13240,
+      "raw_vertices": 39720,
+      "exact_welded_vertices": 6552,
+      "bounds_mm": [
+        [
+          -110.0,
+          -90.0,
+          84.0
+        ],
+        [
+          110.0,
+          90.0,
+          90.0
+        ]
+      ],
+      "extents_mm": [
+        220.0,
+        180.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 229471.11576983077,
+      "positive_volume": true,
+      "surface_area_mm2": 84643.3004822106,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 13240,
+          "bounds_mm": [
+            [
+              -110.0,
+              -90.0,
+              84.0
+            ],
+            [
+              110.0,
+              90.0,
+              90.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 229471.11576983077
+        }
+      ],
+      "exact_welded_edges": 19860,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 13240,
+      "manifold3d_import_volume_mm3": 229471.11576983082,
+      "name": "electronics_tray"
+    },
+    {
+      "path": "audit/components/component_26.stl",
+      "sha256": "4d856145dc0fb43974adb54dcf5d9c43703573ddf202fdc264e141f54f9534c4",
+      "bytes": 1145764,
+      "triangles": 5058,
+      "raw_vertices": 15174,
+      "exact_welded_vertices": 2513,
+      "bounds_mm": [
+        [
+          35.0,
+          -45.0,
+          90.0
+        ],
+        [
+          105.0,
+          45.0,
+          99.0
+        ]
+      ],
+      "extents_mm": [
+        70.0,
+        90.0,
+        9.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 22863.89710109105,
+      "positive_volume": true,
+      "surface_area_mm2": 12240.814691813313,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 5058,
+          "bounds_mm": [
+            [
+              35.0,
+              -45.0,
+              90.0
+            ],
+            [
+              105.0,
+              45.0,
+              99.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 22863.89710109105
+        }
+      ],
+      "exact_welded_edges": 7587,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 5058,
+      "manifold3d_import_volume_mm3": 22863.89710109106,
+      "name": "pi5_mount"
+    },
+    {
+      "path": "audit/components/component_27.stl",
+      "sha256": "8aa5051c00e49ffd74abb56a7cb10e977e635d541862b62bec8bf2bc088f9f66",
+      "bytes": 805872,
+      "triangles": 3568,
+      "raw_vertices": 10704,
+      "exact_welded_vertices": 1776,
+      "bounds_mm": [
+        [
+          -77.0,
+          -32.5,
+          90.0
+        ],
+        [
+          -35.0,
+          32.5,
+          98.0
+        ]
+      ],
+      "extents_mm": [
+        42.0,
+        65.0,
+        8.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 10658.743396436701,
+      "positive_volume": true,
+      "surface_area_mm2": 6343.263180963348,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 3568,
+          "bounds_mm": [
+            [
+              -77.0,
+              -32.5,
+              90.0
+            ],
+            [
+              -35.0,
+              32.5,
+              98.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 10658.743396436701
+        }
+      ],
+      "exact_welded_edges": 5352,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 3568,
+      "manifold3d_import_volume_mm3": 10658.743396436703,
+      "name": "esp32_mount"
+    },
+    {
+      "path": "audit/components/component_28.stl",
+      "sha256": "2ee665550b9f7ed7ca5a11de836b5b2e577630fd7e1c1e9f155ee31c3c89cf7a",
+      "bytes": 414388,
+      "triangles": 1860,
+      "raw_vertices": 5580,
+      "exact_welded_vertices": 918,
+      "bounds_mm": [
+        [
+          -110.0,
+          -28.0,
+          90.0
+        ],
+        [
+          -86.0,
+          28.0,
+          128.0
+        ]
+      ],
+      "extents_mm": [
+        24.0,
+        56.0,
+        38.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 13255.180937832445,
+      "positive_volume": true,
+      "surface_area_mm2": 7739.199078068787,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1860,
+          "bounds_mm": [
+            [
+              -110.0,
+              -28.0,
+              90.0
+            ],
+            [
+              -86.0,
+              28.0,
+              128.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 13255.180937832445
+        }
+      ],
+      "exact_welded_edges": 2790,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1860,
+      "manifold3d_import_volume_mm3": 13255.180937832443,
+      "name": "camera_mount"
+    },
+    {
+      "path": "audit/components/component_29.stl",
+      "sha256": "12ebd54410e041024dbff6e737a31211cb91a9720dfc45a387fb2c3d1af09414",
+      "bytes": 620250,
+      "triangles": 2784,
+      "raw_vertices": 8352,
+      "exact_welded_vertices": 1372,
+      "bounds_mm": [
+        [
+          -179.5,
+          -70.0,
+          30.0
+        ],
+        [
+          -165.5,
+          70.0,
+          56.0
+        ]
+      ],
+      "extents_mm": [
+        14.0,
+        140.0,
+        26.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 23037.983079135374,
+      "positive_volume": true,
+      "surface_area_mm2": 12084.629218225697,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2784,
+          "bounds_mm": [
+            [
+              -179.5,
+              -70.0,
+              30.0
+            ],
+            [
+              -165.5,
+              70.0,
+              56.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 23037.983079135374
+        }
+      ],
+      "exact_welded_edges": 4176,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2784,
+      "manifold3d_import_volume_mm3": 23037.98307913538,
+      "name": "tof_bracket"
+    },
+    {
+      "path": "audit/components/component_30.stl",
+      "sha256": "8790467e9da45b1fc19824454e6df8b4a450007299bf08262a701ff6a09bec95",
+      "bytes": 1222457,
+      "triangles": 4964,
+      "raw_vertices": 14892,
+      "exact_welded_vertices": 2466,
+      "bounds_mm": [
+        [
+          -27.0,
+          -27.0,
+          90.0
+        ],
+        [
+          27.0,
+          27.0,
+          160.0
+        ]
+      ],
+      "extents_mm": [
+        54.0,
+        54.0,
+        70.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 105250.6599551544,
+      "positive_volume": true,
+      "surface_area_mm2": 22407.909389138684,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 4964,
+          "bounds_mm": [
+            [
+              -27.0,
+              -27.0,
+              90.0
+            ],
+            [
+              27.0,
+              27.0,
+              160.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 105250.6599551544
+        }
+      ],
+      "exact_welded_edges": 7446,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 4964,
+      "manifold3d_import_volume_mm3": 105250.6599551544,
+      "name": "lidar_mast"
+    },
+    {
+      "path": "audit/components/component_31.stl",
+      "sha256": "1d068f019b285f7e50b9783e27a311336750cda2af19f59acc534f3139b39d7c",
+      "bytes": 1994853,
+      "triangles": 8544,
+      "raw_vertices": 25632,
+      "exact_welded_vertices": 4232,
+      "bounds_mm": [
+        [
+          -55.0,
+          -55.0,
+          160.0
+        ],
+        [
+          55.0,
+          55.0,
+          166.0
+        ]
+      ],
+      "extents_mm": [
+        110.0,
+        110.0,
+        6.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 68901.61558014133,
+      "positive_volume": true,
+      "surface_area_mm2": 27220.9015141468,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 8544,
+          "bounds_mm": [
+            [
+              -55.0,
+              -55.0,
+              160.0
+            ],
+            [
+              55.0,
+              55.0,
+              166.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 68901.61558014133
+        }
+      ],
+      "exact_welded_edges": 12816,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 8544,
+      "manifold3d_import_volume_mm3": 68901.61558014127,
+      "name": "lidar_plate"
+    },
+    {
+      "path": "audit/components/component_32.stl",
+      "sha256": "62956e7f4441446e7a8b17f9d2e086fcec8e7f910b14b6bc9d4f66e100d2763f",
+      "bytes": 617821,
+      "triangles": 2770,
+      "raw_vertices": 8310,
+      "exact_welded_vertices": 1375,
+      "bounds_mm": [
+        [
+          -180.0,
+          -121.0,
+          0.0
+        ],
+        [
+          -151.0,
+          121.0,
+          30.0
+        ]
+      ],
+      "extents_mm": [
+        29.0,
+        242.0,
+        30.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 111243.45656839764,
+      "positive_volume": true,
+      "surface_area_mm2": 25192.365991776307,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2770,
+          "bounds_mm": [
+            [
+              -180.0,
+              -121.0,
+              0.0
+            ],
+            [
+              -151.0,
+              121.0,
+              30.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 111243.45656839764
+        }
+      ],
+      "exact_welded_edges": 4155,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2770,
+      "manifold3d_import_volume_mm3": 111243.45656839763,
+      "name": "bumper_front"
+    },
+    {
+      "path": "audit/components/component_33.stl",
+      "sha256": "6f826765c58b7dc4567b84a8909a8291305b1e285d832eec02f5bee3eb794285",
+      "bytes": 609507,
+      "triangles": 2770,
+      "raw_vertices": 8310,
+      "exact_welded_vertices": 1375,
+      "bounds_mm": [
+        [
+          151.0,
+          -121.0,
+          0.0
+        ],
+        [
+          180.0,
+          121.0,
+          30.0
+        ]
+      ],
+      "extents_mm": [
+        29.0,
+        242.0,
+        30.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 111243.45656839764,
+      "positive_volume": true,
+      "surface_area_mm2": 25192.365991776307,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 2770,
+          "bounds_mm": [
+            [
+              151.0,
+              -121.0,
+              0.0
+            ],
+            [
+              180.0,
+              121.0,
+              30.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 111243.45656839764
+        }
+      ],
+      "exact_welded_edges": 4155,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 2770,
+      "manifold3d_import_volume_mm3": 111243.45656839763,
+      "name": "bumper_rear"
+    },
+    {
+      "path": "audit/components/component_34.stl",
+      "sha256": "4cdda3acbd57608b40bb08a1cdb948541bb3ca5561458fa9ce62286f5e179c8c",
+      "bytes": 275175,
+      "triangles": 1232,
+      "raw_vertices": 3696,
+      "exact_welded_vertices": 608,
+      "bounds_mm": [
+        [
+          -57.0,
+          -125.0,
+          4.0
+        ],
+        [
+          57.0,
+          -121.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        114.0,
+        4.0,
+        80.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 34722.51078937678,
+      "positive_volume": true,
+      "surface_area_mm2": 19582.589253002476,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1232,
+          "bounds_mm": [
+            [
+              -57.0,
+              -125.0,
+              4.0
+            ],
+            [
+              57.0,
+              -121.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 34722.51078937678
+        }
+      ],
+      "exact_welded_edges": 1848,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1232,
+      "manifold3d_import_volume_mm3": 34722.51078937678,
+      "name": "side_panel_left"
+    },
+    {
+      "path": "audit/components/component_35.stl",
+      "sha256": "f9966e9c070b473a86d42963bda3106e107b4e28b37915868192164fcb685745",
+      "bytes": 271479,
+      "triangles": 1232,
+      "raw_vertices": 3696,
+      "exact_welded_vertices": 608,
+      "bounds_mm": [
+        [
+          -57.0,
+          121.0,
+          4.0
+        ],
+        [
+          57.0,
+          125.0,
+          84.0
+        ]
+      ],
+      "extents_mm": [
+        114.0,
+        4.0,
+        80.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "signed_volume_mm3": 34722.51078937678,
+      "positive_volume": true,
+      "surface_area_mm2": 19582.589253002476,
+      "connected_face_components": 1,
+      "connected_closed_positive_solids": 1,
+      "components": [
+        {
+          "triangles": 1232,
+          "bounds_mm": [
+            [
+              -57.0,
+              121.0,
+              4.0
+            ],
+            [
+              57.0,
+              125.0,
+              84.0
+            ]
+          ],
+          "watertight": true,
+          "winding_consistent": true,
+          "signed_volume_mm3": 34722.51078937678
+        }
+      ],
+      "exact_welded_edges": 1848,
+      "boundary_edges_incidence_1": 0,
+      "nonmanifold_edges_incidence_gt2": 0,
+      "maximum_edge_incidence": 2,
+      "all_edges_have_two_faces": true,
+      "nonmanifold_edge_examples": [],
+      "duplicate_faces_ignoring_winding": 0,
+      "zero_area_faces": 0,
+      "near_degenerate_faces_area_le_1e_12_mm2": 0,
+      "finite_vertex_coordinates": true,
+      "manifold3d_import_status": "No error",
+      "manifold3d_import_empty": false,
+      "manifold3d_import_triangles": 1232,
+      "manifold3d_import_volume_mm3": 34722.51078937678,
+      "name": "side_panel_right"
+    }
+  ],
+  "assembly_pair_count": 630,
+  "pairs_excluded_by_nonoverlapping_aabbs": 598,
+  "boolean_intersections": [
+    {
+      "a": "side_rail_left",
+      "b": "motor_mount_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_left",
+      "b": "motor_mount_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_left",
+      "b": "motor_37d_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_left",
+      "b": "motor_37d_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_left",
+      "b": "bumper_front",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_left",
+      "b": "bumper_rear",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "motor_mount_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "motor_mount_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "motor_37d_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "motor_37d_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "bumper_front",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "side_rail_right",
+      "b": "bumper_rear",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_mount_fl",
+      "b": "motor_37d_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_mount_rl",
+      "b": "motor_37d_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_mount_fr",
+      "b": "motor_37d_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_mount_rr",
+      "b": "motor_37d_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fl",
+      "b": "wheel_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fl",
+      "b": "wheel_hub_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fl",
+      "b": "battery_tray",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rl",
+      "b": "wheel_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rl",
+      "b": "wheel_hub_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rl",
+      "b": "battery_tray",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fr",
+      "b": "wheel_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fr",
+      "b": "wheel_hub_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_fr",
+      "b": "battery_tray",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rr",
+      "b": "wheel_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rr",
+      "b": "wheel_hub_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "motor_37d_rr",
+      "b": "battery_tray",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "wheel_fl",
+      "b": "wheel_hub_fl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "wheel_rl",
+      "b": "wheel_hub_rl",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "wheel_fr",
+      "b": "wheel_hub_fr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    },
+    {
+      "a": "wheel_rr",
+      "b": "wheel_hub_rr",
+      "volume_mm3": 0.0,
+      "status": "No error",
+      "pass": true
+    }
+  ],
+  "sampled_wheel_rotations": [
+    {
+      "wheel": "wheel_fl",
+      "tested_overlaps": 12,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "wheel": "wheel_rl",
+      "tested_overlaps": 12,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "wheel": "wheel_fr",
+      "tested_overlaps": 12,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "wheel": "wheel_rr",
+      "tested_overlaps": 12,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "service_paths": [
+    {
+      "part": "battery_tray",
+      "tested_overlaps": 16,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "part": "motor_37d_fl",
+      "tested_overlaps": 8,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "part": "motor_37d_rl",
+      "tested_overlaps": 8,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "part": "motor_37d_fr",
+      "tested_overlaps": 8,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "part": "motor_37d_rr",
+      "tested_overlaps": 8,
+      "maximum_overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "nominal_dimensions_mm": {
+    "overall_length": 360.0,
+    "overall_width_tyres": 322.0,
+    "overall_height": 190.0,
+    "frame_rails": [
+      330.0,
+      242.0,
+      24.0
+    ],
+    "wheelbase": 230.0,
+    "track_width": 290.0,
+    "wheel_diameter": 100.0,
+    "wheel_width": 32.0,
+    "nominal_ground_clearance": 24.0,
+    "shaft_z_above_frame": 26.0,
+    "battery_cavity": [
+      200.0,
+      80.0
+    ],
+    "battery_vertical_clearance_to_deck": 56.0,
+    "electronics_deck": [
+      220.0,
+      180.0,
+      6.0
+    ],
+    "electronics_deck_z": 84.0,
+    "lidar_plate_top_z": 166.0
+  },
+  "measured_assembly_bounds_mm": [
+    [
+      -180.0,
+      -161.0,
+      -24.0
+    ],
+    [
+      180.0,
+      161.0,
+      166.0
+    ]
+  ],
+  "measured_assembly_extents_mm": [
+    360.0,
+    322.0,
+    190.0
+  ],
+  "static_ground_clearance_mm": 24.0,
+  "failures": [],
+  "pass": true
+}

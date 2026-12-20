@@ -1,0 +1,108 @@
+group() {
+	difference() {
+		union() {
+			group() {
+				multmatrix([[1, 0, 0, -104], [0, 1, 0, -44], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+					hull() {
+						group() {
+							multmatrix([[1, 0, 0, 6], [0, 1, 0, 6], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+								cylinder($fn = 96, $fa = 12, $fs = 2, h = 20, r1 = 6, r2 = 6, center = false);
+							}
+							multmatrix([[1, 0, 0, 6], [0, 1, 0, 82], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+								cylinder($fn = 96, $fa = 12, $fs = 2, h = 20, r1 = 6, r2 = 6, center = false);
+							}
+							multmatrix([[1, 0, 0, 202], [0, 1, 0, 6], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+								cylinder($fn = 96, $fa = 12, $fs = 2, h = 20, r1 = 6, r2 = 6, center = false);
+							}
+							multmatrix([[1, 0, 0, 202], [0, 1, 0, 82], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+								cylinder($fn = 96, $fa = 12, $fs = 2, h = 20, r1 = 6, r2 = 6, center = false);
+							}
+						}
+					}
+				}
+			}
+			group() {
+				hull() {
+					multmatrix([[1, 0, 0, -66], [0, 1, 0, -40], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+					multmatrix([[1, 0, 0, -66], [0, 1, 0, -54], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+				}
+				hull() {
+					multmatrix([[1, 0, 0, -66], [0, 1, 0, 40], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+					multmatrix([[1, 0, 0, -66], [0, 1, 0, 54], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+				}
+				hull() {
+					multmatrix([[1, 0, 0, 66], [0, 1, 0, -40], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+					multmatrix([[1, 0, 0, 66], [0, 1, 0, -54], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+				}
+				hull() {
+					multmatrix([[1, 0, 0, 66], [0, 1, 0, 40], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+					multmatrix([[1, 0, 0, 66], [0, 1, 0, 54], [0, 0, 1, 0], [0, 0, 0, 1]]) {
+						cylinder($fn = 96, $fa = 12, $fs = 2, h = 6, r1 = 7, r2 = 7, center = false);
+					}
+				}
+			}
+		}
+		multmatrix([[1, 0, 0, -100], [0, 1, 0, -40], [0, 0, 1, 4], [0, 0, 0, 1]]) {
+			cube(size = [200, 80, 20.02], center = false);
+		}
+		group() {
+			group() {
+				multmatrix([[1, 0, 0, -66], [0, 1, 0, -54], [0, 0, 1, -0.02], [0, 0, 0, 1]]) {
+					cylinder($fn = 96, $fa = 12, $fs = 2, h = 6.04, r1 = 2.2, r2 = 2.2, center = false);
+				}
+			}
+			group() {
+				multmatrix([[1, 0, 0, -66], [0, 1, 0, 54], [0, 0, 1, -0.02], [0, 0, 0, 1]]) {
+					cylinder($fn = 96, $fa = 12, $fs = 2, h = 6.04, r1 = 2.2, r2 = 2.2, center = false);
+				}
+			}
+			group() {
+				multmatrix([[1, 0, 0, 66], [0, 1, 0, -54], [0, 0, 1, -0.02], [0, 0, 0, 1]]) {
+					cylinder($fn = 96, $fa = 12, $fs = 2, h = 6.04, r1 = 2.2, r2 = 2.2, center = false);
+				}
+			}
+			group() {
+				multmatrix([[1, 0, 0, 66], [0, 1, 0, 54], [0, 0, 1, -0.02], [0, 0, 0, 1]]) {
+					cylinder($fn = 96, $fa = 12, $fs = 2, h = 6.04, r1 = 2.2, r2 = 2.2, center = false);
+				}
+			}
+		}
+		group() {
+			multmatrix([[1, 0, 0, -35], [0, 1, 0, -32], [0, 0, 1, 2], [0, 0, 0, 1]]) {
+				cube(size = [20, 4.5, 4.04], center = true);
+			}
+			multmatrix([[1, 0, 0, -35], [0, 1, 0, 32], [0, 0, 1, 2], [0, 0, 0, 1]]) {
+				cube(size = [20, 4.5, 4.04], center = true);
+			}
+			multmatrix([[1, 0, 0, 35], [0, 1, 0, -32], [0, 0, 1, 2], [0, 0, 0, 1]]) {
+				cube(size = [20, 4.5, 4.04], center = true);
+			}
+			multmatrix([[1, 0, 0, 35], [0, 1, 0, 32], [0, 0, 1, 2], [0, 0, 0, 1]]) {
+				cube(size = [20, 4.5, 4.04], center = true);
+			}
+		}
+		group() {
+			multmatrix([[1, 0, 0, -104], [0, 1, 0, 0], [0, 0, 1, 15], [0, 0, 0, 1]]) {
+				cube(size = [10, 26, 14], center = true);
+			}
+			multmatrix([[1, 0, 0, 104], [0, 1, 0, 0], [0, 0, 1, 15], [0, 0, 0, 1]]) {
+				cube(size = [10, 26, 14], center = true);
+			}
+		}
+	}
+}
+

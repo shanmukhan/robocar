@@ -1,0 +1,1219 @@
+{
+  "generated_at_utc": "2026-12-20T19:03:11.490468+00:00",
+  "openscad_version": "OpenSCAD version 2026.01.02.ai30348",
+  "master_source_sha256": "9d1f183fa43594a3fed2af5a4b06081a3e8f7a5870b8ee73b6eeb5df0223ade0",
+  "printable_parts": 17,
+  "placed_components": 36,
+  "success": true,
+  "jobs": [
+    {
+      "id": "battery_tray",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/battery_tray.scad",
+      "source_sha256": "7804028c0606446c9c3baf92a5bd9cfaa288a42d427d4f351ac8675ab8492ad3",
+      "returncode": 0,
+      "elapsed_seconds": 0.203,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/battery_tray.stl",
+          "sha256": "baf3d601748019c12aba887e9da140c69632f743200301353aecf6cd5a28fc6e",
+          "bytes": 626550
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/battery_tray.csg",
+          "sha256": "d857f8a5f9a1e79c038a1d5b37d040eebef3b1db375339e885f700706ad76a94",
+          "bytes": 4098
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/battery_tray.png",
+          "sha256": "a28044e14375764a01fcb62f759a59b66c17e11febe15c8ee316fad19159f387",
+          "bytes": 30462
+        }
+      ]
+    },
+    {
+      "id": "bumper",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/bumper.scad",
+      "source_sha256": "8de30d417f091a760e7bfa23cf63c861be6742f17877d06c78a1443d2bee919e",
+      "returncode": 0,
+      "elapsed_seconds": 0.173,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/bumper.stl",
+          "sha256": "0dd89225ce016b9dcd5f2fb44bde4a638943aee1cd51df8f0508ecb9ee889c21",
+          "bytes": 601670
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/bumper.csg",
+          "sha256": "bb564325d5fe306374383d02013fe8990b8671230a1e5e88b4aff98ac4271529",
+          "bytes": 2772
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/bumper.png",
+          "sha256": "f1d3464f1ee3426f27526d3d4c8a5e675407471b3edddf7c15a3eb33447f5f5e",
+          "bytes": 21568
+        }
+      ]
+    },
+    {
+      "id": "camera_mount",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/camera_mount.scad",
+      "source_sha256": "e194900ae154d2807e78ff345f025e7f152c750cc776a4bbff0e85d2687b88fe",
+      "returncode": 0,
+      "elapsed_seconds": 0.178,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/camera_mount.stl",
+          "sha256": "955ac0a88503a56dd15eddd27fafd3039f53434f31808b20e70dc413770026ca",
+          "bytes": 405143
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/camera_mount.csg",
+          "sha256": "6606dbe1d9646be3640160d557fc1400f38cd13bbd6e79cbddce1c37a6118e57",
+          "bytes": 3288
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/camera_mount.png",
+          "sha256": "ce0d0243988a6d4e1c755100dd574b740df24139784bd5056b42893038cdf60d",
+          "bytes": 44533
+        }
+      ]
+    },
+    {
+      "id": "component_00",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_00.scad",
+      "source_sha256": "137568ad45f071224a2a1b8cba46bf9c0a68cff89ccc2d276d9904f2e1b5a4a0",
+      "returncode": 0,
+      "elapsed_seconds": 0.092,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_00.stl",
+          "sha256": "3b0ee3fdb2faa1ce32bfcbf7d71e4429c00e7d0eb48d00131cfe1cf532702642",
+          "bytes": 1784009
+        }
+      ]
+    },
+    {
+      "id": "component_01",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_01.scad",
+      "source_sha256": "508762d562e14e02202a73b23e9e596107d48ae92d788dbd45c05589f112750a",
+      "returncode": 0,
+      "elapsed_seconds": 0.098,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_01.stl",
+          "sha256": "f4ea94a12d1d0668b01db6f8783ef06a85fc933fe2499bbdd3f6d83bec06aadb",
+          "bytes": 1760909
+        }
+      ]
+    },
+    {
+      "id": "component_02",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_02.scad",
+      "source_sha256": "7abe657b0b29ef0c274c8629a190adfe09ec0704b7ab22f6bf6d0faf3d98d9c9",
+      "returncode": 0,
+      "elapsed_seconds": 0.074,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_02.stl",
+          "sha256": "5274ee023c246dda30e7f85e2f7a737eec4e3f0b8e7ce16b5e7786bad46f18d5",
+          "bytes": 1050642
+        }
+      ]
+    },
+    {
+      "id": "component_03",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_03.scad",
+      "source_sha256": "7bbeae524e8e175d774e0b9ab322fc68084c5a7b22a14fcea879abaa684c1012",
+      "returncode": 0,
+      "elapsed_seconds": 0.074,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_03.stl",
+          "sha256": "534bef476b61d30740c82b8706e1223c5dcb40d3516ab7296ed0df6403033aaf",
+          "bytes": 1037185
+        }
+      ]
+    },
+    {
+      "id": "component_04",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_04.scad",
+      "source_sha256": "74a8a9491042d5ba76a24d80c5037a7ade04db94b8a00a602066d22c2565c913",
+      "returncode": 0,
+      "elapsed_seconds": 0.079,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_04.stl",
+          "sha256": "17ad97f8c7dee206fe5b60d8bf24d28df4dba63ac84b6c4c650edab7287bcea8",
+          "bytes": 1569803
+        }
+      ]
+    },
+    {
+      "id": "component_05",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_05.scad",
+      "source_sha256": "9a749c45d5a64106191c210f769a58ebecf503dc360d64e707d49466c87ca355",
+      "returncode": 0,
+      "elapsed_seconds": 0.086,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_05.stl",
+          "sha256": "5f286d89f506e254e47cc66133e97c7ec2f871ce67bbe331a752fa30820cad42",
+          "bytes": 1549858
+        }
+      ]
+    },
+    {
+      "id": "component_06",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_06.scad",
+      "source_sha256": "93873dd67e4ee527f11f91f851eb66bd232111d9855348df944ec640787d952b",
+      "returncode": 0,
+      "elapsed_seconds": 0.084,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_06.stl",
+          "sha256": "55b0f7558868f31d169d57d685ff0d6efc53d5dc05c45d85ee4189866ddce3df",
+          "bytes": 1548765
+        }
+      ]
+    },
+    {
+      "id": "component_07",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_07.scad",
+      "source_sha256": "48d76f5eecb8c57603568b1678abcdf0b91e70ef21dad5b51a8555e150c01ae0",
+      "returncode": 0,
+      "elapsed_seconds": 0.08,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_07.stl",
+          "sha256": "d0f2c5405c1d082013049d67f21b6ec1b4f22610949fa09054d3b37263877776",
+          "bytes": 1528820
+        }
+      ]
+    },
+    {
+      "id": "component_08",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_08.scad",
+      "source_sha256": "b345e5b7b22c64bc824d5333a71355c49fee29af530696cd0295a80aa842f069",
+      "returncode": 0,
+      "elapsed_seconds": 0.042,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_08.stl",
+          "sha256": "547c924dcdcd83735a7908123f7e5abebfd4b40afb256cb29f443322038a22b0",
+          "bytes": 444899
+        }
+      ]
+    },
+    {
+      "id": "component_09",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_09.scad",
+      "source_sha256": "d3c15a69fc409ca670b0661db15e22bab3c506ed7fb8ef5711035db52db97b48",
+      "returncode": 0,
+      "elapsed_seconds": 0.039,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_09.stl",
+          "sha256": "9fd2a19da1cef21ddeeea44cc48f1111ea5387808e370167163740b46a95f1b4",
+          "bytes": 439331
+        }
+      ]
+    },
+    {
+      "id": "component_10",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_10.scad",
+      "source_sha256": "b32b45b6d9a86cdafb694f7838b212e1cf3661ee5c5469f35bd78f210ca8237b",
+      "returncode": 0,
+      "elapsed_seconds": 0.04,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_10.stl",
+          "sha256": "2218d73ee2593c1f9195b9cb166a4e572ac4e46d717c81ac64dcae5133f59b10",
+          "bytes": 438977
+        }
+      ]
+    },
+    {
+      "id": "component_11",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_11.scad",
+      "source_sha256": "c07560fb1bf1d40a6a81a74e8d5e789f6d82c23a304b749e0179fe6e60b88471",
+      "returncode": 0,
+      "elapsed_seconds": 0.036,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_11.stl",
+          "sha256": "c762740ff8cae10c2e4074ea545c633913d532c422aefc66874311b476aadae1",
+          "bytes": 433409
+        }
+      ]
+    },
+    {
+      "id": "component_12",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_12.scad",
+      "source_sha256": "9e20110748ed6cdf68d2be13104d244a4cffef336bd5c87f822c13ac5beeb68f",
+      "returncode": 0,
+      "elapsed_seconds": 0.083,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_12.stl",
+          "sha256": "d7f2a651b5b5dd0d5d4979fd31c74fda1a104f0c2fb57a661f6a628adff2c9e4",
+          "bytes": 1729329
+        }
+      ]
+    },
+    {
+      "id": "component_13",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_13.scad",
+      "source_sha256": "7bb7eb03b2050fe7725001ab7dd239e49af192e02e29f7f16b40f53d931bd4d7",
+      "returncode": 0,
+      "elapsed_seconds": 0.082,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_13.stl",
+          "sha256": "8d0f07e24aa44c1346cdad548eba14a9effa26a4464a1783da12dffe9bd5d3b3",
+          "bytes": 1709697
+        }
+      ]
+    },
+    {
+      "id": "component_14",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_14.scad",
+      "source_sha256": "3b5bff13755a2374d1512619343de7110e43a4238ee28512860b3edb848c2c7e",
+      "returncode": 0,
+      "elapsed_seconds": 0.087,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_14.stl",
+          "sha256": "d2f9b0103d3fffb0bd667d40ae3a614d1dda869360121240c67a3381234ae0f8",
+          "bytes": 1708103
+        }
+      ]
+    },
+    {
+      "id": "component_15",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_15.scad",
+      "source_sha256": "4f786beef8bb645d5e26ac0fb95a48647d65942709a7bfe7da565eb0f2556f49",
+      "returncode": 0,
+      "elapsed_seconds": 0.084,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_15.stl",
+          "sha256": "3c245f68bc3112c9b70ae84b841bf874c5e93e324e6d140fa84bc4ca6327ef70",
+          "bytes": 1688469
+        }
+      ]
+    },
+    {
+      "id": "component_16",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_16.scad",
+      "source_sha256": "85139e2c751d4138d66195292a04839fd0385d206f0c4e719385617b616259a8",
+      "returncode": 0,
+      "elapsed_seconds": 0.055,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_16.stl",
+          "sha256": "dbfcb57782cb5abd50f033a5dcb0097a6e1366333438d0d2f846c59fe125424b",
+          "bytes": 896412
+        }
+      ]
+    },
+    {
+      "id": "component_17",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_17.scad",
+      "source_sha256": "0ee708457e6ce5a9a9a778db7e3ff547261ac220229058b0b4b6f204ca305f08",
+      "returncode": 0,
+      "elapsed_seconds": 0.053,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_17.stl",
+          "sha256": "1c2f9ebd7eb11ea71b60d873da35a5c0a3ac501ffbb8f3f36ca9d23eee19b6cb",
+          "bytes": 886019
+        }
+      ]
+    },
+    {
+      "id": "component_18",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_18.scad",
+      "source_sha256": "5e314a6ccd49c1f4c56353211e69fa732ccc6e2efff7bfc0dc8da1ccdd63ebaf",
+      "returncode": 0,
+      "elapsed_seconds": 0.057,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_18.stl",
+          "sha256": "613c918c32e4d69f163d65479861f5653c95abed950703150d9411449ec65f6e",
+          "bytes": 885405
+        }
+      ]
+    },
+    {
+      "id": "component_19",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_19.scad",
+      "source_sha256": "57f0d0d9436e0e165d6b528fbe03a32edf96112a71c6fedd2498fd9bff81670a",
+      "returncode": 0,
+      "elapsed_seconds": 0.056,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_19.stl",
+          "sha256": "42f95518f7d3fd1e772b2a8dc60592d627f5b61f3396e94ec75322138e16deed",
+          "bytes": 875012
+        }
+      ]
+    },
+    {
+      "id": "component_20",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_20.scad",
+      "source_sha256": "48e9143249276ac49872c3f1b24df6698dcafa869864fe1c129f879324232e36",
+      "returncode": 0,
+      "elapsed_seconds": 0.085,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_20.stl",
+          "sha256": "5e7a2a55294c0c00e576b4f6d9566660cc565a66a66b732dad88b6670a6223a1",
+          "bytes": 634681
+        }
+      ]
+    },
+    {
+      "id": "component_21",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_21.scad",
+      "source_sha256": "704a3d607d66eeb915fe45d65e22eb6ab2f16a12374b095156be9f8241f40894",
+      "returncode": 0,
+      "elapsed_seconds": 0.032,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_21.stl",
+          "sha256": "f0a134095a6ca3c40e8a696a64e9bc7dde0522d0847bf301a04be5920105fbeb",
+          "bytes": 177981
+        }
+      ]
+    },
+    {
+      "id": "component_22",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_22.scad",
+      "source_sha256": "2ea9b2bd49d16d0142b86cf055042e0b4ac970b62b3cc8d637aa8db29db5b002",
+      "returncode": 0,
+      "elapsed_seconds": 0.028,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_22.stl",
+          "sha256": "4f95bdfcbce56379711108d93f93c1ff29cd39a677e0994ee5f994edc2642f46",
+          "bytes": 175677
+        }
+      ]
+    },
+    {
+      "id": "component_23",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_23.scad",
+      "source_sha256": "20db1b48c3f5b9b9ba3aff4b57dc743a06b1afbcfb3d8886a9059e8699b940f4",
+      "returncode": 0,
+      "elapsed_seconds": 0.028,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_23.stl",
+          "sha256": "9016797b9644ed04bb2f76d6912eaee98d6a02a4d0c08bf12cbed258e77d664b",
+          "bytes": 175677
+        }
+      ]
+    },
+    {
+      "id": "component_24",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_24.scad",
+      "source_sha256": "9e1355ea532345af2978d180c74069740abb461c111eac519ae082d4c756a178",
+      "returncode": 0,
+      "elapsed_seconds": 0.028,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_24.stl",
+          "sha256": "9603271deba613cf7292acc81a9a2de75ef50980cd79d27b34cf87745d1df945",
+          "bytes": 173373
+        }
+      ]
+    },
+    {
+      "id": "component_25",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_25.scad",
+      "source_sha256": "d4bbacf240e3c49ae0bdb44b0b2d7120dddfd5521f00349715d956640182e9a2",
+      "returncode": 0,
+      "elapsed_seconds": 0.142,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_25.stl",
+          "sha256": "e7cf857249c1a2f32683f0233aa499e2b8da6851e0f644a8f2d757d9cdfcd494",
+          "bytes": 3007490
+        }
+      ]
+    },
+    {
+      "id": "component_26",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_26.scad",
+      "source_sha256": "366069a069304c4061b6d53b2eabe908e7477c7ffe034ad25f0b5b0552639538",
+      "returncode": 0,
+      "elapsed_seconds": 0.088,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_26.stl",
+          "sha256": "4d856145dc0fb43974adb54dcf5d9c43703573ddf202fdc264e141f54f9534c4",
+          "bytes": 1145764
+        }
+      ]
+    },
+    {
+      "id": "component_27",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_27.scad",
+      "source_sha256": "6047c2666be1662e3c14960af64bd058533f900ea6897569597be37023d8a493",
+      "returncode": 0,
+      "elapsed_seconds": 0.063,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_27.stl",
+          "sha256": "8aa5051c00e49ffd74abb56a7cb10e977e635d541862b62bec8bf2bc088f9f66",
+          "bytes": 805872
+        }
+      ]
+    },
+    {
+      "id": "component_28",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_28.scad",
+      "source_sha256": "653d46e8bd72875c9a08256bfb33fea149326e31091e4a29cd117cc085016f21",
+      "returncode": 0,
+      "elapsed_seconds": 0.056,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_28.stl",
+          "sha256": "2ee665550b9f7ed7ca5a11de836b5b2e577630fd7e1c1e9f155ee31c3c89cf7a",
+          "bytes": 414388
+        }
+      ]
+    },
+    {
+      "id": "component_29",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_29.scad",
+      "source_sha256": "d031c3037383917b3d0e36e3ef36dea72dd1876856d8413de4396be526eb97c5",
+      "returncode": 0,
+      "elapsed_seconds": 0.069,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_29.stl",
+          "sha256": "12ebd54410e041024dbff6e737a31211cb91a9720dfc45a387fb2c3d1af09414",
+          "bytes": 620250
+        }
+      ]
+    },
+    {
+      "id": "component_30",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_30.scad",
+      "source_sha256": "15999116f4f99ed6c336a8bf1c379608566437cd7ee68dbd696080ec61b99dfa",
+      "returncode": 0,
+      "elapsed_seconds": 0.101,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_30.stl",
+          "sha256": "8790467e9da45b1fc19824454e6df8b4a450007299bf08262a701ff6a09bec95",
+          "bytes": 1222457
+        }
+      ]
+    },
+    {
+      "id": "component_31",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_31.scad",
+      "source_sha256": "2fcf00228ae4b7f7997ee5f2ba87894640c317f0cdc3486410d87c520de1ba8b",
+      "returncode": 0,
+      "elapsed_seconds": 0.108,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_31.stl",
+          "sha256": "1d068f019b285f7e50b9783e27a311336750cda2af19f59acc534f3139b39d7c",
+          "bytes": 1994853
+        }
+      ]
+    },
+    {
+      "id": "component_32",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_32.scad",
+      "source_sha256": "63a1c9e76a5a867bdd911775fe23d146a261b1872aa723bd8b131c7974340afe",
+      "returncode": 0,
+      "elapsed_seconds": 0.058,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_32.stl",
+          "sha256": "62956e7f4441446e7a8b17f9d2e086fcec8e7f910b14b6bc9d4f66e100d2763f",
+          "bytes": 617821
+        }
+      ]
+    },
+    {
+      "id": "component_33",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_33.scad",
+      "source_sha256": "590a7f4197d34630653729c270c10e77fa63e9a132852d970f419c0eea21645f",
+      "returncode": 0,
+      "elapsed_seconds": 0.057,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_33.stl",
+          "sha256": "6f826765c58b7dc4567b84a8909a8291305b1e285d832eec02f5bee3eb794285",
+          "bytes": 609507
+        }
+      ]
+    },
+    {
+      "id": "component_34",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_34.scad",
+      "source_sha256": "8ac42b5d142643ae7ae98d8367f741f5685fb06fa2afa2bf9916bd796ef95e7b",
+      "returncode": 0,
+      "elapsed_seconds": 0.04,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_34.stl",
+          "sha256": "4cdda3acbd57608b40bb08a1cdb948541bb3ca5561458fa9ce62286f5e179c8c",
+          "bytes": 275175
+        }
+      ]
+    },
+    {
+      "id": "component_35",
+      "role": "placed_assembly_component",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_35.scad",
+      "source_sha256": "8ab67208bacb82f2e0136de8ea40672363c84787e0118c48617c9c3435ec0dde",
+      "returncode": 0,
+      "elapsed_seconds": 0.038,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/audit/components/component_35.stl",
+          "sha256": "f9966e9c070b473a86d42963bda3106e107b4e28b37915868192164fcb685745",
+          "bytes": 271479
+        }
+      ]
+    },
+    {
+      "id": "cross_member",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/cross_member.scad",
+      "source_sha256": "c026063259022617bb509ae5c11d000b7935e266493805e6877fe2e66f5b8ac3",
+      "returncode": 0,
+      "elapsed_seconds": 0.187,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/cross_member.stl",
+          "sha256": "bda7a37e67753d81628f8f532e61fd7808810b624cfe71e2edad38bb985198bb",
+          "bytes": 1050839
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/cross_member.csg",
+          "sha256": "7f865279ed9a590579eb968339aaac8e882a4694812943d38ef9193ce3ce670f",
+          "bytes": 3305
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/cross_member.png",
+          "sha256": "988e3d9dc6a20b4a67de9127135bbc94d8d0f499821ceeface5857403ccb5d74",
+          "bytes": 21609
+        }
+      ]
+    },
+    {
+      "id": "deck_standoffs",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/deck_standoffs.scad",
+      "source_sha256": "2ead41c37c3f57304c1cc604712a01c835d254ba14ff80a090bcd8439a7271b3",
+      "returncode": 0,
+      "elapsed_seconds": 0.168,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/deck_standoffs.stl",
+          "sha256": "1f2a0967b0fbd4f361b5cb073e6b121ddc22f5d4a7e9db962b5dd63184aef266",
+          "bytes": 709197
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/deck_standoffs.csg",
+          "sha256": "030a67e56610f93aa74057c6f1f165658fcbbcda6c7cb25efe036c55067f4211",
+          "bytes": 1671
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/deck_standoffs.png",
+          "sha256": "c273d9ebedd9f27daad80d7e8fcc60214e042acabe9aa01af8ef5062493b8abe",
+          "bytes": 19638
+        }
+      ]
+    },
+    {
+      "id": "electronics_tray",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/electronics_tray.scad",
+      "source_sha256": "e85be33b65e38d6e6ef56ca3f4500ba37309e233a7bb4e242a90bbfd55ab82e9",
+      "returncode": 0,
+      "elapsed_seconds": 0.284,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/electronics_tray.stl",
+          "sha256": "ec58710c5dd0d0ed766facfedc9593def761ea1d4ca6c6cabc5620f115522084",
+          "bytes": 2967770
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/electronics_tray.csg",
+          "sha256": "db3839fd8900f00e6eb3cbf007d22caec103d9fcd4f61f72146b4d60db065ff7",
+          "bytes": 7706
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/electronics_tray.png",
+          "sha256": "9589605068b81154facbd4bfd2469362108a76a427d020970109c98621a89934",
+          "bytes": 28480
+        }
+      ]
+    },
+    {
+      "id": "esp32_mount",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/esp32_mount.scad",
+      "source_sha256": "c4aa9dc421757d45224db5c0250f3eaba778e596b82db5aa3698d2d27bdbff03",
+      "returncode": 0,
+      "elapsed_seconds": 0.193,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/esp32_mount.stl",
+          "sha256": "94c4d96fbe7d41280f132f8d707137fd86ea804fed5c0515ea3c8c7505345ac0",
+          "bytes": 796092
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/esp32_mount.csg",
+          "sha256": "e7d881626ef7b7ce7970a8ab6c3c913539a06418115a34a6b085d4c12b1741e5",
+          "bytes": 2781
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/esp32_mount.png",
+          "sha256": "f4d4c0d635a941d7662272c3f4de51aa3a4ce3bd6d49b4aaa63bf5e526f74060",
+          "bytes": 42423
+        }
+      ]
+    },
+    {
+      "id": "lidar_mast",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/lidar_mast.scad",
+      "source_sha256": "00ef23c5339ca78de6e5f46efde93e014f56cd15a2b7951a1f3f6d4e8f956aab",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_mast.stl",
+          "sha256": "2111abe60ec045651ea7aa692951d537b27c3fe4412a1abaca96182942c044b7",
+          "bytes": 1209280
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_mast.csg",
+          "sha256": "07454047fdbc1d0bd606ecdeb4c72646fd243ffafac7ed79a9bd17d8b0b17b5d",
+          "bytes": 5370
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_mast.png",
+          "sha256": "1cf1d118787db1b871ec928fb2d975a834fd0ebe4da81f4987a4cccc4c48bbe5",
+          "bytes": 40997
+        }
+      ]
+    },
+    {
+      "id": "lidar_plate",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/lidar_plate.scad",
+      "source_sha256": "fbadd7f6c8ba4f6350dc6216bccea68841fc91d235841a8143066dad8264b40f",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_plate.stl",
+          "sha256": "51cc2b4568530ebdbea079be3c6f95f67c8c8c5a5668813f9233c23c4bd01560",
+          "bytes": 1943589
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_plate.csg",
+          "sha256": "1484c8ff5e9d05a5aa4e46b9ac268dc26370073e9ce5b334b3f7b132c6a33c14",
+          "bytes": 5360
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/lidar_plate.png",
+          "sha256": "05514a5fda1b0c5341183ff21ea9396785cc3411dda26c7792e0f00edc3abfaf",
+          "bytes": 31274
+        }
+      ]
+    },
+    {
+      "id": "motor_mount",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/motor_mount.scad",
+      "source_sha256": "01329b5cb2f667e4652db43044e00d5b067aa50701fdab369885d5d71b9b1ff7",
+      "returncode": 0,
+      "elapsed_seconds": 0.201,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/motor_mount.stl",
+          "sha256": "8054587ec59553ff1406e28e88dd08478615100ddee97690325d4b6f42dc7ea0",
+          "bytes": 1494631
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/motor_mount.csg",
+          "sha256": "9d691f0a602b461d401a62896507f836ec2184be3a8d35b7d3a4341fa2419297",
+          "bytes": 5939
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/motor_mount.png",
+          "sha256": "1f302f3a850d1dfa6ec048322f3a39352ab70c33792e4826800546222d3a320c",
+          "bytes": 32285
+        }
+      ]
+    },
+    {
+      "id": "pi5_mount",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/pi5_mount.scad",
+      "source_sha256": "10d1fcc9465be090006741f7c78ff91c0b00d878095f4922b6964751eddc2355",
+      "returncode": 0,
+      "elapsed_seconds": 0.203,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/pi5_mount.stl",
+          "sha256": "280543e3e82f13cd2a07e04b599e5e3e678ed6361d0dfbceafa17fc459ad3565",
+          "bytes": 1143787
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/pi5_mount.csg",
+          "sha256": "3c00e1014603d727de388374feab115d27fa701a8579a785cea57bbcd3b1063a",
+          "bytes": 3352
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/pi5_mount.png",
+          "sha256": "712e3c4932d45984b609b36b010a326712dfabca6e65501a6e3116e2e715a612",
+          "bytes": 41294
+        }
+      ]
+    },
+    {
+      "id": "side_panel",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/side_panel.scad",
+      "source_sha256": "7d683aeb1281be30cee83701edeada960343700dadde72d1d8f5ca04d9f9999f",
+      "returncode": 0,
+      "elapsed_seconds": 0.165,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_panel.stl",
+          "sha256": "9164f1c79c206b0d0790c2db592a2d6cc3e11318b53fc7ed9f91b182fe5478e7",
+          "bytes": 265033
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_panel.csg",
+          "sha256": "bc5e6b7593f07fe1e34001802e02ab66d3bd1262141a5e63d3d5a5cb61ec1c3e",
+          "bytes": 2317
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_panel.png",
+          "sha256": "5a77ffd47829b653573392a839d64c16fa70a0547e2a14b04760b6d8e14d500e",
+          "bytes": 25246
+        }
+      ]
+    },
+    {
+      "id": "side_rail",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/side_rail.scad",
+      "source_sha256": "43be444ae1f37dd5abc95084f7c516b64c458f095700364d681706c7339b7eab",
+      "returncode": 0,
+      "elapsed_seconds": 0.221,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_rail.stl",
+          "sha256": "119394e545b36db94bcfe7584e39db0a42aefcf4d76bb1c9146c0980130e3b89",
+          "bytes": 1761202
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_rail.csg",
+          "sha256": "cc4b8938a4e57094f07f9f316a27f990f0b3781064d54ce4d95a4990ba2a9b65",
+          "bytes": 5859
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/side_rail.png",
+          "sha256": "a7c24a3c4844fe116e750b3f8c3224eb5f26db119042a77eae5663c695f1c781",
+          "bytes": 30101
+        }
+      ]
+    },
+    {
+      "id": "tof_bracket",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/tof_bracket.scad",
+      "source_sha256": "7551babb5fe74ca70b961ae33e40fdb148c2358e655e90f176bfbda83014f121",
+      "returncode": 0,
+      "elapsed_seconds": 0.192,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/tof_bracket.stl",
+          "sha256": "a184d3b950cb18605b515738815591ad989cc4db31862d7e198060040496cfc9",
+          "bytes": 598063
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/tof_bracket.csg",
+          "sha256": "76af7d02ae2865efed9ca3a1de3fe43e4112ad4d88651ec5639d139aa0763769",
+          "bytes": 4245
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/tof_bracket.png",
+          "sha256": "95b0c3977d8a29f70bd0ea3a6641e4ebbc147ae546ab64ea5edcb182b65a0b6e",
+          "bytes": 40337
+        }
+      ]
+    },
+    {
+      "id": "visual_assembly",
+      "role": "visual_only_assembly",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/rugged_rover_complete.scad",
+      "source_sha256": "9d1f183fa43594a3fed2af5a4b06081a3e8f7a5870b8ee73b6eeb5df0223ade0",
+      "returncode": 0,
+      "elapsed_seconds": 1.209,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/rugged_rover_complete.stl",
+          "sha256": "b34abccdc4aa207461a9e1765939a8db5b6de38e23afd0be62511d451c866c82",
+          "bytes": 33398753
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/rugged_rover_complete.csg",
+          "sha256": "1f8589737b7ed576341d407f8d4fa83d6b51c258e846d68553ac1f06a6509ff8",
+          "bytes": 214433
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/rugged_rover_assembled_preview.png",
+          "sha256": "b28f686c7d7f41f228c2f2f70702b323d2b8ddaf58b94fec7294dd043596fbb2",
+          "bytes": 99772
+        }
+      ]
+    },
+    {
+      "id": "wheel",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/wheel.scad",
+      "source_sha256": "a6e9dcf4fbc1b1c1ff56afe81b9889dee9e5aaddbe04bf65df98f8db35c66456",
+      "returncode": 0,
+      "elapsed_seconds": 0.21,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel.stl",
+          "sha256": "fdb9d76181ee0364639373bd710d728d8870407207e486af31b47dda1eeb1bda",
+          "bytes": 1672853
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel.csg",
+          "sha256": "a3a7c47e92cabc5a7ac380796acafa90298ce8c2c2abe36a80b941ccba36de24",
+          "bytes": 10392
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel.png",
+          "sha256": "e3deff41b623ceab0d5bb2462bb0a36602038491701ed770db712a51fb4ada9e",
+          "bytes": 35455
+        }
+      ]
+    },
+    {
+      "id": "wheel_bearing_block",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/wheel_bearing_block.scad",
+      "source_sha256": "1fe98d79bc2d583ea83a294cb9e27963d48bfdd1aff5bb96d60c9f214662ecbd",
+      "returncode": 0,
+      "elapsed_seconds": 0.192,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_bearing_block.stl",
+          "sha256": "cc13f369195fa14900d035981727e8fe1f1d193009f841e8915cac1d5b6ceb4a",
+          "bytes": 621323
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_bearing_block.csg",
+          "sha256": "c25307e4429bfdadbe4b6d301455adb133d628a896d9e5df2dd43ded0c6e568a",
+          "bytes": 2001
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_bearing_block.png",
+          "sha256": "2e33fc54a8e2b4b600dff260faa7a13d3f0816429ee73bdbf9e1d2bff0300f8b",
+          "bytes": 37778
+        }
+      ]
+    },
+    {
+      "id": "wheel_hub",
+      "role": "printable_or_fabricable",
+      "source": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/parts/wheel_hub.scad",
+      "source_sha256": "e0e3fe13f657c297fc074f76061a086d4165c0a6c444bd13ae746c393fa3f7cd",
+      "returncode": 0,
+      "elapsed_seconds": 0.188,
+      "diagnostics": [],
+      "missing_or_empty_outputs": [],
+      "summary_valid": true,
+      "success": true,
+      "artifacts": [
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_hub.stl",
+          "sha256": "7811b0b1b254e2352369373b5c20bb9e0c08b832aa5850513336b13a9e978e14",
+          "bytes": 868741
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_hub.csg",
+          "sha256": "cce040faaa5dc0d3bd2842cd89344636dbfcff9d35bc8fcb4749f098115e649f",
+          "bytes": 3115
+        },
+        {
+          "path": "/home/kesava/Repo/robocar/02_Rugged_37D_Future_Proof/exports/wheel_hub.png",
+          "sha256": "65d3304b9d383550277bbab0d802ab02d8a61e56f7018fd53c312c3117be5341",
+          "bytes": 26068
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "rugged_rover_complete.scad": "9d1f183fa43594a3fed2af5a4b06081a3e8f7a5870b8ee73b6eeb5df0223ade0"
+  }
+}

@@ -6,10 +6,10 @@ Start with the [CAD audit](audit/CAD_AUDIT.md), [print guide](audit/PRINT_GUIDE.
 
 ## Current design
 
-- 150 × 105 × 4 mm chassis, four N20-class geared motors.
+- 150 × 105 × 4 mm chassis, four N20-class geared motors (`0.4 mm` calibrated axial clearance, `2.0 mm` rear saddle wall).
 - 45 mm nominal × 14 mm wheels; 104 mm wheelbase and 123 mm track.
-- Nominal chassis ground clearance 5 mm; displayed treaded-mesh clearance 4.949 mm, excluding hardware protrusions.
-- 120 × 76 × 3 mm electronics deck at Z=38, supported by four 34 mm spacers.
+- Nominal chassis ground clearance 7 mm; displayed treaded-mesh clearance 6.949 mm (~4.5 mm under M3 nuts).
+- 120 × 98 × 3 mm electronics deck at Z=38 (fully supporting USB-C charger cradle with zero lateral overhang + rear-left M3 driver holes), supported by four 34 mm spacers.
 - Floor-backed lower battery tray, generic controller carrier, upright camera carrier, three forward sensor apertures and a mounted bumper.
 - Rear-right USB-C charger cradle for the SoBotz SBTZ00017 2S/8.4 V module; two mating deck holes, board seats, tie channels and rear cable access. See [module recommendation and wiring](USB_C_CHARGING.md).
 - Front is **−X**; wheel/shaft axes are along Y.

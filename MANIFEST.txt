@@ -1,13 +1,28 @@
-Rover CAD Design Pack
+Rover CAD Design Pack & Interactive 3D Showcase
 
-01_Cute_N20_4WD
-- cute_rover_complete.scad : corrected assembled parametric master
-- cute_rover_complete.csg : generated syntax/CSG validation artifact
-- parts/*.scad : individual printable component wrappers
+Root Deliverables
+- ENGINEERING_AUDIT_REPORT.md : Complete engineering audit, before/after summary, dimensional specification sheet
+- README.md : Project overview and local showcase launch instructions
+- showcase/index.html : Interactive Three.js 3D CAD showcase for both vehicles
+- showcase/data/vehicles.json : Exact CAD-derived dimensions, bounds, and component metadata
+- showcase/models/{cute,rugged}/component_*.stl : Lossless binary STL meshes for all 64 placed 3D solids
+- showcase/vendor/* : Vendored Three.js r170 ES modules (offline-ready)
 
-02_Rugged_37D_Future_Proof
-- rugged_rover_complete.scad : previous rugged parametric design
-- parts/*.scad : individual component wrappers
+01_Cute_N20_4WD (Audited & Corrected)
+- cute_rover_complete.scad : Authoritative parametric master (98 mm deck, 7 mm clearance, calibrated N20 axial fit)
+- cute_rover_complete.stl / .csg / _assembled_preview.png : Visual assembly exports (do NOT print as one piece)
+- parts/*.scad (14 files) : Individual printable wrappers ($fn=96) + assembly.scad
+- exports/*.stl (13 files) : Validated watertight manifold printable exports
+- audit/baseline/ & audit/backup_pre_audit2/ : Preserved original and pre-update backups
+- audit/validation_results.json : 378/378 pairs, 0 interferences
 
-Important: The cute rover N20 motor interface is generic until the exact motor is selected.
-Do not print final motor mounts or wheel hubs until motor dimensions are confirmed.
+02_Rugged_37D_Future_Proof (Audited & Corrected)
+- rugged_rover_complete.scad : Authoritative parametric master (360 x 322 x 190 mm, 24 mm clearance, R=15.5 mm 37D PCD, true 6 mm D-hub, grounded decks & LiDAR mast)
+- rugged_rover_complete.stl / .csg / _assembled_preview.png : Visual assembly exports (do NOT print as one piece)
+- parts/*.scad (18 files) : Individual printable/fabricable wrappers ($fn=96) + assembly.scad
+- exports/*.stl (17 files) : Validated watertight manifold printable/fabricable exports (includes optional 626-2RS bearing block)
+- audit/baseline/ : Preserved original baseline source, wrappers, and before-fix STL/PNG
+- audit/validation_results.json : 630/630 pairs, 0 interferences
+
+Important: Exact purchased motors, batteries, PCBs, and printer tolerances remain unverified until physically measured.
+Print a fit coupon and one motor/hub test set before full production printing.

@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-10-10T10:58:29.234859+00:00",
-  "master_source_sha256": "5b93f8ecde6941c00b0bfbacb356c0b4777d9e04ad2e35564c2c5153b0b3768a",
+  "generated_at_utc": "2026-12-20T19:03:26.841695+00:00",
+  "master_source_sha256": "034699deb45916d8234925ff7032a1ef3ba50f09d201f7b00232c143f331cd4b",
   "method": "Independent default dimensions; manifold3d Boolean intersections against all 28 source-exported assembly components. Contact planes allowed; interference threshold 0.001 mm3.",
   "limitations": [
     "Board and plug are reserved bounding boxes; PCB underside, USB connector offset, solder pads, actual plug, cable bend and tie routes require measurement.",
@@ -26,7 +26,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -49,7 +49,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -72,7 +72,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -95,7 +95,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -118,7 +118,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -209,7 +209,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -232,7 +232,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -255,7 +255,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -312,12 +312,12 @@
         {
           "part": "deck",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         },
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -339,8 +339,8 @@
       "tested_overlaps": [
         {
           "part": "usb_c_charger_mount",
-          "volume_mm3": 1.6653345369377348e-15,
-          "status": "Error.NoError"
+          "volume_mm3": 0.0,
+          "status": "No error"
         }
       ],
       "pass": true
@@ -362,8 +362,8 @@
       "tested_overlaps": [
         {
           "part": "usb_c_charger_mount",
-          "volume_mm3": 1.6653345369377348e-15,
-          "status": "Error.NoError"
+          "volume_mm3": 0.0,
+          "status": "No error"
         }
       ],
       "pass": true
@@ -409,12 +409,12 @@
         {
           "part": "deck",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         },
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -436,8 +436,8 @@
       "tested_overlaps": [
         {
           "part": "usb_c_charger_mount",
-          "volume_mm3": 2.0539125955565396e-15,
-          "status": "Error.NoError"
+          "volume_mm3": 0.0,
+          "status": "No error"
         }
       ],
       "pass": true
@@ -459,8 +459,8 @@
       "tested_overlaps": [
         {
           "part": "usb_c_charger_mount",
-          "volume_mm3": 2.0539125955565396e-15,
-          "status": "Error.NoError"
+          "volume_mm3": 0.0,
+          "status": "No error"
         }
       ],
       "pass": true
@@ -506,7 +506,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -529,7 +529,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -552,7 +552,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -575,7 +575,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -598,7 +598,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true
@@ -621,7 +621,7 @@
         {
           "part": "usb_c_charger_mount",
           "volume_mm3": 0.0,
-          "status": "Error.NoError"
+          "status": "No error"
         }
       ],
       "pass": true

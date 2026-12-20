@@ -49,7 +49,7 @@ def main():
             overlap = moving_solid ^ solids[i]
             overlaps.append({'part': NAMES[i], 'volume_mm3': abs(overlap.volume()),
                              'status': str(overlap.status())})
-        passed = all(x['volume_mm3'] < 0.001 and x['status'] == 'Error.NoError' for x in overlaps)
+        passed = all(x['volume_mm3'] < 0.001 and x['status'] in ('Error.NoError', 'No error') for x in overlaps)
         checks.append({'name': name, 'bounds_mm': moving.bounds.tolist(),
                        'tested_overlaps': overlaps, 'pass': passed})
 
