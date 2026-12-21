@@ -1,0 +1,18 @@
+{
+  "commands": [
+    {
+      "command": "browser.visibility",
+      "params": {
+        "items": [
+          "UpperBodyShell",
+          "CameraWindow",
+          "BatteryAccessCover",
+          "SideServicePanel",
+          "SideServicePanel (side_service_panel:2)",
+          "RearMaintenancePanel"
+        ],
+        "visible": false
+      }
+    }
+  ]
+}

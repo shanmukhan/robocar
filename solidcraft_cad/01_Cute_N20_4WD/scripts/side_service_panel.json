@@ -1,0 +1,431 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_L",
+        "expression": "49.2 mm",
+        "comment": "Side service panel length along X (seats in 50 mm rabbet)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_H",
+        "expression": "31.6 mm",
+        "comment": "Side service panel height (world Z = 7.5..39.1 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_T",
+        "expression": "4 mm",
+        "comment": "Exterior armor panel thickness (world |Y| = 49.5..53.5 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BAFFLE_IN",
+        "expression": "1.8 mm",
+        "comment": "Internal dust-labyrinth baffle depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 screw clearance"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "ASA_SubtleGrey",
+        "density_g_cm3": 1.07,
+        "color": "#3f3f46",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.5,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SidePanelOuterSk",
+        "plane": "XZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-PANEL_L/2",
+          "-PANEL_H"
+        ],
+        "p1": [
+          "PANEL_L/2",
+          "ZERO + (0 mm)"
+        ],
+        "radius": "ZERO + (1.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SidePanelOuterExt",
+        "distance": "PANEL_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "SideServicePanel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SidePanelBaffleSk",
+        "plane": "XZ",
+        "offset": "-BAFFLE_IN"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-19.5 mm)",
+          "ZERO + (-29.6 mm)"
+        ],
+        "p1": [
+          "ZERO + (19.5 mm)",
+          "ZERO + (-2 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SidePanelBaffleExt",
+        "distance": "BAFFLE_IN",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideExtLouversSk",
+        "plane": "XZ",
+        "offset": "PANEL_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-6.5 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-6.5 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-12.0 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-12.0 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-17.5 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-17.5 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-23.0 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-23.0 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideExtLouversCut",
+        "distance": "2.9 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideIntPlenumSk",
+        "plane": "XZ",
+        "offset": "-BAFFLE_IN - 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-8.9 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-8.9 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-14.4 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-14.4 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-19.9 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-19.9 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (28 mm)/2)",
+          "ZERO + ((-25.4 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (28 mm)/2)",
+          "ZERO + ((-25.4 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideIntPlenumCut",
+        "distance": "BAFFLE_IN + 2.9 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SidePanelBoltsSk",
+        "plane": "XZ",
+        "offset": "PANEL_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22.5 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (22.5 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SidePanelBoltsCut",
+        "distance": "PANEL_T + 2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SidePanelBoltCbSk",
+        "plane": "XZ",
+        "offset": "PANEL_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-22.5 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (22.5 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SidePanelBoltCbCut",
+        "distance": "2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "SideServicePanel"
+        ],
+        "material": "ASA_SubtleGrey"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "SideServicePanel",
+        "point": [
+          0,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-14",
+          "description": "Removable Dust-Baffled Side Service Panel (ASA Dark Grey \u2014 Qty 2 Left & Right)"
+        }
+      }
+    }
+  ]
+}

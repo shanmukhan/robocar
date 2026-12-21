@@ -2,7 +2,7 @@
 
 Two independent, audited parametric CAD rover designs plus a local interactive Three.js 3D engineering showcase.
 
-1. **`01_Cute_N20_4WD`** — 150 mm-class compact indoor 4WD rover (`164.0 × 137.0 × 73.95 mm` overall; 13 validated printable STL exports; 378/378 assembly pairs with 0 interferences).
+1. **`solidcraft_cad/01_Cute_N20_4WD`** — **Design 1: Fully Enclosed Rugged 4WD Robotic Rover** (`180.0 × 143.0 × 72.0 mm` overall; preserved `104 × 127 mm` 12V N20 drivetrain; matte-graphite enclosed PETG/ASA/TPU body for Anycubic Kobra X `260 × 260 × 260 mm`; recessed front camera window + dual L/R bumper ultrasonics; zero LiDAR; 16 support-free printable STLs; 112/112 `dof=0` sketches & 0 B-Rep interferences).
 2. **`02_Rugged_37D_Future_Proof`** — 360 mm-class modular all-terrain 4WD rover (`360.0 × 322.0 × 190.0 mm` overall; aluminium ladder frame + PETG/ASA modules; 17 validated printable/fabricable STL exports; 630/630 assembly pairs with 0 interferences).
 3. **`showcase/`** — Interactive HTML5 / Three.js 3D CAD showcase for both vehicles with exact mm dimension overlays, camera presets, Open View, Exploded View, component inspector, and side-by-side comparison.
 4. **`ENGINEERING_AUDIT_REPORT.md`** — Complete engineering audit, before-and-after issue summary, dimensional specification sheet, and robotics terrain evaluation.

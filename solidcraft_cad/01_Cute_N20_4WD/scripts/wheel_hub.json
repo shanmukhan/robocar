@@ -28,7 +28,7 @@
       "params": {
         "name": "FLANGE_H",
         "expression": "8.5 mm",
-        "comment": "Hub flange axial thickness"
+        "comment": "Hub flange thickness"
       }
     },
     {
@@ -36,7 +36,7 @@
       "params": {
         "name": "BOSS_D",
         "expression": "15 mm",
-        "comment": "Wheel locating boss outer diameter"
+        "comment": "Wheel locating boss diameter"
       }
     },
     {
@@ -44,7 +44,7 @@
       "params": {
         "name": "HUB_H",
         "expression": "10.5 mm",
-        "comment": "Overall hub axial height"
+        "comment": "Overall hub height"
       }
     },
     {
@@ -67,7 +67,7 @@
       "params": {
         "name": "D_FLAT_X",
         "expression": "1.14 mm",
-        "comment": "D-bore flat X coordinate (0.14 mm clear of 1.00 mm motor flat)"
+        "comment": "D-bore flat X coordinate"
       }
     },
     {
@@ -90,7 +90,7 @@
       "params": {
         "name": "M3_D",
         "expression": "3.4 mm",
-        "comment": "M3 bolt clearance diameter"
+        "comment": "M3 clearance bore"
       }
     },
     {
@@ -112,12 +112,12 @@
     {
       "command": "material.create",
       "params": {
-        "name": "PETG_Amber",
+        "name": "PETG_DarkGrey",
         "density_g_cm3": 1.27,
-        "color": "#d97706",
+        "color": "#3f3f46",
         "pbr": {
-          "metallic": 0.12,
-          "roughness": 0.34,
+          "metallic": 0.15,
+          "roughness": 0.42,
           "dielectric_ior": 1.5
         }
       }
@@ -462,7 +462,7 @@
         "bodies": [
           "WheelHub"
         ],
-        "material": "PETG_Amber"
+        "material": "PETG_DarkGrey"
       }
     },
     {
@@ -480,8 +480,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-04",
-          "description": "Positive-Lock N20 3mm D-Bore Wheel Hub with 0-deg Radial M3 Grub Lock"
+          "part_number": "D1-04",
+          "description": "Preserved Positive-Lock 3mm D-Bore Wheel Hub (PETG Gunmetal)"
         }
       }
     }

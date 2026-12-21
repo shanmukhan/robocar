@@ -1,0 +1,622 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_W",
+        "expression": "99 mm",
+        "comment": "Rear maintenance cover width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PANEL_H",
+        "expression": "19 mm",
+        "comment": "Rear maintenance cover height (world Z = 20.2..39.2 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PANEL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ARMOR_T",
+        "expression": "6 mm",
+        "comment": "Recessed-shroud armor bezel thickness along X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RABBET_IN",
+        "expression": "1.6 mm",
+        "comment": "Inner dust-seal rabbet step into rear portal"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SW_W",
+        "expression": "19.2 mm",
+        "comment": "Protected KCD11 power switch cutout width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SW_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SW_H",
+        "expression": "13 mm",
+        "comment": "Protected KCD11 power switch cutout height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SW_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHG_W",
+        "expression": "12 mm",
+        "comment": "Charging connector port width (XT30 / DC5521)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHG_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHG_H",
+        "expression": "8.5 mm",
+        "comment": "Charging connector port height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHG_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 corner screw clearance"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "ASA_SubtleGrey",
+        "density_g_cm3": 1.07,
+        "color": "#3f3f46",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.5,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPanelOuterSk",
+        "plane": "YZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-PANEL_W/2",
+          "ZERO + (0 mm)"
+        ],
+        "p1": [
+          "PANEL_W/2",
+          "PANEL_H"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPanelOuterExt",
+        "distance": "ARMOR_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "RearMaintenancePanel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPanelRabbetSk",
+        "plane": "YZ",
+        "offset": "-RABBET_IN"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-42.9 mm)",
+          "ZERO + (1.2 mm)"
+        ],
+        "p1": [
+          "ZERO + (42.9 mm)",
+          "ZERO + (17.8 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPanelRabbetExt",
+        "distance": "RABBET_IN",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearShroudPocketSk",
+        "plane": "YZ",
+        "offset": "ARMOR_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (2 mm)",
+          "ZERO + (2 mm)"
+        ],
+        "p1": [
+          "ZERO + (41 mm)",
+          "ZERO + (17 mm)"
+        ],
+        "radius": "ZERO + (1.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-21.5 mm)",
+          "ZERO + (4.5 mm)"
+        ],
+        "p1": [
+          "ZERO + (-6.5 mm)",
+          "ZERO + (14.1 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearShroudPocketCut",
+        "distance": "3.7 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPortsThroughSk",
+        "plane": "YZ",
+        "offset": "ARMOR_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(29.5 mm) - (SW_W)/2",
+          "(9.5 mm) - (SW_H)/2"
+        ],
+        "p1": [
+          "(29.5 mm) + (SW_W)/2",
+          "(9.5 mm) + (SW_H)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(10.5 mm) - (CHG_W)/2",
+          "(9.5 mm) - (CHG_H)/2"
+        ],
+        "p1": [
+          "(10.5 mm) + (CHG_W)/2",
+          "(9.5 mm) + (CHG_H)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-14 mm) - (11.5 mm)/2)",
+          "ZERO + ((9.3 mm) - (5.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-14 mm) + (11.5 mm)/2)",
+          "ZERO + ((9.3 mm) + (5.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPortsThroughCut",
+        "distance": "ARMOR_T + RABBET_IN + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearExtVentsSk",
+        "plane": "YZ",
+        "offset": "ARMOR_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((4.8 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((4.8 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((9.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((9.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((14.2 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((14.2 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearExtVentsCut",
+        "distance": "4.2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearIntVentsSk",
+        "plane": "YZ",
+        "offset": "-RABBET_IN - 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((5.9 mm) - (2.0 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((5.9 mm) + (2.0 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((10.6 mm) - (2.0 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((10.6 mm) + (2.0 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-32.5 mm) - (16 mm)/2)",
+          "ZERO + ((15.3 mm) - (2.0 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-32.5 mm) + (16 mm)/2)",
+          "ZERO + ((15.3 mm) + (2.0 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearIntVentsCut",
+        "distance": "RABBET_IN + 3.2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPanelBoltsSk",
+        "plane": "YZ",
+        "offset": "ARMOR_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-46.5 mm)",
+          "ZERO + (3.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-46.5 mm)",
+          "ZERO + (15.3 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (46.5 mm)",
+          "ZERO + (3.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (46.5 mm)",
+          "ZERO + (15.3 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPanelBoltsCut",
+        "distance": "ARMOR_T + 2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearPanelBoltCbSk",
+        "plane": "YZ",
+        "offset": "ARMOR_T + 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-46.5 mm)",
+          "ZERO + (3.8 mm)"
+        ],
+        "diameter": "ZERO + (5.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-46.5 mm)",
+          "ZERO + (15.3 mm)"
+        ],
+        "diameter": "ZERO + (5.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (46.5 mm)",
+          "ZERO + (3.8 mm)"
+        ],
+        "diameter": "ZERO + (5.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (46.5 mm)",
+          "ZERO + (15.3 mm)"
+        ],
+        "diameter": "ZERO + (5.8 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearPanelBoltCbCut",
+        "distance": "3.0 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "RearMaintenancePanel"
+        ],
+        "material": "ASA_SubtleGrey"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "RearMaintenancePanel",
+        "point": [
+          6,
+          -32,
+          2
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-15",
+          "description": "Removable Rear Electronics Maintenance Cover with Recessed Switch & Charge Shrouds"
+        }
+      }
+    }
+  ]
+}

@@ -67,7 +67,7 @@
       "params": {
         "name": "SHAFT_L",
         "expression": "8.5 mm",
-        "comment": "N20 output shaft projection past pilot boss"
+        "comment": "N20 output shaft projection"
       }
     },
     {
@@ -240,10 +240,10 @@
         "bodies": [
           "N20MotorRef"
         ],
-        "color": "#94a3b8",
+        "color": "#64748b",
         "pbr": {
-          "metallic": 0.82,
-          "roughness": 0.26,
+          "metallic": 0.8,
+          "roughness": 0.28,
           "dielectric_ior": 1.5
         }
       }
@@ -252,8 +252,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-03",
-          "description": "12V N20 Geared DC Motor Envelope with 3mm D-Shaft (Reference Only \u2014 Do Not Print)"
+          "part_number": "D1-03",
+          "description": "12V N20 Geared DC Motor Envelope (Reference Only \u2014 Do Not Print)"
         }
       }
     }

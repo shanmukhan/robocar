@@ -28,7 +28,7 @@
       "params": {
         "name": "N20_GBOX_W",
         "expression": "12 mm",
-        "comment": "Configurable N20 gearbox width (11.8..12.6 mm)"
+        "comment": "Configurable N20 gearbox width"
       }
     },
     {
@@ -43,7 +43,7 @@
       "params": {
         "name": "N20_GBOX_H",
         "expression": "10 mm",
-        "comment": "Configurable N20 gearbox height (10..12 mm)"
+        "comment": "Configurable N20 gearbox height"
       }
     },
     {
@@ -58,43 +58,13 @@
       "params": {
         "name": "N20_CAN_L",
         "expression": "16 mm",
-        "comment": "Configurable N20 motor can length (14..26 mm)"
+        "comment": "Configurable N20 motor can length"
       }
     },
     {
       "command": "parameters.favorite",
       "params": {
         "name": "N20_CAN_L",
-        "favorite": true
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "N20_CAN_W",
-        "expression": "12 mm",
-        "comment": "Configurable N20 motor can width"
-      }
-    },
-    {
-      "command": "parameters.favorite",
-      "params": {
-        "name": "N20_CAN_W",
-        "favorite": true
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "N20_CAN_H",
-        "expression": "10 mm",
-        "comment": "Configurable N20 motor can height"
-      }
-    },
-    {
-      "command": "parameters.favorite",
-      "params": {
-        "name": "N20_CAN_H",
         "favorite": true
       }
     },
@@ -174,7 +144,7 @@
       "params": {
         "name": "AXIS_Z",
         "expression": "9 mm",
-        "comment": "Motor shaft centerline Z above chassis top"
+        "comment": "Preserved motor shaft Z above hull floor (world Z=13.0 mm)"
       }
     },
     {
@@ -189,7 +159,7 @@
       "params": {
         "name": "WALL_TOP_Z",
         "expression": "15.5 mm",
-        "comment": "Sidewall top height (encloses motor top + strap retention)"
+        "comment": "Sidewall top height"
       }
     },
     {
@@ -197,7 +167,7 @@
       "params": {
         "name": "BOLT_X",
         "expression": "11.2 mm",
-        "comment": "Top-accessible M3 mounting screw X offset"
+        "comment": "Preserved top-accessible M3 bolt X offset"
       }
     },
     {
@@ -205,7 +175,7 @@
       "params": {
         "name": "BOLT_Y",
         "expression": "-13 mm",
-        "comment": "Top-accessible M3 mounting screw Y coordinate"
+        "comment": "Preserved top-accessible M3 bolt Y coordinate"
       }
     },
     {
@@ -213,18 +183,18 @@
       "params": {
         "name": "M3_D",
         "expression": "3.4 mm",
-        "comment": "M3 mounting screw clearance diameter"
+        "comment": "M3 clearance bore"
       }
     },
     {
       "command": "material.create",
       "params": {
-        "name": "PETG_Amber",
+        "name": "PETG_Gunmetal",
         "density_g_cm3": 1.27,
-        "color": "#d97706",
+        "color": "#374151",
         "pbr": {
-          "metallic": 0.1,
-          "roughness": 0.35,
+          "metallic": 0.12,
+          "roughness": 0.45,
           "dielectric_ior": 1.5
         }
       }
@@ -586,7 +556,7 @@
         "bodies": [
           "N20MotorBracket"
         ],
-        "material": "PETG_Amber"
+        "material": "PETG_Gunmetal"
       }
     },
     {
@@ -604,8 +574,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-02",
-          "description": "Configurable Reinforced N20 Motor Bracket with Front Datum Stop & Wire Guard"
+          "part_number": "D1-02",
+          "description": "Preserved Configurable N20 Motor Bracket (PETG Dark Gunmetal)"
         }
       }
     }

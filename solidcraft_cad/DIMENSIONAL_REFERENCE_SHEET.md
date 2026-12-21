@@ -2,55 +2,45 @@
 
 **Project:** Native Parametric SolidCraft CAD Suite (`SolidCraft 0.64.0`, SMLib B-Rep Kernel)  
 **Units:** Millimetres (`mm`) throughout  
-**Coordinate Convention:** Right-handed Z-up (`Front = −X`, `Rear = +X`, `Left = −Y`, `Right = +Y`, `Lower Chassis / Frame Underside Datum = Z = 0`, `Ground Plane = Z = −GROUND_CLEARANCE`)  
-**Baseline Preservation:** Original v1 Car 1 SolidCraft files are archived intact at `solidcraft_cad/01_Cute_N20_4WD/baseline_v1_original/`.
+**Coordinate Convention:** Right-handed Z-up (`Front = −X`, `Rear = +X`, `Left = −Y`, `Right = +Y`, `Lower Hull Underside = Z = 0.0 mm`, `Ground Plane = Z = −12.0 mm`)
 
 ---
 
-## 1. Engineering Component Inventory
+## 1. Design 1 Component Inventory (`solidcraft_cad/01_Cute_N20_4WD`)
 
-### Car 1: Redesigned Semi-Open Modular 4WD N20 Rover (`solidcraft_cad/01_Cute_N20_4WD`)
-
-| Part ID | SolidCraft Part File | Qty | Material | Functional Role & Mechanical Connections |
-|---|---|---:|---|---|
-| `R3-01` | `parts/lower_chassis.scprt` | 1 | PETG (`1.27 g/cm³`) | Preserved `150 × 105 × 4 mm` structural plate (`R6` corners, flush underside M3 recesses) + `2.5 mm` integral battery-drawer guide rails, Velcro strap slots & wire anchors |
-| `R3-02` | `parts/n20_motor_bracket.scprt` | 4 | PETG (`1.27 g/cm³`) | Configurable reinforced 12V N20 motor bracket (`N20_GBOX_L/W/H`, `N20_CAN_L`), `1.8 mm` front gearbox datum wall, lateral gussets, rear solder-tab guard & vertical top M3 screws |
-| `R3-03` | `parts/n20_motor_ref.scprt` | 4 (ref) | Steel (`7.85 g/cm³`) | Reference 12V N20 geared motor envelope (`12 × 10 × 16 mm` can + `12 × 10 × 9 mm` gearbox + `Ø3.0 × 8.5 mm` D-shaft); non-printable check solid |
-| `R3-04` | `parts/wheel_hub.scprt` | 4 | PETG (`1.27 g/cm³`) | Positive-lock `Ø3.24 / 1.14 mm flat` D-bore hub (`Ø30 × 8.5 mm` flange + `Ø15 × 10.5 mm` boss), 3 × M3 axial captured-nut pockets & `0°` radial M3 grub-screw nut lock |
-| `R3-05` | `parts/wheel_tyre.scprt` | 4 | TPU 95A / PETG | `Ø50 × 16 mm` 12-lug all-terrain wheel (`15°` phase-aligned lugs), 6 × `Ø4 mm` mud/weight ports, stepped hub recess, 3 × counterbored M3 bolts & `Ø4.5 mm` radial driver port |
-| `R3-06` | `parts/battery_tray.scprt` | 1 | PETG (`1.27 g/cm³`) | Rear-extractable central slide-out battery drawer (`76 × 36 mm` configurable cavity, `2.4 mm` solid floor, captive under-floor Velcro grooves, XT30 wire exit & rear M3 latch tongue) |
-| `R3-07` | `parts/battery_pack_ref.scprt` | 1 (ref) | Li-ion Ref (`1.85 g/cm³`) | Adjustable placeholder 3S flat battery volume (`72 × 34 × 20 mm`); non-printable clearance & CoG reference solid |
-| `R3-08` | `parts/bms_mount_plate.scprt` | 1 | PETG (`1.27 g/cm³`) | Separate ventilated 3S BMS mounting carrier (`54 × 21.6 × 6.5 mm`, configurable `50 × 18 mm` pocket) isolated in lower-right flank behind protective side rail |
-| `R3-09` | `parts/deck_standoff.scprt` | 4 | PETG (`1.27 g/cm³`) | `Ø8.0 × 36.0 mm` inter-deck structural pillar at `(X = ±32.5, Y = ±43.5)` (`65 × 87 mm` wide stance outside battery corridor) |
-| `R3-10` | `parts/electronics_deck.scprt` | 1 | PETG (`1.27 g/cm³`) | Upper electronics plate (`120 × 98 × 3.5 mm`, `Z = 40..43.5 mm`) with isolated left-logic / right-power wire slots, dual ventilated driver bays, buck/fuse bay & rear `19.2 × 13 mm` KCD11 switch bulkhead |
-| `R3-11` | `parts/esp32_c3_mount.scprt` | 1 | PETG (`1.27 g/cm³`) | Removable ESP32-C3 Mini cradle (`46 × 36 × 6 mm`, configurable LOLIN C3 Mini / SuperMini pocket), `14 mm` rear USB-C cutout, header-pin troughs & coaxial 2.4 GHz RF keep-out window |
-| `R3-12` | `parts/upper_standoff.scprt` | 4 | PETG (`1.27 g/cm³`) | `Ø7.5 × 22.0 mm` semi-open electronics bay pillar at `(X = ±52.0, Y = ±41.0)` |
-| `R3-13` | `parts/upper_cover.scprt` | 1 | PETG (`1.27 g/cm³`) | Removable protective top cover (`114 × 92 × 3 mm`, `Z = 65.5..68.5 mm`) with driver/buck cooling louvers, ESP32-C3 `BOOT/RESET` finger window & `Ø18 mm` LiDAR cable port |
-| `R3-14` | `parts/camera_tilt_base.scprt` | 1 | PETG (`1.27 g/cm³`) | Independent forward clevis base (`22.5 × 48 × 16.5 mm`) with 4 × `Ø7 mm` elastomeric vibration-isolation grommet seats |
-| `R3-15` | `parts/camera_tilt_cradle.scprt` | 1 | PETG (`1.27 g/cm³`) | Adjustable-tilt camera housing (`−25°..+35°` revolute trunnions with M3 heat-set insert bores), `21 × 12.5 mm` M2 Pi Cam v2/v3 pattern, ESP32-S3-CAM slots, lens bezel & ribbon notch |
-| `R3-16` | `parts/ultrasonic_bracket.scprt` | 1 (+1 opt) | PETG (`1.27 g/cm³`) | Replaceable `26.0 mm`-pitch (`2 × Ø16.6 mm`) ultrasonic obstacle bracket (3.3V RCWL-1601 / HC-SR04); front & pre-drilled optional rear compatible |
-| `R3-17` | `parts/lidar_riser.scprt` | 4 | PETG (`1.27 g/cm³`) | `Ø8.0 × 10.0 mm` modular LiDAR platform spacer on `40 × 40 mm` pattern around `(X = +6.0, Y = 0.0)` |
-| `R3-18` | `parts/lidar_expansion_plate.scprt` | 1 | PETG (`1.27 g/cm³`) | Removable `86 × 86 × 4 mm` universal 360° LiDAR top deck (`Z = 78.5..82.5 mm`, `13 mm` above camera top) with `Ø18 mm` cable conduit & `Ø30–76 mm` radial slots/grid |
-| `R3-19` | `parts/front_bumper.scprt` | 1 | TPU 95A / PETG | `106 mm` wide energy-absorbing front bumper (`12 mm` deep with horizontal crush pockets) and `Z = 7.5 mm` lowered ultrasonic acoustic clear saddle |
-| `R3-20` | `parts/rear_bumper.scprt` | 1 | TPU 95A / PETG | `106 mm` wide energy-absorbing rear bumper with flush `Z = 4.0 mm` central battery-drawer extraction sill |
-| `R3-21` | `parts/side_rail_guard.scprt` | 2 | TPU 95A / PETG | Left & Right `45 × 13 × 18 mm` protective side rails / rock sliders shielding BMS, chassis edges & lower wiring |
-| `R3-22` | `parts/fit_calibration_coupon.scprt` | (gauge) | PETG (`1.27 g/cm³`) | FDM printer tolerance gauge (`68 × 22 × 6 mm`): M3 clearance (`Ø3.2–3.4`), M3 brass heat-set inserts (`Ø4.0–4.4`) & N20 `3 mm` D-shaft fit |
+| Part ID | SolidCraft Part File | Qty | Material | Extents `X × Y × Z` (mm) | Functional Role & Fastening |
+|---|---|---:|---|---|---|
+| `D1-01` | `parts/enclosed_lower_hull.scprt` | 1 | PETG Matte Graphite | `154.0 × 105.0 × 39.5` | Ribbed monocoque lower tub (`4 mm` sealed belly, internal longitudinal/transverse ribs, wheel-arch portals, `28` M3 heat-set insert bores) |
+| `D1-02` | `parts/n20_motor_bracket.scprt` | 4 | PETG Gunmetal | `29.0 × 29.2 × 15.5` | Preserved configurable 12V N20 motor brackets (`2× M3` top screws each) |
+| `D1-03` | `parts/n20_motor_ref.scprt` | 4 (ref) | Steel (Ref) | `12.0 × 34.5 × 10.0` | Preserved 12V N20 geared motor + 3 mm D-shaft reference solid |
+| `D1-04` | `parts/wheel_hub.scprt` | 4 | PETG Dark Grey | `30.0 × 30.0 × 10.5` | Preserved positive-lock 3 mm D-bore hub (`0°` radial M3 grub lock + `3× M3` wheel bolts) |
+| `D1-05` | `parts/wheel_tyre.scprt` | 4 | TPU 95A Carbon Black | `50.0 × 50.0 × 16.0` | Preserved `Ø50 × 16 mm` 12-lug rugged tyres (`12.0 mm` flush ground clearance) |
+| `D1-06` | `parts/battery_platform.scprt` | 1 | PETG Dark Graphite | `74.0 × 43.0 × 5.5` | Central low-CoG flat adaptable battery platform (`4× M3` flush screws + 3 pairs of under-bed Velcro strap slots) |
+| `D1-07` | `parts/battery_pack_ref.scprt` | 1 (ref) | Placeholder (Ref) | `66.0 × 36.0 × 18.0` | Adaptable flat battery placeholder volume |
+| `D1-08` | `parts/internal_electronics_frame.scprt` | 1 | PETG Dark Graphite | `146.0 × 90.0 × 3.5` | Internal ring-deck at `Z = 22.5 mm` (`8× M3` into hull ledges) framing `76 × 45 mm` central battery chimney |
+| `D1-09` | `parts/front_camera_mount.scprt` | 1 | PETG Gunmetal | `10.0 × 36.0 × 27.5` | Recessed central front camera bracket (`2× M3`) behind protective clear window |
+| `D1-10` | `parts/esp32_controller_mount.scprt` | 1 | PETG Gunmetal | `35.0 × 34.0 × 5.5` | Enclosed rear controller carrier (`4× M3`) with RF antenna keep-out window |
+| `D1-11` | `parts/upper_body_shell.scprt` | 1 | ASA Matte Graphite | `154.0 × 107.0 × 39.8` | Angular faceted upper monocoque shell (**Zero LiDAR**), 4 downward motor dirt shields, recessed camera hood & `8× M3` perimeter screws |
+| `D1-12` | `parts/camera_window.scprt` | 1 | Clear PC / PETG | `29.0 × 10.6 × 2.0` | Protective transparent front camera window seated in nose pocket |
+| `D1-13` | `parts/battery_access_cover.scprt` | 1 | ASA Matte Black | `85.2 × 54.2 × 4.8` | Quick-release flush central top battery cover (`4× M3` into roof inserts, stepped dust-labyrinth lip) |
+| `D1-14` | `parts/side_service_panel.scprt` | 2 | ASA Subtle Dark Grey | `49.2 × 5.8 × 31.6` | Removable Left & Right maintenance panels (`2× M3` each) with zero-line-of-sight S-labyrinth dust louvers |
+| `D1-15` | `parts/rear_maintenance_panel.scprt` | 1 | ASA Subtle Dark Grey | `7.6 × 99.0 × 19.0` | Removable rear electronics cover (`4× M3`) with recessed power-switch, charge-port & USB-C shrouds + dust louvers |
+| `D1-16` | `parts/front_bumper.scprt` | 1 | TPU 95A Carbon Black | `14.0 × 107.0 × 25.5` | Angular front bumper (`4× M3`) with Left & Right (`Y = ±26.5`) recessed ultrasonic mounts & crush cells |
+| `D1-17` | `parts/rear_bumper.scprt` | 1 | TPU 95A Carbon Black | `12.0 × 107.0 × 19.8` | Angular rear impact bumper (`4× M3`) with internal crush cells |
+| `D1-18` | `parts/fit_calibration_coupon.scprt` | (gauge) | PETG Gunmetal | `68.0 × 22.0 × 6.0` | Anycubic Kobra X calibration coupon (M3/M4 clearance, M3/M4 inserts & 3 mm D-shaft) |
+| `D1-19` | `parts/ultrasonic_transducer_ref.scprt` | 2 (ref) | Aluminum (Ref) | `12.0 × 18.0 × 18.0` | Left & Right recessed ultrasonic sensor reference envelopes |
 
 ---
 
-## 2. Master Dimensional Comparison Sheet (mm)
+## 2. Master Dimensional Summary
 
-| Dimension / Specification | Car 1 — Semi-Open Modular N20 4WD (`01_Cute_N20_4WD`) | Car 2 — Rugged 37D 4WD (`02_Rugged_37D_Future_Proof`) |
-|---|---:|---:|
-| **Overall Length (`X`)** | **`174.0 mm`** (`−87.0 .. +87.0`) | `360.0 mm` (`−180.0 .. +180.0`) |
-| **Overall Width (`Y`, Tyre-to-Tyre)** | **`143.0 mm`** (`−71.5 .. +71.5`) | `322.0 mm` (`−161.0 .. +161.0`) |
-| **Overall Height (`Z`)** | **`94.5 mm`** (`−12.0 .. +82.5`; `80.5 mm` w/o LiDAR plate) | `190.0 mm` (`−24.0 .. +166.0`) |
-| **Preserved Lower Chassis / Frame** | **`150.0 × 105.0 × 4.0 mm`** (`0.0 mm` delta from v1 baseline) | `330.0 × 242.0 × 24.0 mm` aluminium ladder frame |
-| **Wheelbase (`X` axle-to-axle)** | **`104.0 mm`** (`X = ±52.0`, preserved exact) | `230.0 mm` (`X = ±115.0`) |
-| **Track Width (`Y` midplanes)** | **`127.0 mm`** (`Y = ±63.5`) | `290.0 mm` (`Y = ±145.0`) |
-| **Wheel Diameter × Width** | **`Ø50.0 × 16.0 mm`** (12 lugs, 6 mud ports) | `Ø100.0 × 32.0 mm` (18 lugs, 4 rim ports) |
-| **Flush Static Ground Clearance** | **`12.0 mm`** (`Z = −12.0 .. 0.0`, recessed underbody screws) | `24.0 mm` (`Z = −24.0 .. 0.0`) |
-| **Battery Compartment (Clear Cavity)** | **`76.0 × 36.0 mm`** rear slide-out drawer (`3S` placeholder `72 × 34 × 20 mm`) + separate `50 × 18 mm` 3S BMS plate | `200.0 × 80.0 mm` central cradle (`56.0 mm` height to deck) |
-| **Upper Electronics Deck** | **`120.0 × 98.0 × 3.5 mm`** (`Z = 40.0..43.5`) + `22 mm` semi-open `upper_cover` (`Z = 65.5..68.5`) | `220.0 × 180.0 × 6.0 mm` (`Z = 84.0..90.0`) |
-| **Unique `.scprt` / Assembled Bodies** | **`22` `.scprt` / `43` B-Rep bodies** (`96/96` sketches `dof = 0`) | `18` `.scprt` / `36` B-Rep bodies (`73/73` sketches `dof = 0`) |
-| **Centre of Gravity & Stability Margin** | **`[+0.37, +0.07, +21.35] mm`** (`33.35 mm` above ground), **`51.63 mm` margin** | `114.13 mm` static stability margin |
+| Specification | Design 1 — Fully Enclosed Rugged 4WD Rover (`01_Cute_N20_4WD`) |
+|---|---:|
+| **Overall Length × Width × Height** | **`180.0 × 143.0 × 72.0 mm`** (`[−91.0, −71.5, −12.0]` .. `[+89.0, +71.5, +60.0]`) |
+| **Enclosed Body Hull (`L × W × H`)** | `154.0 × 107.0 × 60.0 mm` (`180.0 mm` with integrated TPU bumpers) |
+| **Preserved Wheelbase / Track Width** | **`104.0 mm`** (`X = ±52.0`) / **`127.0 mm`** (`Y = ±63.5`) |
+| **Preserved Wheels & Ground Clearance** | **`Ø50.0 × 16.0 mm`** rugged tyres / **`12.0 mm`** flush static clearance |
+| **LiDAR Provisions** | **None (`100%` removed per specification)** |
+| **Integrated Sensors** | `1×` Central recessed camera (`Y = 0, Z = 45.8`) behind `2 mm` clear window + `2×` Recessed front-bumper ultrasonics (`Y = ±26.5, Z = 13.5`) |
+| **Anycubic Kobra X (`260³ mm`) Check** | **PASS** — max part `154.0 × 107.0 × 39.8 mm`; `16 / 16` printable STLs at `Z_min = 0.000 mm` (`0` supports) |
+| **Centre of Gravity & Stability** | **`[−2.02, −0.14, +19.58] mm`** (`31.58 mm` above ground), **`49.98 mm`** static stability margin |

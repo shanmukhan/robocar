@@ -1,0 +1,376 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOUNT_W",
+        "expression": "36 mm",
+        "comment": "Internal camera carrier width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "MOUNT_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOUNT_H",
+        "expression": "27.5 mm",
+        "comment": "Camera carrier height above front electronics deck"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "MOUNT_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LENS_Z",
+        "expression": "19.8 mm",
+        "comment": "Optical centerline Z above deck (world Z = 45.8 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "LENS_Z",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PICAM_W",
+        "expression": "21 mm",
+        "comment": "Standard Pi Camera M2 horizontal spacing"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PICAM_H",
+        "expression": "12.5 mm",
+        "comment": "Standard Pi Camera M2 vertical spacing"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 deck bolt clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M2_D",
+        "expression": "2.2 mm",
+        "comment": "M2 camera board mounting hole"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Gunmetal",
+        "density_g_cm3": 1.27,
+        "color": "#3f3f46",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamFlangeSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-4.5 mm)",
+          "-MOUNT_W/2"
+        ],
+        "p1": [
+          "ZERO + (5.5 mm)",
+          "MOUNT_W/2"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamFlangeExt",
+        "distance": "3 mm",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "FrontCameraMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamUprightSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-4.5 mm)",
+          "-MOUNT_W/2"
+        ],
+        "p1": [
+          "ZERO + (-1.5 mm)",
+          "MOUNT_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamUprightExt",
+        "distance": "MOUNT_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamGussetSk",
+        "plane": "XZ",
+        "offset": "-1.5 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "ZERO + (-1.5 mm)",
+            "ZERO + (-3 mm)"
+          ],
+          [
+            "ZERO + (5 mm)",
+            "ZERO + (-3 mm)"
+          ],
+          [
+            "ZERO + (-1.5 mm)",
+            "ZERO + (-12 mm)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamGussetExt",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamOpticSk",
+        "plane": "YZ",
+        "offset": "-5.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (16 mm)/2)",
+          "(LENS_Z) - (11 mm)/2"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (16 mm)/2)",
+          "(LENS_Z) + (11 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(PICAM_W/2)",
+          "LENS_Z + (-1)*(PICAM_H/2)"
+        ],
+        "diameter": "M2_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(PICAM_W/2)",
+          "LENS_Z + (1)*(PICAM_H/2)"
+        ],
+        "diameter": "M2_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*14.8 mm) - (2.2 mm)/2)",
+          "(LENS_Z) - (14 mm)/2"
+        ],
+        "p1": [
+          "ZERO + (((-1)*14.8 mm) + (2.2 mm)/2)",
+          "(LENS_Z) + (14 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(PICAM_W/2)",
+          "LENS_Z + (-1)*(PICAM_H/2)"
+        ],
+        "diameter": "M2_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(PICAM_W/2)",
+          "LENS_Z + (1)*(PICAM_H/2)"
+        ],
+        "diameter": "M2_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*14.8 mm) - (2.2 mm)/2)",
+          "(LENS_Z) - (14 mm)/2"
+        ],
+        "p1": [
+          "ZERO + (((1)*14.8 mm) + (2.2 mm)/2)",
+          "(LENS_Z) + (14 mm)/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamOpticCut",
+        "distance": "5 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "FrontCameraMount"
+        ],
+        "material": "PETG_Gunmetal"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "FrontCameraMount",
+        "point": [
+          -4.5,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-09",
+          "description": "Internal Recessed Front Camera Mount (Protected Behind Clear Window)"
+        }
+      }
+    }
+  ]
+}

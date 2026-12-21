@@ -15,10 +15,12 @@ export class RoverViewer {
     this.el = elements;
     this.callbacks = callbacks;
 
-    this.mode = 'standard'; // 'standard' | 'open' | 'exploded'
+    this.mode = 'standard'; // 'standard' | 'open' | 'battery' | 'exploded'
     this.openStyle = 'hide'; // 'hide' | 'ghost'
     this.explodeTarget = 0;
     this.explodeCurrent = 0;
+    this.batteryTarget = 0;
+    this.batteryCurrent = 0;
     this.showExplodeLabels = true;
     this.selectedId = null;
 
@@ -199,12 +201,13 @@ export class RoverViewer {
             comp.modelPath,
             (geometry) => {
               geometry.computeVertexNormals();
+              const baseOpacity = typeof comp.opacity === 'number' ? comp.opacity : 1.0;
               const baseMat = new THREE.MeshStandardMaterial({
                 color: new THREE.Color(comp.color),
                 roughness: comp.roughness,
                 metalness: comp.metalness,
-                transparent: false,
-                opacity: 1,
+                transparent: baseOpacity < 1.0,
+                opacity: baseOpacity,
               });
               const mesh = new THREE.Mesh(geometry, baseMat);
               mesh.castShadow = true;
@@ -233,7 +236,9 @@ export class RoverViewer {
                 comp,
                 mesh,
                 baseColor: new THREE.Color(comp.color),
+                baseOpacity,
                 explodeVec: new THREE.Vector3(...comp.explode),
+                batteryLiftVec: new THREE.Vector3(...(comp.batteryLift || [0, 0, 0])),
                 userVisible: true,
                 calloutObj,
                 calloutEl,
@@ -332,6 +337,7 @@ export class RoverViewer {
     } else {
       this.explodeTarget = 0.0;
     }
+    this.batteryTarget = mode === 'battery' ? 1.0 : 0.0;
     this.applyVisualState();
   }
 
@@ -387,6 +393,11 @@ export class RoverViewer {
       if (isOpenPart && this.openStyle === 'ghost' && userVisible) {
         mat.transparent = true;
         mat.opacity = 0.14;
+        mat.depthWrite = false;
+        mesh.castShadow = false;
+      } else if (entry.baseOpacity < 1.0) {
+        mat.transparent = true;
+        mat.opacity = entry.baseOpacity;
         mat.depthWrite = false;
         mesh.castShadow = false;
       } else {
@@ -469,16 +480,24 @@ export class RoverViewer {
     const dt = Math.min(0.1, Math.max(0.001, (now - this.lastFrameTime) / 1000));
     this.lastFrameTime = now;
 
-    // Frame-rate-independent explode interpolation
+    // Frame-rate-independent explode & battery-hatch lift interpolation
     const deltaExp = this.explodeTarget - this.explodeCurrent;
-    if (Math.abs(deltaExp) > 0.0005) {
+    const deltaBatt = this.batteryTarget - this.batteryCurrent;
+    if (Math.abs(deltaExp) > 0.0005 || Math.abs(deltaBatt) > 0.0005) {
       const alpha = 1 - Math.exp(-10 * dt);
       this.explodeCurrent += deltaExp * alpha;
+      this.batteryCurrent += deltaBatt * alpha;
       if (Math.abs(this.explodeTarget - this.explodeCurrent) < 0.002) {
         this.explodeCurrent = this.explodeTarget;
       }
+      if (Math.abs(this.batteryTarget - this.batteryCurrent) < 0.002) {
+        this.batteryCurrent = this.batteryTarget;
+      }
       for (const entry of this.partEntries) {
-        entry.mesh.position.copy(entry.explodeVec).multiplyScalar(this.explodeCurrent);
+        entry.mesh.position
+          .copy(entry.explodeVec)
+          .multiplyScalar(this.explodeCurrent)
+          .addScaledVector(entry.batteryLiftVec, this.batteryCurrent);
       }
     }
 

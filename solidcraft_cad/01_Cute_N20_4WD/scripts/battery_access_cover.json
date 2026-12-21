@@ -1,0 +1,378 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "HATCH_L",
+        "expression": "85.2 mm",
+        "comment": "Battery hatch outer length (seats in 86 mm rabbet)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "HATCH_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "HATCH_W",
+        "expression": "54.2 mm",
+        "comment": "Battery hatch outer width (seats in 55 mm rabbet)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "HATCH_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "HATCH_T",
+        "expression": "3 mm",
+        "comment": "Flush hatch lid thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SEAL_LIP_H",
+        "expression": "1.8 mm",
+        "comment": "Downward dust-labyrinth centering lip depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 captive screw clearance"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "ASA_MatteBlack",
+        "density_g_cm3": 1.07,
+        "color": "#18181b",
+        "pbr": {
+          "metallic": 0.05,
+          "roughness": 0.56,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HatchLidSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-HATCH_L/2",
+          "-HATCH_W/2"
+        ],
+        "p1": [
+          "HATCH_L/2",
+          "HATCH_W/2"
+        ],
+        "radius": "ZERO + (2.6 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HatchLidExt",
+        "distance": "HATCH_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "BatteryAccessCover"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HatchDustLipSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-37.4 mm)",
+          "ZERO + (-21.9 mm)"
+        ],
+        "p1": [
+          "ZERO + (37.4 mm)",
+          "ZERO + (21.9 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-34.6 mm)",
+          "ZERO + (-19.1 mm)"
+        ],
+        "p1": [
+          "ZERO + (34.6 mm)",
+          "ZERO + (19.1 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HatchDustLipExt",
+        "distance": "SEAL_LIP_H",
+        "operation": "join",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HatchStiffRibsSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (66 mm)/2)",
+          "ZERO + ((-8 mm) - (2.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (66 mm)/2)",
+          "ZERO + ((-8 mm) + (2.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (66 mm)/2)",
+          "ZERO + ((8 mm) - (2.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (66 mm)/2)",
+          "ZERO + ((8 mm) + (2.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HatchStiffRibsExt",
+        "distance": "SEAL_LIP_H",
+        "operation": "join",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HatchBoltsSk",
+        "plane": "XY",
+        "offset": "HATCH_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HatchBoltsCut",
+        "distance": "HATCH_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HatchBoltCbSk",
+        "plane": "XY",
+        "offset": "HATCH_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "ZERO + (6 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HatchBoltCbCut",
+        "distance": "1.4 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "BatteryAccessCover"
+        ],
+        "material": "ASA_MatteBlack"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "BatteryAccessCover",
+        "point": [
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-13",
+          "description": "Flush Quick-Release Top Battery Access Cover (ASA Matte Black \u2014 Zero LiDAR)"
+        }
+      }
+    }
+  ]
+}

@@ -12,8 +12,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_W",
-        "expression": "106 mm",
-        "comment": "Front bumper overall width (protects chassis, clears tyres)"
+        "expression": "107 mm",
+        "comment": "Front bumper overall width (matches enclosed upper shell)"
       }
     },
     {
@@ -27,8 +27,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_D",
-        "expression": "12 mm",
-        "comment": "Bumper energy-absorbing depth along X"
+        "expression": "14 mm",
+        "comment": "Front bumper impact depth along X"
       }
     },
     {
@@ -42,8 +42,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_H",
-        "expression": "18 mm",
-        "comment": "Outer corner bumper height"
+        "expression": "25.5 mm",
+        "comment": "Front bumper height"
       }
     },
     {
@@ -56,17 +56,62 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "SADDLE_H",
+        "name": "FACET_C",
         "expression": "7.5 mm",
-        "comment": "Lowered central acoustic clear saddle height below ultrasonic cones"
+        "comment": "45-deg angular outer corner facet (6 mm tyre clearance)"
       }
     },
     {
       "command": "parameters.add",
       "params": {
-        "name": "BOLT_Y",
-        "expression": "34 mm",
-        "comment": "Chassis mounting tab M3 bolt Y offset"
+        "name": "US_Y",
+        "expression": "26.5 mm",
+        "comment": "Left/Right ultrasonic sensor Y offset from centerline"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "US_Y",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "US_Z",
+        "expression": "13.5 mm",
+        "comment": "Ultrasonic sensor centerline Z height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "US_Z",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "US_BORE_D",
+        "expression": "18.5 mm",
+        "comment": "Configurable ultrasonic barrel bore (16..22.5 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "US_BORE_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "US_RECESS_D",
+        "expression": "24.8 mm",
+        "comment": "Recessed protective outer sensing bezel diameter (>110 deg clear cone)"
       }
     },
     {
@@ -74,18 +119,18 @@
       "params": {
         "name": "M3_D",
         "expression": "3.4 mm",
-        "comment": "M3 clearance bore"
+        "comment": "M3 mounting bolt clearance"
       }
     },
     {
       "command": "material.create",
       "params": {
-        "name": "TPU_Amber",
+        "name": "TPU_CarbonBlack",
         "density_g_cm3": 1.21,
-        "color": "#eab308",
+        "color": "#141619",
         "pbr": {
-          "metallic": 0.06,
-          "roughness": 0.52,
+          "metallic": 0.04,
+          "roughness": 0.68,
           "dielectric_ior": 1.5
         }
       }
@@ -93,22 +138,40 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "FrontBumpBeamSk",
+        "name": "FrontBumpPlanSk",
         "plane": "XY"
       }
     },
     {
-      "command": "sketch.rectangle.rounded",
+      "command": "sketch.line",
       "params": {
-        "p0": [
-          "-BUMP_D",
-          "-BUMP_W/2"
+        "points": [
+          [
+            "ZERO + (0 mm)",
+            "-BUMP_W/2"
+          ],
+          [
+            "-BUMP_D + FACET_C",
+            "-BUMP_W/2"
+          ],
+          [
+            "-BUMP_D",
+            "-(BUMP_W/2 - FACET_C)"
+          ],
+          [
+            "-BUMP_D",
+            "BUMP_W/2 - FACET_C"
+          ],
+          [
+            "-BUMP_D + FACET_C",
+            "BUMP_W/2"
+          ],
+          [
+            "ZERO + (0 mm)",
+            "BUMP_W/2"
+          ]
         ],
-        "p1": [
-          "ZERO + (0 mm)",
-          "BUMP_W/2"
-        ],
-        "radius": "ZERO + (4 mm)"
+        "closed": true
       }
     },
     {
@@ -122,7 +185,7 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "FrontBumpBeamExt",
+        "name": "FrontBumpExt",
         "distance": "BUMP_H",
         "operation": "new",
         "direction": "positive",
@@ -132,120 +195,29 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "FrontBumpSaddleSk",
-        "plane": "XY",
-        "offset": "SADDLE_H"
-      }
-    },
-    {
-      "command": "sketch.rectangle.two_point",
-      "params": {
-        "p0": [
-          "-BUMP_D - 1 mm",
-          "ZERO + (-27.5 mm)"
-        ],
-        "p1": [
-          "ZERO + (1 mm)",
-          "ZERO + (27.5 mm)"
-        ]
-      }
-    },
-    {
-      "command": "sketch.solve",
-      "params": {}
-    },
-    {
-      "command": "sketch.finish",
-      "params": {}
-    },
-    {
-      "command": "solid.extrude",
-      "params": {
-        "name": "FrontBumpSaddleCut",
-        "distance": "BUMP_H",
-        "operation": "cut",
-        "direction": "positive"
-      }
-    },
-    {
-      "command": "sketch.create",
-      "params": {
-        "name": "FrontBumpTabsSk",
-        "plane": "XY",
-        "offset": "4 mm"
-      }
-    },
-    {
-      "command": "sketch.rectangle.rounded",
-      "params": {
-        "p0": [
-          "ZERO + (-3 mm)",
-          "ZERO + ((-1)*28.5 mm)"
-        ],
-        "p1": [
-          "ZERO + (7.5 mm)",
-          "ZERO + ((-1)*39.5 mm)"
-        ],
-        "radius": "ZERO + (1.5 mm)"
-      }
-    },
-    {
-      "command": "sketch.rectangle.rounded",
-      "params": {
-        "p0": [
-          "ZERO + (-3 mm)",
-          "ZERO + ((1)*28.5 mm)"
-        ],
-        "p1": [
-          "ZERO + (7.5 mm)",
-          "ZERO + ((1)*39.5 mm)"
-        ],
-        "radius": "ZERO + (1.5 mm)"
-      }
-    },
-    {
-      "command": "sketch.solve",
-      "params": {}
-    },
-    {
-      "command": "sketch.finish",
-      "params": {}
-    },
-    {
-      "command": "solid.extrude",
-      "params": {
-        "name": "FrontBumpTabsExt",
-        "distance": "3.5 mm",
-        "operation": "join",
-        "direction": "positive"
-      }
-    },
-    {
-      "command": "sketch.create",
-      "params": {
-        "name": "FrontBumpHolesSk",
-        "plane": "XY",
-        "offset": "8 mm"
+        "name": "FrontUsRecessSk",
+        "plane": "YZ",
+        "offset": "-BUMP_D - 0.5 mm"
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "ZERO + (4 mm)",
-          "(-1)*BOLT_Y"
+          "(-1)*US_Y",
+          "US_Z"
         ],
-        "diameter": "M3_D"
+        "diameter": "US_RECESS_D"
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "ZERO + (4 mm)",
-          "(1)*BOLT_Y"
+          "(1)*US_Y",
+          "US_Z"
         ],
-        "diameter": "M3_D"
+        "diameter": "US_RECESS_D"
       }
     },
     {
@@ -259,10 +231,185 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "FrontBumpHolesCut",
+        "name": "FrontUsRecessCut",
         "distance": "5 mm",
         "operation": "cut",
-        "direction": "negative"
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontUsBarrelSk",
+        "plane": "YZ",
+        "offset": "-BUMP_D - 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*US_Y",
+          "US_Z"
+        ],
+        "diameter": "US_BORE_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*US_Y",
+          "US_Z"
+        ],
+        "diameter": "US_BORE_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontUsBarrelCut",
+        "distance": "BUMP_D + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontBumpBoltsSk",
+        "plane": "YZ",
+        "offset": "-BUMP_D - 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*8.5 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*8.5 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontBumpBoltsCut",
+        "distance": "BUMP_D + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontBumpBoltCbSk",
+        "plane": "YZ",
+        "offset": "-BUMP_D - 0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*8.5 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*8.5 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontBumpBoltCbCut",
+        "distance": "8.5 mm",
+        "operation": "cut",
+        "direction": "positive"
       }
     },
     {
@@ -277,12 +424,12 @@
       "command": "sketch.rectangle.rounded",
       "params": {
         "p0": [
-          "ZERO + ((-1)*31 mm)",
-          "ZERO + (9.5 mm)"
+          "ZERO + (-5.2 mm)",
+          "ZERO + (4 mm)"
         ],
         "p1": [
-          "ZERO + ((-1)*48 mm)",
-          "ZERO + (15 mm)"
+          "ZERO + (5.2 mm)",
+          "ZERO + (21.5 mm)"
         ],
         "radius": "ZERO + (1.5 mm)"
       }
@@ -291,14 +438,28 @@
       "command": "sketch.rectangle.rounded",
       "params": {
         "p0": [
-          "ZERO + ((1)*31 mm)",
-          "ZERO + (9.5 mm)"
+          "ZERO + ((-1)*39.5 mm)",
+          "ZERO + (4 mm)"
         ],
         "p1": [
-          "ZERO + ((1)*48 mm)",
-          "ZERO + (15 mm)"
+          "ZERO + ((-1)*44.2 mm)",
+          "ZERO + (21.5 mm)"
         ],
-        "radius": "ZERO + (1.5 mm)"
+        "radius": "ZERO + (1.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*39.5 mm)",
+          "ZERO + (4 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*44.2 mm)",
+          "ZERO + (21.5 mm)"
+        ],
+        "radius": "ZERO + (1.2 mm)"
       }
     },
     {
@@ -313,7 +474,7 @@
       "command": "solid.extrude",
       "params": {
         "name": "FrontBumpCrushCut",
-        "distance": "9 mm",
+        "distance": "8.5 mm",
         "operation": "cut",
         "direction": "negative"
       }
@@ -324,7 +485,7 @@
         "bodies": [
           "FrontBumper"
         ],
-        "material": "TPU_Amber"
+        "material": "TPU_CarbonBlack"
       }
     },
     {
@@ -332,9 +493,9 @@
       "params": {
         "body": "FrontBumper",
         "point": [
-          -12,
+          -14,
           0,
-          3.5
+          12
         ]
       }
     },
@@ -342,8 +503,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-19",
-          "description": "Energy-Absorbing Front Impact Bumper with Ultrasonic Acoustic Saddle"
+          "part_number": "D1-16",
+          "description": "Integrated Angular Front Bumper with Left & Right Recessed Ultrasonic Mounts (TPU 95A)"
         }
       }
     }

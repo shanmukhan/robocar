@@ -12,7 +12,7 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_W",
-        "expression": "106 mm",
+        "expression": "107 mm",
         "comment": "Rear bumper overall width"
       }
     },
@@ -42,8 +42,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_H",
-        "expression": "18 mm",
-        "comment": "Outer corner bumper height"
+        "expression": "19.8 mm",
+        "comment": "Rear bumper height below rear maintenance cover"
       }
     },
     {
@@ -56,17 +56,9 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "SILL_H",
-        "expression": "4 mm",
-        "comment": "Flush central sill height for rear slide-out battery drawer extraction"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "BOLT_Y",
-        "expression": "34 mm",
-        "comment": "Chassis mounting tab M3 bolt Y offset"
+        "name": "FACET_C",
+        "expression": "7.5 mm",
+        "comment": "45-deg angular outer corner facet (6 mm tyre clearance)"
       }
     },
     {
@@ -74,18 +66,18 @@
       "params": {
         "name": "M3_D",
         "expression": "3.4 mm",
-        "comment": "M3 clearance bore"
+        "comment": "M3 mounting bolt clearance"
       }
     },
     {
       "command": "material.create",
       "params": {
-        "name": "TPU_Amber",
+        "name": "TPU_CarbonBlack",
         "density_g_cm3": 1.21,
-        "color": "#eab308",
+        "color": "#141619",
         "pbr": {
-          "metallic": 0.06,
-          "roughness": 0.52,
+          "metallic": 0.04,
+          "roughness": 0.68,
           "dielectric_ior": 1.5
         }
       }
@@ -93,22 +85,40 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "RearBumpBeamSk",
+        "name": "RearBumpPlanSk",
         "plane": "XY"
       }
     },
     {
-      "command": "sketch.rectangle.rounded",
+      "command": "sketch.line",
       "params": {
-        "p0": [
-          "ZERO + (0 mm)",
-          "-BUMP_W/2"
+        "points": [
+          [
+            "ZERO + (0 mm)",
+            "-BUMP_W/2"
+          ],
+          [
+            "BUMP_D - FACET_C",
+            "-BUMP_W/2"
+          ],
+          [
+            "BUMP_D",
+            "-(BUMP_W/2 - FACET_C)"
+          ],
+          [
+            "BUMP_D",
+            "BUMP_W/2 - FACET_C"
+          ],
+          [
+            "BUMP_D - FACET_C",
+            "BUMP_W/2"
+          ],
+          [
+            "ZERO + (0 mm)",
+            "BUMP_W/2"
+          ]
         ],
-        "p1": [
-          "BUMP_D",
-          "BUMP_W/2"
-        ],
-        "radius": "ZERO + (4 mm)"
+        "closed": true
       }
     },
     {
@@ -122,7 +132,7 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "RearBumpBeamExt",
+        "name": "RearBumpExt",
         "distance": "BUMP_H",
         "operation": "new",
         "direction": "positive",
@@ -132,22 +142,49 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "RearBumpSillSk",
-        "plane": "XY",
-        "offset": "SILL_H"
+        "name": "RearBumpBoltsSk",
+        "plane": "YZ",
+        "offset": "BUMP_D + 0.5 mm"
       }
     },
     {
-      "command": "sketch.rectangle.two_point",
+      "command": "sketch.circle.center",
       "params": {
-        "p0": [
-          "ZERO + (-1 mm)",
-          "ZERO + (-22.5 mm)"
+        "center": [
+          "ZERO + ((-1)*18.0 mm)",
+          "ZERO + (11 mm)"
         ],
-        "p1": [
-          "BUMP_D + 1 mm",
-          "ZERO + (22.5 mm)"
-        ]
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "M3_D"
       }
     },
     {
@@ -161,46 +198,58 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "RearBumpSillCut",
-        "distance": "BUMP_H",
+        "name": "RearBumpBoltsCut",
+        "distance": "BUMP_D + 1 mm",
         "operation": "cut",
-        "direction": "positive"
+        "direction": "negative"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "name": "RearBumpTabsSk",
-        "plane": "XY",
-        "offset": "4 mm"
+        "name": "RearBumpBoltCbSk",
+        "plane": "YZ",
+        "offset": "BUMP_D + 0.5 mm"
       }
     },
     {
-      "command": "sketch.rectangle.rounded",
+      "command": "sketch.circle.center",
       "params": {
-        "p0": [
-          "ZERO + (-7.5 mm)",
-          "ZERO + ((-1)*28.5 mm)"
+        "center": [
+          "ZERO + ((-1)*18.0 mm)",
+          "ZERO + (11 mm)"
         ],
-        "p1": [
-          "ZERO + (3 mm)",
-          "ZERO + ((-1)*39.5 mm)"
-        ],
-        "radius": "ZERO + (1.5 mm)"
+        "diameter": "ZERO + (6.2 mm)"
       }
     },
     {
-      "command": "sketch.rectangle.rounded",
+      "command": "sketch.circle.center",
       "params": {
-        "p0": [
-          "ZERO + (-7.5 mm)",
-          "ZERO + ((1)*28.5 mm)"
+        "center": [
+          "ZERO + ((-1)*48.0 mm)",
+          "ZERO + (11 mm)"
         ],
-        "p1": [
-          "ZERO + (3 mm)",
-          "ZERO + ((1)*39.5 mm)"
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18.0 mm)",
+          "ZERO + (11 mm)"
         ],
-        "radius": "ZERO + (1.5 mm)"
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*48.0 mm)",
+          "ZERO + (11 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
       }
     },
     {
@@ -214,53 +263,8 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "RearBumpTabsExt",
-        "distance": "3.5 mm",
-        "operation": "join",
-        "direction": "positive"
-      }
-    },
-    {
-      "command": "sketch.create",
-      "params": {
-        "name": "RearBumpHolesSk",
-        "plane": "XY",
-        "offset": "8 mm"
-      }
-    },
-    {
-      "command": "sketch.circle.center",
-      "params": {
-        "center": [
-          "ZERO + (-4 mm)",
-          "(-1)*BOLT_Y"
-        ],
-        "diameter": "M3_D"
-      }
-    },
-    {
-      "command": "sketch.circle.center",
-      "params": {
-        "center": [
-          "ZERO + (-4 mm)",
-          "(1)*BOLT_Y"
-        ],
-        "diameter": "M3_D"
-      }
-    },
-    {
-      "command": "sketch.solve",
-      "params": {}
-    },
-    {
-      "command": "sketch.finish",
-      "params": {}
-    },
-    {
-      "command": "solid.extrude",
-      "params": {
-        "name": "RearBumpHolesCut",
-        "distance": "5 mm",
+        "name": "RearBumpBoltCbCut",
+        "distance": "7 mm",
         "operation": "cut",
         "direction": "negative"
       }
@@ -277,12 +281,12 @@
       "command": "sketch.rectangle.rounded",
       "params": {
         "p0": [
-          "ZERO + ((-1)*31 mm)",
-          "ZERO + (9.5 mm)"
+          "ZERO + (-11 mm)",
+          "ZERO + (3.5 mm)"
         ],
         "p1": [
-          "ZERO + ((-1)*48 mm)",
-          "ZERO + (15 mm)"
+          "ZERO + (11 mm)",
+          "ZERO + (16.3 mm)"
         ],
         "radius": "ZERO + (1.5 mm)"
       }
@@ -291,12 +295,26 @@
       "command": "sketch.rectangle.rounded",
       "params": {
         "p0": [
-          "ZERO + ((1)*31 mm)",
-          "ZERO + (9.5 mm)"
+          "ZERO + ((-1)*25 mm)",
+          "ZERO + (3.5 mm)"
         ],
         "p1": [
-          "ZERO + ((1)*48 mm)",
-          "ZERO + (15 mm)"
+          "ZERO + ((-1)*41 mm)",
+          "ZERO + (16.3 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*25 mm)",
+          "ZERO + (3.5 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*41 mm)",
+          "ZERO + (16.3 mm)"
         ],
         "radius": "ZERO + (1.5 mm)"
       }
@@ -313,7 +331,7 @@
       "command": "solid.extrude",
       "params": {
         "name": "RearBumpCrushCut",
-        "distance": "9 mm",
+        "distance": "8 mm",
         "operation": "cut",
         "direction": "positive"
       }
@@ -324,7 +342,7 @@
         "bodies": [
           "RearBumper"
         ],
-        "material": "TPU_Amber"
+        "material": "TPU_CarbonBlack"
       }
     },
     {
@@ -334,7 +352,7 @@
         "point": [
           12,
           0,
-          2
+          10
         ]
       }
     },
@@ -342,8 +360,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-20",
-          "description": "Energy-Absorbing Rear Impact Bumper with Flush Battery-Drawer Extraction Sill"
+          "part_number": "D1-17",
+          "description": "Reinforced Angular Rear Impact Bumper (TPU 95A Matte Carbon)"
         }
       }
     }

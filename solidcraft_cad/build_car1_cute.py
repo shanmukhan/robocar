@@ -1,45 +1,62 @@
 #!/usr/bin/env python3
 """
-Authoritative Native Parametric SolidCraft Build, Kinematic Assembly, SMLib B-Rep Validation,
-10-View Apple Metal / Vulkan PBR Renderer, Native ISO A2/A3 Dimensioned Drawing Exporter,
-and STEP/STL Manufacturing Suite for Car 1 (Redesigned Semi-Open Modular 4WD N20 Rover).
+Authoritative End-to-End SolidCraft 0.64.0 Build, B-Rep & Kinematic Validation,
+10-View Apple Metal / Vulkan PBR Renderer, ISO A2 Dimensioned Engineering Drawing Exporter,
+and Anycubic Kobra X (260x260x260 mm) STEP/STL Suite for:
 
-- Rebuilds all 22 editable parametric `.scprt` parts, `cute_rover_assembly.scasm`, and
-  `modular_n20_rover_assembly.scasm` directly inside `solidcraft_cad/01_Cute_N20_4WD/`.
-- Original v1 Cute N20 SolidCraft baseline is preserved intact at
-  `solidcraft_cad/01_Cute_N20_4WD/baseline_v1_original/`.
-- Also syncs documentation into `01_Cute_N20_4WD/` and keeps `03_SemiOpen_Modular_N20_Rover/` updated.
+Design 1 — Fully Enclosed Rugged 4WD Robotic Rover (`solidcraft_cad/01_Cute_N20_4WD`).
 """
-import shutil
+import json
 from pathlib import Path
 
-from build_car3_modular_n20 import main as build_modular_n20_main
-from car3_common import MIRROR_OUT_ROOT, OUT_ROOT
+from d1_assembly_validate import (
+    ALL_D1_BUILDERS,
+    OUT_ROOT,
+    build_d1_assembly_and_validate,
+    clean_design_folders,
+)
+from d1_renders_drawings_verify import (
+    build_d1_dimensioned_drawing,
+    render_d1_views,
+    verify_exports_and_links,
+)
+from sc_builder import SolidCraftMCPSession
 
 
-def sync_docs_and_mirror():
-    # Copy the 4 engineering markdown specifications into 01_Cute_N20_4WD/
-    for md_name in (
-        "README.md",
-        "COMPONENT_MOUNTING_SPECIFICATION.md",
-        "ENGINEERING_CHANGES_REPORT.md",
-        "KNOWN_LIMITATIONS_AND_PENDING_DIMENSIONS.md",
-    ):
-        src = MIRROR_OUT_ROOT / md_name
-        dst = OUT_ROOT / md_name
-        if src.exists():
-            shutil.copy2(src, dst)
+def main():
+    clean_design_folders(OUT_ROOT)
+    scasm_path = OUT_ROOT / "cute_rover_assembly.scasm"
+    with SolidCraftMCPSession() as mcp:
+        part_reports = []
+        for fn, printable in ALL_D1_BUILDERS:
+            part, expected_bbox = fn()
+            rep = mcp.build_and_verify_part(part, OUT_ROOT, expected_bbox, printable=printable)
+            part_reports.append(rep)
+            print(
+                f"[D1 Part OK] {rep['part']:26s} extents={rep['extents_mm']} mm | "
+                f"sketches={rep['sketch_count']}(dof=0)",
+                flush=True,
+            )
+        asm_rep = build_d1_assembly_and_validate(mcp, part_reports)
+        renders = render_d1_views(mcp, scasm_path)
+        drw = build_d1_dimensioned_drawing(mcp, scasm_path)
+        ver = verify_exports_and_links(mcp, scasm_path)
 
-    # Also copy cute_rover_assembly.step & .stl aliases alongside modular_n20_rover_assembly.step/.stl
-    step_src = OUT_ROOT / "exports" / "step" / "modular_n20_rover_assembly.step"
-    stl_src = OUT_ROOT / "exports" / "stl" / "modular_n20_rover_assembly.stl"
-    if step_src.exists():
-        shutil.copy2(step_src, OUT_ROOT / "exports" / "step" / "cute_rover_assembly.step")
-    if stl_src.exists():
-        shutil.copy2(stl_src, OUT_ROOT / "exports" / "stl" / "cute_rover_assembly.stl")
+    val_path = OUT_ROOT / "validation" / "validation_report.json"
+    rep = json.loads(val_path.read_text())
+    rep["renders"] = renders
+    rep["drawings"] = drw
+    rep["export_and_link_verification"] = ver
+    val_path.write_text(json.dumps(rep, indent=2) + "\n")
+
+    print(
+        f"[Design 1 Complete] bounds={asm_rep['assembly_bounds_mm']['extents']} mm | "
+        f"bodies={asm_rep['total_bodies']} | interferences={asm_rep['static_interference']['count']} | "
+        f"CoM={asm_rep['center_of_mass_mm']} mm | renders={len(renders)} | "
+        f"STLs={ver['total_stl_files']} ({ver['printable_part_stls_at_z0']} at Z=0) | "
+        f"STEPs={ver['total_step_files']}"
+    )
 
 
 if __name__ == "__main__":
-    build_modular_n20_main()
-    sync_docs_and_mirror()
-    print(f"[Car 1 Updated In-Place] {OUT_ROOT / 'cute_rover_assembly.scasm'} & {OUT_ROOT / 'modular_n20_rover_assembly.scasm'} ready!")
+    main()

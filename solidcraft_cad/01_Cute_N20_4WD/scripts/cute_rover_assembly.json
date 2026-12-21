@@ -1,0 +1,1124 @@
+{
+  "commands": [
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/enclosed_lower_hull.scprt",
+        "name": "enclosed_lower_hull"
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_bracket.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_ref.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_hub.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          -52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_tyre.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          -52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/battery_platform.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/battery_pack_ref.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          6.8
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/internal_electronics_frame.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          22.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/front_camera_mount.scprt",
+        "translate": [
+          -65.0,
+          0.0,
+          26.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/esp32_controller_mount.scprt",
+        "translate": [
+          56.0,
+          -14.0,
+          26.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/upper_body_shell.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          39.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/camera_window.scprt",
+        "matrix": [
+          0,
+          0,
+          1,
+          -72.8,
+          1,
+          0,
+          0,
+          0.0,
+          0,
+          1,
+          0,
+          45.8,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/battery_access_cover.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          57.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/side_service_panel.scprt",
+        "reuse": false,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          0.0,
+          0.0,
+          1.0,
+          0,
+          49.5,
+          0,
+          0,
+          1,
+          7.5,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/side_service_panel.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          0.0,
+          0.0,
+          -1.0,
+          0,
+          -49.5,
+          0,
+          0,
+          1,
+          7.5,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/rear_maintenance_panel.scprt",
+        "translate": [
+          77.0,
+          0.0,
+          20.2
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/front_bumper.scprt",
+        "translate": [
+          -77.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/ultrasonic_transducer_ref.scprt",
+        "reuse": false,
+        "translate": [
+          -86.3,
+          -26.5,
+          13.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/ultrasonic_transducer_ref.scprt",
+        "reuse": true,
+        "translate": [
+          -86.3,
+          26.5,
+          13.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/01_Cute_N20_4WD/parts/rear_bumper.scprt",
+        "translate": [
+          77.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "occurrence.ground",
+      "params": {
+        "occurrence": "enclosed_lower_hull:1",
+        "grounded": true
+      }
+    },
+    {
+      "command": "joint.rigid_group",
+      "params": {
+        "occurrences": [
+          "enclosed_lower_hull:1",
+          "n20_motor_bracket:1",
+          "n20_motor_bracket:2",
+          "n20_motor_bracket:3",
+          "n20_motor_bracket:4",
+          "n20_motor_ref:1",
+          "n20_motor_ref:2",
+          "n20_motor_ref:3",
+          "n20_motor_ref:4",
+          "battery_platform:1",
+          "internal_electronics_frame:1",
+          "front_camera_mount:1",
+          "esp32_controller_mount:1",
+          "upper_body_shell:1",
+          "camera_window:1",
+          "side_service_panel:1",
+          "side_service_panel:2",
+          "rear_maintenance_panel:1",
+          "front_bumper:1",
+          "ultrasonic_transducer_ref:1",
+          "ultrasonic_transducer_ref:2",
+          "rear_bumper:1"
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_FL",
+        "a": "n20_motor_ref:1",
+        "b": "wheel_hub:1",
+        "at": {
+          "occurrence": "n20_motor_ref:1",
+          "point": [
+            -52.0,
+            -55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_FL",
+        "a": "wheel_hub:1",
+        "b": "wheel_tyre:1"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_RL",
+        "a": "n20_motor_ref:2",
+        "b": "wheel_hub:2",
+        "at": {
+          "occurrence": "n20_motor_ref:2",
+          "point": [
+            52.0,
+            -55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_RL",
+        "a": "wheel_hub:2",
+        "b": "wheel_tyre:2"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_FR",
+        "a": "n20_motor_ref:3",
+        "b": "wheel_hub:3",
+        "at": {
+          "occurrence": "n20_motor_ref:3",
+          "point": [
+            -52.0,
+            55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_FR",
+        "a": "wheel_hub:3",
+        "b": "wheel_tyre:3"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_RR",
+        "a": "n20_motor_ref:4",
+        "b": "wheel_hub:4",
+        "at": {
+          "occurrence": "n20_motor_ref:4",
+          "point": [
+            52.0,
+            55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_RR",
+        "a": "wheel_hub:4",
+        "b": "wheel_tyre:4"
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle_FL",
+        "b": "Axle_RL",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle_FR",
+        "b": "Axle_RR",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "slider",
+        "name": "Battery_Hatch_Lift",
+        "a": "upper_body_shell:1",
+        "b": "battery_access_cover:1",
+        "at": {
+          "occurrence": "upper_body_shell:1",
+          "point": [
+            0.0,
+            0.0,
+            57.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "limits": [
+          [
+            0.0,
+            80.0
+          ]
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "slider",
+        "name": "Battery_Vertical_Lift",
+        "a": "battery_platform:1",
+        "b": "battery_pack_ref:1",
+        "at": {
+          "occurrence": "battery_platform:1",
+          "point": [
+            0.0,
+            0.0,
+            6.8
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "limits": [
+          [
+            0.0,
+            65.0
+          ]
+        ]
+      }
+    },
+    {
+      "command": "explode.create",
+      "params": {
+        "name": "Exploded Assembly",
+        "moves": [
+          {
+            "occurrence": "enclosed_lower_hull:1",
+            "translate": [
+              0,
+              0,
+              -22
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:1",
+            "translate": [
+              -8,
+              -14,
+              -13
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:2",
+            "translate": [
+              8,
+              -14,
+              -13
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:3",
+            "translate": [
+              -8,
+              14,
+              -13
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:4",
+            "translate": [
+              8,
+              14,
+              -13
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:1",
+            "translate": [
+              -8,
+              -14,
+              0
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:2",
+            "translate": [
+              8,
+              -14,
+              0
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:3",
+            "translate": [
+              -8,
+              14,
+              0
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:4",
+            "translate": [
+              8,
+              14,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:1",
+            "translate": [
+              -8,
+              -46,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:2",
+            "translate": [
+              8,
+              -46,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:3",
+            "translate": [
+              -8,
+              46,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:4",
+            "translate": [
+              8,
+              46,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:1",
+            "translate": [
+              -8,
+              -78,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:2",
+            "translate": [
+              8,
+              -78,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:3",
+            "translate": [
+              -8,
+              78,
+              0
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:4",
+            "translate": [
+              8,
+              78,
+              0
+            ]
+          },
+          {
+            "occurrence": "battery_platform:1",
+            "translate": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "occurrence": "battery_pack_ref:1",
+            "translate": [
+              0,
+              0,
+              24
+            ]
+          },
+          {
+            "occurrence": "internal_electronics_frame:1",
+            "translate": [
+              0,
+              0,
+              22
+            ]
+          },
+          {
+            "occurrence": "front_camera_mount:1",
+            "translate": [
+              -12,
+              0,
+              36
+            ]
+          },
+          {
+            "occurrence": "esp32_controller_mount:1",
+            "translate": [
+              12,
+              0,
+              36
+            ]
+          },
+          {
+            "occurrence": "side_service_panel:1",
+            "translate": [
+              0,
+              52,
+              0
+            ]
+          },
+          {
+            "occurrence": "side_service_panel:2",
+            "translate": [
+              0,
+              -52,
+              0
+            ]
+          },
+          {
+            "occurrence": "front_bumper:1",
+            "translate": [
+              -58,
+              0,
+              -10
+            ]
+          },
+          {
+            "occurrence": "ultrasonic_transducer_ref:1",
+            "translate": [
+              -36,
+              0,
+              -10
+            ]
+          },
+          {
+            "occurrence": "ultrasonic_transducer_ref:2",
+            "translate": [
+              -36,
+              0,
+              -10
+            ]
+          },
+          {
+            "occurrence": "rear_maintenance_panel:1",
+            "translate": [
+              48,
+              0,
+              12
+            ]
+          },
+          {
+            "occurrence": "rear_bumper:1",
+            "translate": [
+              58,
+              0,
+              -14
+            ]
+          },
+          {
+            "occurrence": "upper_body_shell:1",
+            "translate": [
+              0,
+              0,
+              62
+            ]
+          },
+          {
+            "occurrence": "camera_window:1",
+            "translate": [
+              -28,
+              0,
+              62
+            ]
+          },
+          {
+            "occurrence": "battery_access_cover:1",
+            "translate": [
+              0,
+              0,
+              96
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-ASM-001",
+          "description": "Design 1 \u2014 Fully Enclosed Rugged 4WD Robotic Rover (Anycubic Kobra X Printable)"
+        }
+      }
+    }
+  ]
+}

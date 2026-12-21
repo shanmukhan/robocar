@@ -1,0 +1,102 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CAN_D",
+        "expression": "18 mm",
+        "comment": "Ultrasonic transducer outer diameter"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CAN_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CAN_L",
+        "expression": "12 mm",
+        "comment": "Ultrasonic transducer body depth"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Sensor_Aluminum",
+        "density_g_cm3": 2.7,
+        "color": "#64748b",
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.28,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "UsCanSk",
+        "plane": "YZ",
+        "offset": "0 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "CAN_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "UsCanExt",
+        "distance": "CAN_L",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "UltrasonicTransducerRef"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "UltrasonicTransducerRef"
+        ],
+        "material": "Sensor_Aluminum"
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-19",
+          "description": "Recessed Ultrasonic Sensor Envelope (Reference Only \u2014 Do Not Print)"
+        }
+      }
+    }
+  ]
+}

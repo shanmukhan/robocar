@@ -12,8 +12,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BATT_PH_L",
-        "expression": "72 mm",
-        "comment": "Adjustable placeholder 3S flat battery length"
+        "expression": "66 mm",
+        "comment": "Adaptable placeholder flat battery length"
       }
     },
     {
@@ -27,8 +27,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BATT_PH_W",
-        "expression": "34 mm",
-        "comment": "Adjustable placeholder 3S flat battery width"
+        "expression": "36 mm",
+        "comment": "Adaptable placeholder flat battery width"
       }
     },
     {
@@ -42,8 +42,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BATT_PH_H",
-        "expression": "20 mm",
-        "comment": "Adjustable placeholder 3S flat battery height"
+        "expression": "18 mm",
+        "comment": "Adaptable placeholder flat battery thickness"
       }
     },
     {
@@ -56,12 +56,12 @@
     {
       "command": "material.create",
       "params": {
-        "name": "LiIon_3S_Placeholder",
+        "name": "Battery_Placeholder",
         "density_g_cm3": 1.85,
-        "color": "#0284c7",
+        "color": "#334155",
         "pbr": {
-          "metallic": 0.15,
-          "roughness": 0.32,
+          "metallic": 0.18,
+          "roughness": 0.4,
           "dielectric_ior": 1.5
         }
       }
@@ -69,7 +69,7 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "BattPlaceholderSk",
+        "name": "BattRefSk",
         "plane": "XY"
       }
     },
@@ -84,7 +84,7 @@
           "BATT_PH_L/2",
           "BATT_PH_W/2"
         ],
-        "radius": "ZERO + (3 mm)"
+        "radius": "ZERO + (2.5 mm)"
       }
     },
     {
@@ -98,7 +98,7 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "BattPlaceholderExt",
+        "name": "BattRefExt",
         "distance": "BATT_PH_H",
         "operation": "new",
         "direction": "positive",
@@ -111,15 +111,15 @@
         "bodies": [
           "BatteryPackRef"
         ],
-        "material": "LiIon_3S_Placeholder"
+        "material": "Battery_Placeholder"
       }
     },
     {
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "R3-07",
-          "description": "Adjustable Placeholder 3S Li-ion Flat Battery Envelope (Reference Only \u2014 Do Not Print)"
+          "part_number": "D1-07",
+          "description": "Adaptable Flat Battery Pack Envelope (Reference Placeholder \u2014 Do Not Print)"
         }
       }
     }

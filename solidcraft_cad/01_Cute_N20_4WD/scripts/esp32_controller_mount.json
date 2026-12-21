@@ -1,0 +1,406 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_L",
+        "expression": "35 mm",
+        "comment": "Controller carrier length along X"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CARRIER_W",
+        "expression": "34 mm",
+        "comment": "Controller carrier width along Y"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CARRIER_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_W",
+        "expression": "25.7 mm",
+        "comment": "Configurable controller PCB pocket width (25.7 C3 Mini / 18.3 SuperMini)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PCB_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BASE_T",
+        "expression": "2.8 mm",
+        "comment": "Carrier floor thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RIM_H",
+        "expression": "5.5 mm",
+        "comment": "Retention sidewall height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 deck bolt clearance"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Gunmetal",
+        "density_g_cm3": 1.27,
+        "color": "#3f3f46",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "McuBaseSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CARRIER_L/2",
+          "-CARRIER_W/2"
+        ],
+        "p1": [
+          "CARRIER_L/2",
+          "CARRIER_W/2"
+        ],
+        "radius": "ZERO + (2.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "McuBaseExt",
+        "distance": "RIM_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "Esp32ControllerMount"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "McuEarsStepSk",
+        "plane": "XY",
+        "offset": "BASE_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-CARRIER_L/2 - 1 mm",
+          "ZERO + (13.8 mm)"
+        ],
+        "p1": [
+          "CARRIER_L/2 + 1 mm",
+          "CARRIER_W/2 + 1 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-CARRIER_L/2 - 1 mm",
+          "-CARRIER_W/2 - 1 mm"
+        ],
+        "p1": [
+          "CARRIER_L/2 + 1 mm",
+          "ZERO + (-13.8 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "McuEarsStepCut",
+        "distance": "RIM_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "McuPocketSk",
+        "plane": "XY",
+        "offset": "BASE_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-15.5 mm)",
+          "-PCB_W/2"
+        ],
+        "p1": [
+          "CARRIER_L/2 + 1 mm",
+          "PCB_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "McuPocketCut",
+        "distance": "RIM_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "McuPinTroughsSk",
+        "plane": "XY",
+        "offset": "BASE_T - 1.2 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1 mm) - (28 mm)/2)",
+          "ZERO + (((-1)*11.43 mm) - (3 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((1 mm) + (28 mm)/2)",
+          "ZERO + (((-1)*11.43 mm) + (3 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1 mm) - (28 mm)/2)",
+          "ZERO + (((1)*11.43 mm) - (3 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((1 mm) + (28 mm)/2)",
+          "ZERO + (((1)*11.43 mm) + (3 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "McuPinTroughsCut",
+        "distance": "2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "McuHolesSk",
+        "plane": "XY",
+        "offset": "RIM_H"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-11.5 mm) - (8 mm)/2)",
+          "ZERO + ((0 mm) - (14 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-11.5 mm) + (8 mm)/2)",
+          "ZERO + ((0 mm) + (14 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-14 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-14 mm)",
+          "ZERO + (14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (14 mm)",
+          "ZERO + (-14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (14 mm)",
+          "ZERO + (14.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((2 mm) - (14 mm)/2)",
+          "ZERO + ((-6.5 mm) - (2.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((2 mm) + (14 mm)/2)",
+          "ZERO + ((-6.5 mm) + (2.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((2 mm) - (14 mm)/2)",
+          "ZERO + ((6.5 mm) - (2.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((2 mm) + (14 mm)/2)",
+          "ZERO + ((6.5 mm) + (2.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "McuHolesCut",
+        "distance": "RIM_H + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Esp32ControllerMount"
+        ],
+        "material": "PETG_Gunmetal"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "Esp32ControllerMount",
+        "point": [
+          2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-10",
+          "description": "Enclosed Rear ESP32-C3 Mini Controller Carrier"
+        }
+      }
+    }
+  ]
+}

@@ -3,75 +3,75 @@ import { RoverViewer } from './viewer.js';
 const COMPARISON_ROWS = [
   {
     param: 'Overall Envelope (L × W × H)',
-    cute: '164.0 × 137.0 × 73.95 mm (Chassis plate: 150 × 105 × 4 mm)',
+    cute: '180.0 × 143.0 × 72.0 mm (Enclosed lower hull: 154 × 105 × 39.5 mm + angular upper shell)',
     rugged: '360.0 × 322.0 × 190.0 mm (Aluminium rails: 330 × 242 × 24 mm)',
-    diff: 'Rugged is 2.2× longer, 2.35× wider, and 2.57× taller for outdoor payload & LiDAR.',
+    diff: 'Design 1 is a compact low-profile enclosed inspection rover; Rugged 37D is 2.0× longer & 2.64× taller for heavy LiDAR payloads.',
   },
   {
     param: 'Wheelbase',
-    cute: '104.0 mm (X = ±52.0 mm)',
+    cute: '104.0 mm (X = ±52.0 mm — preserved drivetrain datum)',
     rugged: '230.0 mm (X = ±115.0 mm)',
-    diff: '2.21× longer wheelbase improves pitch stability on slopes and uneven soil.',
+    diff: 'Preserved 104 mm N20 wheelbase keeps turning agile; 230 mm Rugged wheelbase spans steeper ruts.',
   },
   {
     param: 'Track Width (Front / Rear)',
-    cute: '123.0 mm / 123.0 mm (Y = ±61.5 mm)',
+    cute: '127.0 mm / 127.0 mm (Y = ±63.5 mm; outer tyre span 143.0 mm)',
     rugged: '290.0 mm / 290.0 mm (Y = ±145.0 mm)',
-    diff: '2.36× wider stance resists lateral roll on side slopes and rough grass.',
+    diff: 'Design 1 achieves a 49.98 mm static tip-over margin with CoG at 31.58 mm above ground.',
   },
   {
-    param: 'Wheel Size & Coupling',
-    cute: 'Ø45.0 mm (44.90 mm tread) × 14.0 mm; Ø3 mm shaft + M3 radial grub screw + 3× M3 axial bolts',
+    param: 'Wheel Size & Motor Protection',
+    cute: 'Ø50.0 × 16.0 mm TPU 95A chevron tyres; Ø3 mm D-bore hub + M3 set screw + 4 × wheel-arch dirt skirts',
     rugged: 'Ø100.0 mm × 32.0 mm; Ø6 mm true D-shaft hub + M4 radial grub screw + 4× M4 axial bolts',
-    diff: '2.22× tyre diameter & 2.29× width dramatically boost obstacle roll-over & dirt traction.',
+    diff: 'Design 1 encloses motor gearboxes behind integrated upper-shell wheel-arch dirt shields.',
   },
   {
     param: 'Ground Clearance',
-    cute: '7.0 mm nominal (6.95 mm static; ~4.5 mm under M3 nuts)',
+    cute: '12.0 mm flush unobstructed underbody (all M3/M4 fastener heads counterbored)',
     rugged: '24.0 mm measured below aluminium side rails & front/rear bumpers',
-    diff: '3.45× higher clearance enables traversal of small stones, soil ruts, and lawn grass.',
+    diff: 'Design 1 raises clearance from 7 mm to a snag-free 12.0 mm; Rugged provides 24.0 mm for rough turf.',
   },
   {
-    param: 'Chassis & Structural Design',
-    cute: 'Two-deck PETG sandwich: 4 mm base + 4× 34 mm spacers + 98 mm wide upper deck',
-    rugged: 'Hybrid aluminium 24 × 24 mm ladder frame (2 rails + 2 crossmembers) + 60 mm pillars + 6 mm upper deck',
-    diff: 'Metal ladder frame carries heavy batteries & shock loads without 3D-printed creep.',
+    param: 'Chassis & Enclosure Architecture',
+    cute: 'Fully enclosed ribbed PETG monocoque lower hull + angular ASA upper shell + L/R & rear service covers',
+    rugged: 'Semi-open hybrid aluminium 24 × 24 mm ladder frame + 60 mm pillars + 6 mm upper deck & side guards',
+    diff: 'Design 1 seals internal battery, wiring, and PCBs inside a dust-baffled matte-graphite industrial body.',
   },
   {
     param: 'Motor Arrangement',
-    cute: '4 × N20 geared DC motors in open-top PETG saddles with 2× transverse tie channels (no encoders baseline)',
+    cute: '4 × 12V N20 geared DC motors in heat-set M3 saddle clamps (individually serviceable via wheel arches)',
     rugged: '4 × 37D-class 12 V AB-encoder gearmotors on 6 mm L-brackets (exact R=15.5 mm hex PCD, Ø14 pilot)',
-    diff: 'Rugged adds closed-loop 8-channel quadrature odometry & high torque for grass/slopes.',
+    diff: 'Both preserve direct 4WD independent motor control; Rugged uses larger 37D encoder gearmotors.',
   },
   {
-    param: 'Battery Compartment',
-    cute: 'Lower tray: 62 × 32 mm clear, 28.6 mm height to deck (2S 7.4 V Li-ion/LiPo + USB-C 2S charger cradle)',
+    param: 'Battery Compartment & Access',
+    cute: 'Central low-CoG flat platform (Z = 6.8 mm, up to 70 × 40 × 28 mm pack + 16 mm strap) + 4×M3 top hatch',
     rugged: 'Low-CoG central tray: 200 × 80 mm clear, 56.0 mm height to deck (4S 12.8 V LiFePO4 or 3S LiPo)',
-    diff: 'Both keep battery mass centered & low; Rugged cavity supports ~8× energy capacity.',
+    diff: 'Design 1 swaps batteries straight out through the top hatch without removing the upper body shell.',
   },
   {
-    param: 'Electronics & Compute Mounting',
-    cute: 'Single-MCU ESP32-S3 generic 58 × 32 mm tray + rear-right USB-C cradle + rear-left M3 driver bay',
-    rugged: 'Dual-compute: Raspberry Pi 5 carrier (true 58 × 49 mm M2.5 risers, through-vent) + ESP32-S3 carrier + side bays',
-    diff: 'Rugged separates real-time PID/safety (ESP32-S3) from ROS 2 / SLAM / vision (Pi 5).',
+    param: 'Electronics & Rear Enclosure',
+    cute: 'Internal ring frame + rear ESP32-C3 cradle + rear maintenance panel (recessed switch, XT30 charge, USB-C)',
+    rugged: 'Dual-compute: Raspberry Pi 5 carrier (true 58 × 49 mm M2.5 risers, through-vent) + ESP32-S3 carrier',
+    diff: 'Design 1 keeps switch, charging, and USB-C accessible externally on the enclosed rear panel.',
   },
   {
-    param: 'Sensor Integration',
-    cute: 'Forward upright camera mount + 3 × VL53L0X ToF front bar (apertures 2 mm above bumper)',
+    param: 'Sensor Integration & LiDAR Policy',
+    cute: '1 × central recessed camera behind clear window + 2 × L/R recessed front-bumper ultrasonics (zero LiDAR)',
     rugged: '360° center LiDAR mast & top plate (Z=166 mm) + forward deck camera + front bumper 3 × ToF bar',
-    diff: 'Rugged elevates 360° LiDAR clear of compute/camera for full indoor/outdoor SLAM.',
+    diff: 'Design 1 completely eliminates LiDAR & roof protrusions in favour of flush integrated front vision + sonar.',
   },
   {
-    param: 'Expandability & Serviceability',
-    cute: 'Compact indoor footprint; remove 4-bolt deck for battery & motor service; optional encoder N20 upgrade',
+    param: 'Serviceability & Ventilation',
+    cute: 'Separate M3 top battery hatch, L/R S-labyrinth dust-baffled service panels, and rear maintenance cover',
     rugged: 'Modular top grid, removable side panels, optional 626-2RS bearing block, IMU/GPS/RTK/arm ready',
-    diff: 'Rugged is architected for full ROS 2 Nav2 autonomy and multi-kg payload growth.',
+    diff: 'Design 1 opens by zone (top battery, side drivers/BMS, rear MCU/power) using M3/M4 brass heat-set inserts.',
   },
   {
-    param: 'Manufacturing Complexity',
-    cute: '13 support-friendly PETG print files (all fit on standard 220 × 220 mm print beds)',
+    param: '3D Printer Target & Materials',
+    cute: 'Anycubic Kobra X (260 × 260 × 260 mm): 16 zero-support PETG / ASA / TPU 95A parts (554.5 g printed)',
     rugged: '17 parts: aluminium rails (330 mm) & motor brackets machined/drilled + PETG/ASA trays & brackets',
-    diff: 'Cute prints rapidly on desktop FDM; Rugged combines metalworking with FDM modules.',
+    diff: 'Every Design 1 component prints flat at Z_min = 0 on Anycubic Kobra X with zero overhang supports.',
   },
 ];
 
@@ -81,11 +81,15 @@ function hydrateVehicleSection(section, vehicleData) {
   // Populate verified header chips
   const chipsEl = section.querySelector('[data-role="verified-chips"]');
   if (chipsEl) {
+    const sketchChip = vehicleData.validation.sketchesDofZero
+      ? `<span class="verified-chip"><strong>${vehicleData.validation.sketchesDofZero}</strong> dof=0 sketches</span>`
+      : '';
     chipsEl.innerHTML = `
       <span class="verified-chip"><strong>${vehicleData.extents_mm[0].toFixed(1)} × ${vehicleData.extents_mm[1].toFixed(1)} × ${vehicleData.extents_mm[2].toFixed(1)}</strong> mm</span>
       <span class="verified-chip"><strong>${vehicleData.validation.pairsChecked}</strong> pairs / <strong>${vehicleData.validation.failures}</strong> interferences</span>
-      <span class="verified-chip"><strong>${vehicleData.validation.printableExports}</strong> manifold exports</span>
-      <span class="verified-chip"><strong>${vehicleData.components.length}</strong> 3D parts</span>
+      ${sketchChip}
+      <span class="verified-chip"><strong>${vehicleData.validation.printableExports}</strong> printable exports</span>
+      <span class="verified-chip"><strong>${vehicleData.components.length}</strong> 3D solids</span>
     `;
   }
 
@@ -140,6 +144,10 @@ function hydrateVehicleSection(section, vehicleData) {
       ? `<p style="margin:0.45rem 0 0;font-size:0.74rem;color:#92400e;background:#fef3c7;padding:0.3rem 0.45rem;border-radius:5px;">Reference hardware clearance envelope from CAD source — not a printable mesh.</p>`
       : '';
 
+    const isSolidCraft = String(vehicleData.masterScad || '').endsWith('.scasm');
+    const cadSourceLabel = isSolidCraft ? 'SolidCraft Part' : 'SCAD Module';
+    const cadSourceVal = isSolidCraft ? `${comp.module}.scprt` : `${comp.module}()`;
+
     inspectorEl.innerHTML = `
       <div class="inspector-title">
         <span>${comp.name}</span>
@@ -148,7 +156,7 @@ function hydrateVehicleSection(section, vehicleData) {
       <div class="inspector-grid">
         <div class="insp-kv"><span>Dimensions (X×Y×Z)</span><strong>${ex.toFixed(1)} × ${ey.toFixed(1)} × ${ez.toFixed(1)} mm</strong></div>
         <div class="insp-kv"><span>CAD Volume</span><strong>${volCm3} cm³</strong></div>
-        <div class="insp-kv"><span>SCAD Module</span><strong>${comp.module}()</strong></div>
+        <div class="insp-kv"><span>${cadSourceLabel}</span><strong>${cadSourceVal}</strong></div>
         <div class="insp-kv"><span>Material / Class</span><strong>${comp.material}</strong></div>
       </div>
       ${envNote}
@@ -215,12 +223,13 @@ function hydrateVehicleSection(section, vehicleData) {
     });
   });
 
-  // View mode buttons (Standard / Open / Exploded)
+  // View mode buttons (Standard / Open / Battery Hatch / Exploded)
   const explodeBar = section.querySelector('[data-role="explode-bar"]');
   const explodeSlider = section.querySelector('[data-role="explode-slider"]');
   const explodePct = section.querySelector('[data-role="explode-pct"]');
   const explodeLabelsCheck = section.querySelector('[data-role="explode-labels"]');
   const openBar = section.querySelector('[data-role="open-bar"]');
+  const batteryBar = section.querySelector('[data-role="battery-bar"]');
 
   section.querySelectorAll('[data-mode]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -231,6 +240,7 @@ function hydrateVehicleSection(section, vehicleData) {
 
       explodeBar.classList.toggle('visible', mode === 'exploded');
       openBar.classList.toggle('visible', mode === 'open');
+      if (batteryBar) batteryBar.classList.toggle('visible', mode === 'battery');
       if (mode === 'exploded') {
         const val = Math.round(viewer.explodeTarget * 100);
         explodeSlider.value = String(val);

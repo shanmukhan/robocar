@@ -1,0 +1,699 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRAME_L",
+        "expression": "146 mm",
+        "comment": "Internal electronics ring-deck length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FRAME_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRAME_W",
+        "expression": "90 mm",
+        "comment": "Internal electronics ring-deck width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FRAME_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRAME_T",
+        "expression": "3.5 mm",
+        "comment": "Electronics frame thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_WELL_L",
+        "expression": "76 mm",
+        "comment": "Central unobstructed battery extraction well length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_WELL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_WELL_W",
+        "expression": "45 mm",
+        "comment": "Central unobstructed battery extraction well width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_WELL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_DarkGrey",
+        "density_g_cm3": 1.27,
+        "color": "#27272a",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.46,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ElecRingSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-FRAME_L/2",
+          "-FRAME_W/2"
+        ],
+        "p1": [
+          "FRAME_L/2",
+          "FRAME_W/2"
+        ],
+        "radius": "ZERO + (2.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BATT_WELL_L/2",
+          "-BATT_WELL_W/2"
+        ],
+        "p1": [
+          "BATT_WELL_L/2",
+          "BATT_WELL_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((43 mm) - (11 mm)/2)",
+          "ZERO + ((-14 mm) - (15 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((43 mm) + (11 mm)/2)",
+          "ZERO + ((-14 mm) + (15 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-62 mm) - (9 mm)/2)",
+          "ZERO + ((-26.5 mm) - (6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-62 mm) + (9 mm)/2)",
+          "ZERO + ((-26.5 mm) + (6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-62 mm) - (9 mm)/2)",
+          "ZERO + ((26.5 mm) - (6 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-62 mm) + (9 mm)/2)",
+          "ZERO + ((26.5 mm) + (6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-33 mm) - (8 mm)/2)",
+          "ZERO + ((-33.5 mm) - (5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-33 mm) + (8 mm)/2)",
+          "ZERO + ((-33.5 mm) + (5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-33 mm) - (8 mm)/2)",
+          "ZERO + ((33.5 mm) - (5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-33 mm) + (8 mm)/2)",
+          "ZERO + ((33.5 mm) + (5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((33 mm) - (8 mm)/2)",
+          "ZERO + ((-33.5 mm) - (5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((33 mm) + (8 mm)/2)",
+          "ZERO + ((-33.5 mm) + (5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((33 mm) - (8 mm)/2)",
+          "ZERO + ((33.5 mm) - (5 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((33 mm) + (8 mm)/2)",
+          "ZERO + ((33.5 mm) + (5 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((58 mm) - (14 mm)/2)",
+          "ZERO + ((27 mm) - (12 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((58 mm) + (14 mm)/2)",
+          "ZERO + ((27 mm) + (12 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-12 mm) - (14 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) - (4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-12 mm) + (14 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) + (4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((12 mm) - (14 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) - (4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((12 mm) + (14 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) + (4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-12 mm) - (14 mm)/2)",
+          "ZERO + (((1)*33.5 mm) - (4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-12 mm) + (14 mm)/2)",
+          "ZERO + (((1)*33.5 mm) + (4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((12 mm) - (14 mm)/2)",
+          "ZERO + (((1)*33.5 mm) - (4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((12 mm) + (14 mm)/2)",
+          "ZERO + (((1)*33.5 mm) + (4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ElecRingExt",
+        "distance": "FRAME_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "InternalElectronicsFrame"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ElecCornerReliefSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*66.5 mm)",
+          "ZERO + ((-1)*43 mm)"
+        ],
+        "p1": [
+          "ZERO + ((-1)*74 mm)",
+          "ZERO + ((-1)*46 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*66.5 mm)",
+          "ZERO + ((1)*43 mm)"
+        ],
+        "p1": [
+          "ZERO + ((-1)*74 mm)",
+          "ZERO + ((1)*46 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*66.5 mm)",
+          "ZERO + ((-1)*43 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*74 mm)",
+          "ZERO + ((-1)*46 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*66.5 mm)",
+          "ZERO + ((1)*43 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*74 mm)",
+          "ZERO + ((1)*46 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ElecCornerReliefCut",
+        "distance": "FRAME_T + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ElecMountHolesSk",
+        "plane": "XY",
+        "offset": "FRAME_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*31 mm)",
+          "ZERO + ((-1)*41.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*70.5 mm)",
+          "ZERO + ((-1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*18 mm)",
+          "ZERO + ((-1)*28 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*18 mm)",
+          "ZERO + ((-1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*31 mm)",
+          "ZERO + ((1)*41.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*70.5 mm)",
+          "ZERO + ((1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*18 mm)",
+          "ZERO + ((1)*28 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*18 mm)",
+          "ZERO + ((1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*31 mm)",
+          "ZERO + ((-1)*41.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*70.5 mm)",
+          "ZERO + ((-1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18 mm)",
+          "ZERO + ((-1)*28 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18 mm)",
+          "ZERO + ((-1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*31 mm)",
+          "ZERO + ((1)*41.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*70.5 mm)",
+          "ZERO + ((1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18 mm)",
+          "ZERO + ((1)*28 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*18 mm)",
+          "ZERO + ((1)*39 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-65 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-65 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (42 mm)",
+          "ZERO + (-28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (42 mm)",
+          "ZERO + (0.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (70 mm)",
+          "ZERO + (-28.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (70 mm)",
+          "ZERO + (0.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-54 mm)",
+          "ZERO + (-16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-54 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-44 mm)",
+          "ZERO + (-16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-44 mm)",
+          "ZERO + (16 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ElecMountHolesCut",
+        "distance": "FRAME_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "InternalElectronicsFrame"
+        ],
+        "material": "PETG_DarkGrey"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "InternalElectronicsFrame",
+        "point": [
+          -50,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-08",
+          "description": "Internal Ring Electronics Frame (Front Camera/Drivers, Side Sponsons, Rear Controller)"
+        }
+      }
+    }
+  ]
+}

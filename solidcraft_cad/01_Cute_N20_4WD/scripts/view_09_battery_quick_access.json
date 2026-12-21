@@ -1,0 +1,18 @@
+{
+  "commands": [
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Battery_Hatch_Lift",
+        "value": 52
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Battery_Vertical_Lift",
+        "value": 34
+      }
+    }
+  ]
+}

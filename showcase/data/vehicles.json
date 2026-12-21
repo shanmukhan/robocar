@@ -4,207 +4,206 @@
   "vehicles": {
     "cute": {
       "id": "cute",
-      "title": "Cute N20 4WD Rover",
-      "subtitle": "150 mm-Class Compact Indoor Autonomous & Teleoperated 4WD Platform",
-      "masterScad": "01_Cute_N20_4WD/cute_rover_complete.scad",
-      "assemblyStl": "01_Cute_N20_4WD/cute_rover_complete.stl",
-      "previewImage": "../01_Cute_N20_4WD/cute_rover_assembled_preview.png",
-      "orthoImage": "../01_Cute_N20_4WD/audit/assembly_dimensions.png",
+      "title": "Design 1 \u2014 Fully Enclosed Rugged 4WD Rover",
+      "subtitle": "Compact Fully Enclosed 4WD Exploration & Inspection Rover (Anycubic Kobra X Printable)",
+      "masterScad": "solidcraft_cad/01_Cute_N20_4WD/cute_rover_assembly.scasm",
+      "assemblyStl": "solidcraft_cad/01_Cute_N20_4WD/exports/stl/cute_rover_assembly.stl",
+      "previewImage": "../solidcraft_cad/01_Cute_N20_4WD/renders/00_front_isometric_exterior.png",
+      "orthoImage": "../solidcraft_cad/01_Cute_N20_4WD/drawings/design1_enclosed_rover_GA_drawing.png",
       "bounds_mm": [
         [
-          -89.0,
-          -68.5,
-          -6.949
+          -91.0,
+          -71.5,
+          -12.0
         ],
         [
-          75.0,
-          68.5,
-          67.0
+          89.0,
+          71.5,
+          60.0
         ]
       ],
       "extents_mm": [
-        164.0,
-        137.0,
-        73.949
+        180.0,
+        143.0,
+        72.0
       ],
-      "groundZ": -6.949,
-      "staticGroundClearance_mm": 6.949,
+      "groundZ": -12.0,
+      "staticGroundClearance_mm": 12.0,
       "nominalDimensions_mm": {
-        "overallLength": 164.0,
-        "overallWidth": 137.0,
-        "overallHeight": 73.95,
-        "chassisLength": 150.0,
-        "chassisWidth": 105.0,
-        "chassisThickness": 4.0,
+        "overallLength": 180.0,
+        "overallWidth": 143.0,
+        "overallHeight": 72.0,
+        "hullLength": 154.0,
+        "hullWidth": 105.0,
+        "hullHeight": 39.5,
         "wheelbase": 104.0,
-        "frontTrack": 123.0,
-        "rearTrack": 123.0,
-        "wheelDiameter": 45.0,
-        "wheelDiameterMeasured": 44.9,
-        "wheelWidth": 14.0,
-        "groundClearanceNominal": 7.0,
-        "groundClearanceStatic": 6.95,
-        "upperDeck": [
-          120.0,
-          98.0,
-          3.0
+        "frontTrack": 127.0,
+        "rearTrack": 127.0,
+        "wheelDiameter": 50.0,
+        "wheelWidth": 16.0,
+        "groundClearanceNominal": 12.0,
+        "groundClearanceStatic": 12.0,
+        "maxBatteryEnvelope": [
+          70.0,
+          40.0,
+          28.0
         ],
-        "batteryCavity": [
-          62.0,
-          32.0,
-          28.6
+        "kobraXBuildVolume": [
+          260.0,
+          260.0,
+          260.0
         ]
       },
       "validation": {
         "pass": true,
-        "printableExports": 13,
-        "placedComponents": 28,
-        "pairsChecked": 378,
-        "booleanTests": 29,
+        "printableExports": 16,
+        "placedComponents": 32,
+        "pairsChecked": 55,
+        "sketchesDofZero": 112,
         "failures": 0
       },
-      "totalModelBytes": 3300452,
+      "totalModelBytes": 30685488,
       "specs": [
         [
-          "Overall Length",
-          "164.0 mm (X: \u221289.0 to +75.0 mm; Chassis: 150.0 mm)"
+          "Overall Envelope (L \u00d7 W \u00d7 H)",
+          "180.0 \u00d7 143.0 \u00d7 72.0 mm (X: \u221291.0..+89.0, Y: \u00b171.5, Z: \u221212.0..+60.0 mm)"
         ],
         [
-          "Overall Width",
-          "137.0 mm (Y: \u221268.5 to +68.5 mm; Chassis: 105.0 mm)"
+          "Enclosed Monocoque Hull",
+          "154.0 \u00d7 105.0 \u00d7 39.5 mm lower hull + angular lofted upper shell (Z = +60.0 mm)"
         ],
         [
-          "Overall Height",
-          "73.95 mm measured (74.0 mm nominal; Z: \u22126.95 to +67.0 mm)"
-        ],
-        [
-          "Wheelbase",
+          "Preserved 4WD Wheelbase",
           "104.0 mm (Front axle X = \u221252.0 mm; Rear axle X = +52.0 mm)"
         ],
         [
-          "Track Width (Front / Rear)",
-          "123.0 mm / 123.0 mm (Wheel midplanes Y = \u00b161.5 mm)"
+          "Preserved Track Width",
+          "127.0 mm center-to-center (Y = \u00b163.5 mm; outer tyre span 143.0 mm)"
         ],
         [
-          "Wheel Diameter \u00d7 Width",
-          "45.0 mm nominal (44.90 mm treaded mesh) \u00d7 14.0 mm"
+          "Wheels & Motor Protection",
+          "\u00d850.0 \u00d7 16.0 mm TPU chevron tyres + \u00d83 mm D-bore hubs + 4 \u00d7 wheel-arch dirt skirts"
         ],
         [
-          "Ground Clearance",
-          "7.0 mm nominal (6.95 mm static tread; ~4.5 mm under M3 nuts)"
+          "Static Ground Clearance",
+          "12.0 mm flush unobstructed underbody (all M3/M4 fastener heads recessed)"
         ],
         [
-          "Chassis Material",
-          "PETG 3D-printed prototype (PLA indoor / TPU optional bumper)"
-        ],
-        [
-          "Motor Type",
-          "4 \u00d7 N20 geared DC motors (generic envelope; exact SKU unverified)"
-        ],
-        [
-          "Motor Drivers",
-          "2 \u00d7 DRV8833 dual H-bridge (planned; carrier footprints unverified)"
+          "Enclosure & Maintenance Panels",
+          "Removable upper shell (4\u00d7M3) + top battery hatch (4\u00d7M3) + L/R service panels + rear cover"
         ],
         [
           "Battery Compartment",
-          "62.0 \u00d7 32.0 mm clear tray, 28.6 mm height to deck (2S 7.4 V Li-ion/LiPo planned)"
+          "Central low-CoG flat platform (Z = 6.8 mm; up to 70 \u00d7 40 \u00d7 28 mm pack + 16 mm strap)"
         ],
         [
-          "Charging Interface",
-          "Rear-right USB-C 2S cradle (SoBotz SBTZ00017 39 \u00d7 18 \u00d7 6.3 mm envelope)"
+          "Front Integrated Sensors",
+          "1 \u00d7 central recessed camera behind 29 \u00d7 10.6 mm clear window + 2 \u00d7 L/R bumper ultrasonics"
         ],
         [
-          "Controller",
-          "ESP32-S3 (generic 58 \u00d7 32 mm carrier; exact board SKU unverified)"
+          "LiDAR Provisions",
+          "Completely removed (clean flush roof \u2014 zero LiDAR mast, platform, or mounting holes)"
         ],
         [
-          "Sensors & Vision",
-          "Forward camera bracket + 3 \u00d7 VL53L0X ToF front bar"
+          "Rear Enclosure Panel",
+          "Recessed power rocker switch guard + XT30/DC charge shroud + USB-C port + dust louvers"
         ],
         [
-          "Drive Configuration",
-          "4WD differential / skid-steer direct drive"
+          "Target 3D Printer",
+          "Anycubic Kobra X (260 \u00d7 260 \u00d7 260 mm build volume; largest part 154 \u00d7 107 \u00d7 39.8 mm)"
+        ],
+        [
+          "FDM Materials & Mass",
+          "PETG hull/mounts + ASA exterior panels + TPU 95A bumpers/tyres (554.5 g printed / 746.2 g total)"
+        ],
+        [
+          "Centre of Gravity & Stability",
+          "CoG [\u22122.02, \u22120.14, +19.58] mm (31.58 mm above ground; 49.98 mm tip-over margin)"
+        ],
+        [
+          "CAD & Kinematic Validation",
+          "112/112 sketches dof=0 \u00b7 0 B-Rep overlaps \u00b7 360\u00b0 wheel sweep & top battery lift clear"
         ]
       ],
       "dimensions": [
         {
           "id": "length",
           "label": "Length",
-          "value": "164.0 mm",
+          "value": "180.0 mm",
           "category": "overall",
           "start": [
-            -89.0,
-            -94.0,
-            -6.95
+            -91.0,
+            -96.0,
+            -12.0
           ],
           "end": [
-            75.0,
-            -94.0,
-            -6.95
+            89.0,
+            -96.0,
+            -12.0
           ],
           "extStart": [
-            -89.0,
-            -55.0,
-            -6.95
+            -91.0,
+            -53.5,
+            -12.0
           ],
           "extEnd": [
-            75.0,
-            -52.5,
-            -6.95
+            89.0,
+            -53.5,
+            -12.0
           ],
           "defaultOn": true
         },
         {
           "id": "width",
           "label": "Width",
-          "value": "137.0 mm",
+          "value": "143.0 mm",
           "category": "overall",
           "start": [
-            104.0,
-            -68.5,
-            -6.95
+            114.0,
+            -71.5,
+            -12.0
           ],
           "end": [
-            104.0,
-            68.5,
-            -6.95
+            114.0,
+            71.5,
+            -12.0
           ],
           "extStart": [
-            75.0,
-            -68.5,
-            -6.95
+            89.0,
+            -71.5,
+            -12.0
           ],
           "extEnd": [
-            75.0,
-            68.5,
-            -6.95
+            89.0,
+            71.5,
+            -12.0
           ],
           "defaultOn": true
         },
         {
           "id": "height",
           "label": "Height",
-          "value": "73.95 mm",
+          "value": "72.0 mm",
           "category": "overall",
           "start": [
-            -116.0,
+            -118.0,
             0.0,
-            -6.95
+            -12.0
           ],
           "end": [
-            -116.0,
+            -118.0,
             0.0,
-            67.0
+            60.0
           ],
           "extStart": [
-            -89.0,
+            -91.0,
             0.0,
-            -6.95
+            -12.0
           ],
           "extEnd": [
-            -60.0,
+            -72.0,
             0.0,
-            67.0
+            60.0
           ],
           "defaultOn": true
         },
@@ -216,48 +215,48 @@
           "start": [
             -52.0,
             96.0,
-            15.5
+            13.0
           ],
           "end": [
             52.0,
             96.0,
-            15.5
+            13.0
           ],
           "extStart": [
             -52.0,
-            68.5,
-            15.5
+            71.5,
+            13.0
           ],
           "extEnd": [
             52.0,
-            68.5,
-            15.5
+            71.5,
+            13.0
           ],
           "defaultOn": true
         },
         {
           "id": "front_track",
           "label": "Front Track",
-          "value": "123.0 mm",
+          "value": "127.0 mm",
           "category": "drivetrain",
           "start": [
             -52.0,
-            -61.5,
-            76.0
+            -63.5,
+            72.0
           ],
           "end": [
             -52.0,
-            61.5,
-            76.0
+            63.5,
+            72.0
           ],
           "extStart": [
             -52.0,
-            -61.5,
+            -63.5,
             38.0
           ],
           "extEnd": [
             -52.0,
-            61.5,
+            63.5,
             38.0
           ],
           "defaultOn": false
@@ -265,26 +264,26 @@
         {
           "id": "rear_track",
           "label": "Rear Track",
-          "value": "123.0 mm",
+          "value": "127.0 mm",
           "category": "drivetrain",
           "start": [
             52.0,
-            -61.5,
-            76.0
+            -63.5,
+            72.0
           ],
           "end": [
             52.0,
-            61.5,
-            76.0
+            63.5,
+            72.0
           ],
           "extStart": [
             52.0,
-            -61.5,
+            -63.5,
             38.0
           ],
           "extEnd": [
             52.0,
-            61.5,
+            63.5,
             38.0
           ],
           "defaultOn": false
@@ -292,26 +291,26 @@
         {
           "id": "wheel_dia",
           "label": "Wheel \u00d8",
-          "value": "45.0 mm (44.90)",
+          "value": "50.0 mm",
           "category": "component",
           "start": [
             52.0,
-            84.0,
-            -6.95
+            86.0,
+            -12.0
           ],
           "end": [
             52.0,
-            84.0,
+            86.0,
             38.0
           ],
           "extStart": [
             52.0,
-            68.5,
-            -6.95
+            71.5,
+            -12.0
           ],
           "extEnd": [
             52.0,
-            68.5,
+            71.5,
             38.0
           ],
           "defaultOn": false
@@ -319,22 +318,22 @@
         {
           "id": "clearance",
           "label": "Clearance",
-          "value": "7.0 mm (6.95)",
+          "value": "12.0 mm",
           "category": "drivetrain",
           "start": [
             0.0,
-            -76.0,
-            -6.95
+            -82.0,
+            -12.0
           ],
           "end": [
             0.0,
-            -76.0,
+            -82.0,
             0.0
           ],
           "extStart": [
             0.0,
             -52.5,
-            -6.95
+            -12.0
           ],
           "extEnd": [
             0.0,
@@ -348,1234 +347,1602 @@
         {
           "id": "cute_comp_00",
           "index": 0,
-          "name": "Base Chassis Plate",
-          "module": "base_plate",
-          "group": "Chassis",
-          "material": "PETG (3D Printed)",
-          "color": "#eab308",
-          "roughness": 0.35,
-          "metalness": 0.15,
+          "name": "Enclosed Lower Monocoque Hull",
+          "module": "enclosed_lower_hull",
+          "group": "Enclosed Chassis",
+          "material": "PETG (Structural Hull \u00b7 Kobra X)",
+          "color": "#22262e",
+          "roughness": 0.56,
+          "metalness": 0.08,
+          "opacity": 1.0,
           "explode": [
             0,
             0,
-            -24
+            -22
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_00.stl",
           "bounds_mm": [
             [
-              -75.0,
+              -77.0,
               -52.5,
               0.0
             ],
             [
-              75.0,
+              77.0,
               52.5,
-              4.0
+              39.5
             ]
           ],
           "extents_mm": [
-            150.0,
+            154.0,
             105.0,
-            4.0
+            39.5
           ],
           "center_mm": [
             0.0,
             0.0,
-            2.0
+            19.75
           ],
-          "triangles": 10624,
-          "volume_mm3": 59103.17,
-          "bytes": 531284
+          "triangles": 65492,
+          "volume_mm3": 115616.6,
+          "bytes": 3274684
         },
         {
           "id": "cute_comp_01",
           "index": 1,
-          "name": "Motor Mount (Front-Left)",
-          "module": "n20_motor_mount",
+          "name": "N20 Saddle Clamp Bracket (Front-Left)",
+          "module": "n20_motor_bracket",
           "group": "Drivetrain",
-          "material": "PETG (3D Printed)",
-          "color": "#ca8a04",
-          "roughness": 0.4,
-          "metalness": 0.12,
+          "material": "PETG (Heat-Set M3 Clamp)",
+          "color": "#4b5563",
+          "roughness": 0.44,
+          "metalness": 0.16,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            -12,
-            -14
+            -8,
+            -14,
+            -13
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_01.stl",
           "bounds_mm": [
             [
-              -68.0,
-              -54.0,
+              -66.5,
+              -53.5,
               4.0
             ],
             [
-              -36.0,
-              -19.1,
-              18.5
+              -37.5,
+              -24.3,
+              19.5
             ]
           ],
           "extents_mm": [
-            32.0,
-            34.9,
-            14.5
+            29.0,
+            29.2,
+            15.5
           ],
           "center_mm": [
             -52.0,
-            -36.55,
-            11.25
+            -38.9,
+            11.75
           ],
-          "triangles": 1508,
-          "volume_mm3": 6987.96,
-          "bytes": 75484
+          "triangles": 9046,
+          "volume_mm3": 5149.45,
+          "bytes": 452384
         },
         {
           "id": "cute_comp_02",
           "index": 2,
-          "name": "Motor Mount (Rear-Left)",
-          "module": "n20_motor_mount",
+          "name": "N20 Saddle Clamp Bracket (Rear-Left)",
+          "module": "n20_motor_bracket",
           "group": "Drivetrain",
-          "material": "PETG (3D Printed)",
-          "color": "#ca8a04",
-          "roughness": 0.4,
-          "metalness": 0.12,
+          "material": "PETG (Heat-Set M3 Clamp)",
+          "color": "#4b5563",
+          "roughness": 0.44,
+          "metalness": 0.16,
+          "opacity": 1.0,
           "explode": [
-            10,
-            -12,
-            -14
+            8,
+            -14,
+            -13
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_02.stl",
           "bounds_mm": [
             [
-              36.0,
-              -54.0,
+              37.5,
+              -53.5,
               4.0
             ],
             [
-              68.0,
-              -19.1,
-              18.5
+              66.5,
+              -24.3,
+              19.5
             ]
           ],
           "extents_mm": [
-            32.0,
-            34.9,
-            14.5
+            29.0,
+            29.2,
+            15.5
           ],
           "center_mm": [
             52.0,
-            -36.55,
-            11.25
+            -38.9,
+            11.75
           ],
-          "triangles": 1508,
-          "volume_mm3": 6987.96,
-          "bytes": 75484
+          "triangles": 9046,
+          "volume_mm3": 5149.45,
+          "bytes": 452384
         },
         {
           "id": "cute_comp_03",
           "index": 3,
-          "name": "Motor Mount (Front-Right)",
-          "module": "n20_motor_mount",
+          "name": "N20 Saddle Clamp Bracket (Front-Right)",
+          "module": "n20_motor_bracket",
           "group": "Drivetrain",
-          "material": "PETG (3D Printed)",
-          "color": "#ca8a04",
-          "roughness": 0.4,
-          "metalness": 0.12,
+          "material": "PETG (Heat-Set M3 Clamp)",
+          "color": "#4b5563",
+          "roughness": 0.44,
+          "metalness": 0.16,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            12,
-            -14
+            -8,
+            14,
+            -13
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_03.stl",
           "bounds_mm": [
             [
-              -68.0,
-              19.1,
+              -66.5,
+              24.3,
               4.0
             ],
             [
-              -36.0,
-              54.0,
-              18.5
+              -37.5,
+              53.5,
+              19.5
             ]
           ],
           "extents_mm": [
-            32.0,
-            34.9,
-            14.5
+            29.0,
+            29.2,
+            15.5
           ],
           "center_mm": [
             -52.0,
-            36.55,
-            11.25
+            38.9,
+            11.75
           ],
-          "triangles": 1508,
-          "volume_mm3": 6987.96,
-          "bytes": 75484
+          "triangles": 9046,
+          "volume_mm3": 5149.45,
+          "bytes": 452384
         },
         {
           "id": "cute_comp_04",
           "index": 4,
-          "name": "Motor Mount (Rear-Right)",
-          "module": "n20_motor_mount",
+          "name": "N20 Saddle Clamp Bracket (Rear-Right)",
+          "module": "n20_motor_bracket",
           "group": "Drivetrain",
-          "material": "PETG (3D Printed)",
-          "color": "#ca8a04",
-          "roughness": 0.4,
-          "metalness": 0.12,
+          "material": "PETG (Heat-Set M3 Clamp)",
+          "color": "#4b5563",
+          "roughness": 0.44,
+          "metalness": 0.16,
+          "opacity": 1.0,
           "explode": [
-            10,
-            12,
-            -14
+            8,
+            14,
+            -13
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_04.stl",
           "bounds_mm": [
             [
-              36.0,
-              19.1,
+              37.5,
+              24.3,
               4.0
             ],
             [
-              68.0,
-              54.0,
-              18.5
+              66.5,
+              53.5,
+              19.5
             ]
           ],
           "extents_mm": [
-            32.0,
-            34.9,
-            14.5
+            29.0,
+            29.2,
+            15.5
           ],
           "center_mm": [
             52.0,
-            36.55,
-            11.25
+            38.9,
+            11.75
           ],
-          "triangles": 1508,
-          "volume_mm3": 6987.96,
-          "bytes": 75484
+          "triangles": 9046,
+          "volume_mm3": 5149.45,
+          "bytes": 452384
         },
         {
           "id": "cute_comp_05",
           "index": 5,
-          "name": "N20 Motor Envelope (Front-Left)",
-          "module": "motor_envelope",
+          "name": "12V N20 Geared DC Motor (Front-Left)",
+          "module": "n20_motor_ref",
           "group": "Drivetrain (Envelope)",
-          "material": "Generic Hardware Envelope",
+          "material": "12V N20 Hardware Reference",
           "color": "#94a3b8",
-          "roughness": 0.25,
-          "metalness": 0.78,
+          "roughness": 0.26,
+          "metalness": 0.8,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            -12,
+            -8,
+            -14,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": true,
           "modelPath": "models/cute/component_05.stl",
           "bounds_mm": [
             [
               -58.0,
-              -60.5,
-              9.5
+              -61.0,
+              8.0
             ],
             [
               -46.0,
-              -21.5,
-              21.5
+              -26.5,
+              18.0
             ]
           ],
           "extents_mm": [
             12.0,
-            39.0,
-            12.0
+            34.5,
+            10.0
           ],
           "center_mm": [
             -52.0,
-            -41.0,
-            15.5
+            -43.75,
+            13.0
           ],
-          "triangles": 412,
-          "volume_mm3": 3920.51,
-          "bytes": 20684
+          "triangles": 5260,
+          "volume_mm3": 3066.45,
+          "bytes": 263084
         },
         {
           "id": "cute_comp_06",
           "index": 6,
-          "name": "N20 Motor Envelope (Rear-Left)",
-          "module": "motor_envelope",
+          "name": "12V N20 Geared DC Motor (Rear-Left)",
+          "module": "n20_motor_ref",
           "group": "Drivetrain (Envelope)",
-          "material": "Generic Hardware Envelope",
+          "material": "12V N20 Hardware Reference",
           "color": "#94a3b8",
-          "roughness": 0.25,
-          "metalness": 0.78,
+          "roughness": 0.26,
+          "metalness": 0.8,
+          "opacity": 1.0,
           "explode": [
-            10,
-            -12,
+            8,
+            -14,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": true,
           "modelPath": "models/cute/component_06.stl",
           "bounds_mm": [
             [
               46.0,
-              -60.5,
-              9.5
+              -61.0,
+              8.0
             ],
             [
               58.0,
-              -21.5,
-              21.5
+              -26.5,
+              18.0
             ]
           ],
           "extents_mm": [
             12.0,
-            39.0,
-            12.0
+            34.5,
+            10.0
           ],
           "center_mm": [
             52.0,
-            -41.0,
-            15.5
+            -43.75,
+            13.0
           ],
-          "triangles": 412,
-          "volume_mm3": 3920.51,
-          "bytes": 20684
+          "triangles": 5260,
+          "volume_mm3": 3066.45,
+          "bytes": 263084
         },
         {
           "id": "cute_comp_07",
           "index": 7,
-          "name": "N20 Motor Envelope (Front-Right)",
-          "module": "motor_envelope",
+          "name": "12V N20 Geared DC Motor (Front-Right)",
+          "module": "n20_motor_ref",
           "group": "Drivetrain (Envelope)",
-          "material": "Generic Hardware Envelope",
+          "material": "12V N20 Hardware Reference",
           "color": "#94a3b8",
-          "roughness": 0.25,
-          "metalness": 0.78,
+          "roughness": 0.26,
+          "metalness": 0.8,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            12,
+            -8,
+            14,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": true,
           "modelPath": "models/cute/component_07.stl",
           "bounds_mm": [
             [
               -58.0,
-              21.5,
-              9.5
+              26.5,
+              8.0
             ],
             [
               -46.0,
-              60.5,
-              21.5
+              61.0,
+              18.0
             ]
           ],
           "extents_mm": [
             12.0,
-            39.0,
-            12.0
+            34.5,
+            10.0
           ],
           "center_mm": [
             -52.0,
-            41.0,
-            15.5
+            43.75,
+            13.0
           ],
-          "triangles": 412,
-          "volume_mm3": 3920.51,
-          "bytes": 20684
+          "triangles": 5260,
+          "volume_mm3": 3066.45,
+          "bytes": 263084
         },
         {
           "id": "cute_comp_08",
           "index": 8,
-          "name": "N20 Motor Envelope (Rear-Right)",
-          "module": "motor_envelope",
+          "name": "12V N20 Geared DC Motor (Rear-Right)",
+          "module": "n20_motor_ref",
           "group": "Drivetrain (Envelope)",
-          "material": "Generic Hardware Envelope",
+          "material": "12V N20 Hardware Reference",
           "color": "#94a3b8",
-          "roughness": 0.25,
-          "metalness": 0.78,
+          "roughness": 0.26,
+          "metalness": 0.8,
+          "opacity": 1.0,
           "explode": [
-            10,
-            12,
+            8,
+            14,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": true,
           "modelPath": "models/cute/component_08.stl",
           "bounds_mm": [
             [
               46.0,
-              21.5,
-              9.5
+              26.5,
+              8.0
             ],
             [
               58.0,
-              60.5,
-              21.5
+              61.0,
+              18.0
             ]
           ],
           "extents_mm": [
             12.0,
-            39.0,
-            12.0
+            34.5,
+            10.0
           ],
           "center_mm": [
             52.0,
-            41.0,
-            15.5
+            43.75,
+            13.0
           ],
-          "triangles": 412,
-          "volume_mm3": 3920.51,
-          "bytes": 20684
+          "triangles": 5260,
+          "volume_mm3": 3066.45,
+          "bytes": 263084
         },
         {
           "id": "cute_comp_09",
           "index": 9,
-          "name": "Wheel (Front-Left)",
-          "module": "wheel",
+          "name": "\u00d83 mm D-Bore Wheel Hub (Front-Left)",
+          "module": "wheel_hub",
           "group": "Wheels & Hubs",
-          "material": "PETG / Rubber Tyre",
-          "color": "#1e293b",
-          "roughness": 0.82,
-          "metalness": 0.08,
+          "material": "PETG (M3 Radial Set-Screw Hub)",
+          "color": "#52525b",
+          "roughness": 0.4,
+          "metalness": 0.22,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            -54,
+            -8,
+            -46,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_09.stl",
           "bounds_mm": [
             [
-              -74.449,
-              -68.5,
-              -6.949
+              -67.0,
+              -66.0,
+              -2.0
             ],
             [
-              -29.551,
-              -54.5,
-              37.949
+              -37.0,
+              -55.5,
+              28.0
             ]
           ],
           "extents_mm": [
-            44.8981,
-            14.0,
-            44.8981
+            30.0,
+            10.5,
+            30.0
           ],
           "center_mm": [
             -52.0,
-            -61.5,
-            15.5
+            -60.75,
+            13.0
           ],
-          "triangles": 3168,
-          "volume_mm3": 13781.72,
-          "bytes": 158484
+          "triangles": 25942,
+          "volume_mm3": 5686.33,
+          "bytes": 1297184
         },
         {
           "id": "cute_comp_10",
           "index": 10,
-          "name": "Wheel (Rear-Left)",
-          "module": "wheel",
+          "name": "\u00d83 mm D-Bore Wheel Hub (Rear-Left)",
+          "module": "wheel_hub",
           "group": "Wheels & Hubs",
-          "material": "PETG / Rubber Tyre",
-          "color": "#1e293b",
-          "roughness": 0.82,
-          "metalness": 0.08,
+          "material": "PETG (M3 Radial Set-Screw Hub)",
+          "color": "#52525b",
+          "roughness": 0.4,
+          "metalness": 0.22,
+          "opacity": 1.0,
           "explode": [
-            10,
-            -54,
+            8,
+            -46,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_10.stl",
           "bounds_mm": [
             [
-              29.551,
-              -68.5,
-              -6.949
+              37.0,
+              -66.0,
+              -2.0
             ],
             [
-              74.449,
-              -54.5,
-              37.949
+              67.0,
+              -55.5,
+              28.0
             ]
           ],
           "extents_mm": [
-            44.8981,
-            14.0,
-            44.8981
+            30.0,
+            10.5,
+            30.0
           ],
           "center_mm": [
             52.0,
-            -61.5,
-            15.5
+            -60.75,
+            13.0
           ],
-          "triangles": 3168,
-          "volume_mm3": 13781.72,
-          "bytes": 158484
+          "triangles": 25942,
+          "volume_mm3": 5686.33,
+          "bytes": 1297184
         },
         {
           "id": "cute_comp_11",
           "index": 11,
-          "name": "Wheel (Front-Right)",
-          "module": "wheel",
+          "name": "\u00d83 mm D-Bore Wheel Hub (Front-Right)",
+          "module": "wheel_hub",
           "group": "Wheels & Hubs",
-          "material": "PETG / Rubber Tyre",
-          "color": "#1e293b",
-          "roughness": 0.82,
-          "metalness": 0.08,
+          "material": "PETG (M3 Radial Set-Screw Hub)",
+          "color": "#52525b",
+          "roughness": 0.4,
+          "metalness": 0.22,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            54,
+            -8,
+            46,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_11.stl",
           "bounds_mm": [
             [
-              -74.449,
-              54.5,
-              -6.949
+              -67.0,
+              55.5,
+              -2.0
             ],
             [
-              -29.551,
-              68.5,
-              37.949
+              -37.0,
+              66.0,
+              28.0
             ]
           ],
           "extents_mm": [
-            44.8981,
-            14.0,
-            44.8981
+            30.0,
+            10.5,
+            30.0
           ],
           "center_mm": [
             -52.0,
-            61.5,
-            15.5
+            60.75,
+            13.0
           ],
-          "triangles": 3168,
-          "volume_mm3": 13781.72,
-          "bytes": 158484
+          "triangles": 25942,
+          "volume_mm3": 5686.33,
+          "bytes": 1297184
         },
         {
           "id": "cute_comp_12",
           "index": 12,
-          "name": "Wheel (Rear-Right)",
-          "module": "wheel",
+          "name": "\u00d83 mm D-Bore Wheel Hub (Rear-Right)",
+          "module": "wheel_hub",
           "group": "Wheels & Hubs",
-          "material": "PETG / Rubber Tyre",
-          "color": "#1e293b",
-          "roughness": 0.82,
-          "metalness": 0.08,
+          "material": "PETG (M3 Radial Set-Screw Hub)",
+          "color": "#52525b",
+          "roughness": 0.4,
+          "metalness": 0.22,
+          "opacity": 1.0,
           "explode": [
-            10,
-            54,
+            8,
+            46,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_12.stl",
           "bounds_mm": [
             [
-              29.551,
-              54.5,
-              -6.949
+              37.0,
+              55.5,
+              -2.0
             ],
             [
-              74.449,
-              68.5,
-              37.949
+              67.0,
+              66.0,
+              28.0
             ]
           ],
           "extents_mm": [
-            44.8981,
-            14.0,
-            44.8981
+            30.0,
+            10.5,
+            30.0
           ],
           "center_mm": [
             52.0,
-            61.5,
-            15.5
+            60.75,
+            13.0
           ],
-          "triangles": 3168,
-          "volume_mm3": 13781.72,
-          "bytes": 158484
+          "triangles": 25942,
+          "volume_mm3": 5686.33,
+          "bytes": 1297184
         },
         {
           "id": "cute_comp_13",
           "index": 13,
-          "name": "Wheel Hub Adapter (Front-Left)",
-          "module": "wheel_hub_adapter",
+          "name": "\u00d850 \u00d7 16 mm Rugged Tyre (Front-Left)",
+          "module": "wheel_tyre",
           "group": "Wheels & Hubs",
-          "material": "PETG (3D Printed)",
-          "color": "#d97706",
-          "roughness": 0.35,
-          "metalness": 0.35,
+          "material": "TPU 95A (12-Lug Chevron Tread)",
+          "color": "#181c22",
+          "roughness": 0.78,
+          "metalness": 0.06,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            -32,
+            -8,
+            -78,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_13.stl",
           "bounds_mm": [
             [
-              -67.0,
-              -64.5,
-              0.5
+              -77.0,
+              -71.5,
+              -12.0
             ],
             [
-              -37.0,
-              -54.5,
-              30.5
+              -27.0,
+              -55.5,
+              38.0
             ]
           ],
           "extents_mm": [
-            30.0,
-            10.0,
-            30.0
+            50.0,
+            16.0,
+            50.0
           ],
           "center_mm": [
             -52.0,
-            -59.5,
-            15.5
+            -63.5,
+            13.0
           ],
-          "triangles": 3434,
-          "volume_mm3": 5811.64,
-          "bytes": 171784
+          "triangles": 45796,
+          "volume_mm3": 21495.1,
+          "bytes": 2289884
         },
         {
           "id": "cute_comp_14",
           "index": 14,
-          "name": "Wheel Hub Adapter (Rear-Left)",
-          "module": "wheel_hub_adapter",
+          "name": "\u00d850 \u00d7 16 mm Rugged Tyre (Rear-Left)",
+          "module": "wheel_tyre",
           "group": "Wheels & Hubs",
-          "material": "PETG (3D Printed)",
-          "color": "#d97706",
-          "roughness": 0.35,
-          "metalness": 0.35,
+          "material": "TPU 95A (12-Lug Chevron Tread)",
+          "color": "#181c22",
+          "roughness": 0.78,
+          "metalness": 0.06,
+          "opacity": 1.0,
           "explode": [
-            10,
-            -32,
+            8,
+            -78,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_14.stl",
           "bounds_mm": [
             [
-              37.0,
-              -64.5,
-              0.5
+              27.0,
+              -71.5,
+              -12.0
             ],
             [
-              67.0,
-              -54.5,
-              30.5
+              77.0,
+              -55.5,
+              38.0
             ]
           ],
           "extents_mm": [
-            30.0,
-            10.0,
-            30.0
+            50.0,
+            16.0,
+            50.0
           ],
           "center_mm": [
             52.0,
-            -59.5,
-            15.5
+            -63.5,
+            13.0
           ],
-          "triangles": 3434,
-          "volume_mm3": 5811.64,
-          "bytes": 171784
+          "triangles": 45796,
+          "volume_mm3": 21495.1,
+          "bytes": 2289884
         },
         {
           "id": "cute_comp_15",
           "index": 15,
-          "name": "Wheel Hub Adapter (Front-Right)",
-          "module": "wheel_hub_adapter",
+          "name": "\u00d850 \u00d7 16 mm Rugged Tyre (Front-Right)",
+          "module": "wheel_tyre",
           "group": "Wheels & Hubs",
-          "material": "PETG (3D Printed)",
-          "color": "#d97706",
-          "roughness": 0.35,
-          "metalness": 0.35,
+          "material": "TPU 95A (12-Lug Chevron Tread)",
+          "color": "#181c22",
+          "roughness": 0.78,
+          "metalness": 0.06,
+          "opacity": 1.0,
           "explode": [
-            -10,
-            32,
+            -8,
+            78,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_15.stl",
           "bounds_mm": [
             [
-              -67.0,
-              54.5,
-              0.5
+              -77.0,
+              55.5,
+              -12.0
             ],
             [
-              -37.0,
-              64.5,
-              30.5
+              -27.0,
+              71.5,
+              38.0
             ]
           ],
           "extents_mm": [
-            30.0,
-            10.0,
-            30.0
+            50.0,
+            16.0,
+            50.0
           ],
           "center_mm": [
             -52.0,
-            59.5,
-            15.5
+            63.5,
+            13.0
           ],
-          "triangles": 3434,
-          "volume_mm3": 5811.64,
-          "bytes": 171784
+          "triangles": 45796,
+          "volume_mm3": 21495.1,
+          "bytes": 2289884
         },
         {
           "id": "cute_comp_16",
           "index": 16,
-          "name": "Wheel Hub Adapter (Rear-Right)",
-          "module": "wheel_hub_adapter",
+          "name": "\u00d850 \u00d7 16 mm Rugged Tyre (Rear-Right)",
+          "module": "wheel_tyre",
           "group": "Wheels & Hubs",
-          "material": "PETG (3D Printed)",
-          "color": "#d97706",
-          "roughness": 0.35,
-          "metalness": 0.35,
+          "material": "TPU 95A (12-Lug Chevron Tread)",
+          "color": "#181c22",
+          "roughness": 0.78,
+          "metalness": 0.06,
+          "opacity": 1.0,
           "explode": [
-            10,
-            32,
+            8,
+            78,
             0
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_16.stl",
           "bounds_mm": [
             [
-              37.0,
-              54.5,
-              0.5
+              27.0,
+              55.5,
+              -12.0
             ],
             [
-              67.0,
-              64.5,
-              30.5
+              77.0,
+              71.5,
+              38.0
             ]
           ],
           "extents_mm": [
-            30.0,
-            10.0,
-            30.0
+            50.0,
+            16.0,
+            50.0
           ],
           "center_mm": [
             52.0,
-            59.5,
-            15.5
+            63.5,
+            13.0
           ],
-          "triangles": 3434,
-          "volume_mm3": 5811.64,
-          "bytes": 171784
+          "triangles": 45796,
+          "volume_mm3": 21495.1,
+          "bytes": 2289884
         },
         {
           "id": "cute_comp_17",
           "index": 17,
-          "name": "Lower Battery Tray",
-          "module": "battery_tray",
-          "group": "Power",
-          "material": "PETG (3D Printed)",
-          "color": "#ea580c",
-          "roughness": 0.42,
-          "metalness": 0.12,
+          "name": "Central Low-CoG Battery Platform",
+          "module": "battery_platform",
+          "group": "Battery Compartment",
+          "material": "PETG (16 mm Strap Slots)",
+          "color": "#3f3f46",
+          "roughness": 0.46,
+          "metalness": 0.1,
+          "opacity": 1.0,
           "explode": [
             0,
             0,
-            8
+            2
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_17.stl",
           "bounds_mm": [
             [
-              -45.0,
-              -21.0,
+              -37.0,
+              -21.5,
               4.0
             ],
             [
-              45.0,
-              21.0,
-              11.0
+              37.0,
+              21.5,
+              9.5
             ]
           ],
           "extents_mm": [
-            90.0,
-            42.0,
-            7.0
+            74.0,
+            43.0,
+            5.5
           ],
           "center_mm": [
             0.0,
             0.0,
-            7.5
+            6.75
           ],
-          "triangles": 3416,
-          "volume_mm3": 11763.46,
-          "bytes": 170884
+          "triangles": 9072,
+          "volume_mm3": 6440.69,
+          "bytes": 453684
         },
         {
           "id": "cute_comp_18",
           "index": 18,
-          "name": "Upper Electronics Deck",
-          "module": "top_deck",
-          "group": "Upper Deck",
-          "material": "PETG (3D Printed)",
-          "color": "#facc15",
-          "roughness": 0.35,
-          "metalness": 0.15,
+          "name": "Adaptable Flat Battery Pack (Ref)",
+          "module": "battery_pack_ref",
+          "group": "Battery (Envelope)",
+          "material": "Flat Rechargeable Pack Envelope",
+          "color": "#0284c7",
+          "roughness": 0.36,
+          "metalness": 0.2,
+          "opacity": 1.0,
           "explode": [
             0,
             0,
-            42
+            26
           ],
-          "openHide": true,
-          "isEnvelope": false,
+          "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            36
+          ],
+          "isEnvelope": true,
           "modelPath": "models/cute/component_18.stl",
           "bounds_mm": [
             [
-              -60.0,
-              -49.0,
-              38.0
+              -33.0,
+              -18.0,
+              6.8
             ],
             [
-              60.0,
-              49.0,
-              41.0
+              33.0,
+              18.0,
+              24.8
             ]
           ],
           "extents_mm": [
-            120.0,
-            98.0,
-            3.0
+            66.0,
+            36.0,
+            18.0
           ],
           "center_mm": [
             0.0,
             0.0,
-            39.5
+            15.8
           ],
-          "triangles": 5852,
-          "volume_mm3": 33826.4,
-          "bytes": 292684
+          "triangles": 4598,
+          "volume_mm3": 42671.43,
+          "bytes": 229984
         },
         {
           "id": "cute_comp_19",
           "index": 19,
-          "name": "Deck Standoff (Front-Left)",
-          "module": "standoff",
-          "group": "Chassis",
-          "material": "PETG / Nylon Spacer",
-          "color": "#a16207",
-          "roughness": 0.4,
-          "metalness": 0.25,
+          "name": "Internal Ring Electronics Frame",
+          "module": "internal_electronics_frame",
+          "group": "Electronics Compartment",
+          "material": "PETG (76 \u00d7 45 mm Battery Chimney)",
+          "color": "#334155",
+          "roughness": 0.45,
+          "metalness": 0.12,
+          "opacity": 1.0,
           "explode": [
-            -8,
-            -6,
-            18
+            0,
+            0,
+            22
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_19.stl",
           "bounds_mm": [
             [
-              -54.0,
-              -18.0,
-              4.0
+              -73.0,
+              -45.0,
+              22.5
             ],
             [
-              -46.0,
-              -10.0,
-              38.0
+              73.0,
+              45.0,
+              26.0
             ]
           ],
           "extents_mm": [
-            8.0,
-            8.0,
-            34.0
+            146.0,
+            90.0,
+            3.5
           ],
           "center_mm": [
-            -50.0,
-            -14.0,
-            21.0
+            0.0,
+            0.0,
+            24.25
           ],
-          "triangles": 768,
-          "volume_mm3": 1399.33,
-          "bytes": 38484
+          "triangles": 23248,
+          "volume_mm3": 30150.42,
+          "bytes": 1162484
         },
         {
           "id": "cute_comp_20",
           "index": 20,
-          "name": "Deck Standoff (Front-Right)",
-          "module": "standoff",
-          "group": "Chassis",
-          "material": "PETG / Nylon Spacer",
-          "color": "#a16207",
-          "roughness": 0.4,
-          "metalness": 0.25,
+          "name": "Recessed Front Camera Bracket",
+          "module": "front_camera_mount",
+          "group": "Sensors & Electronics",
+          "material": "PETG (Vibration-Isolated M2/M3)",
+          "color": "#475569",
+          "roughness": 0.42,
+          "metalness": 0.14,
+          "opacity": 1.0,
           "explode": [
-            -8,
-            6,
-            18
+            -14,
+            0,
+            36
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_20.stl",
           "bounds_mm": [
             [
-              -54.0,
-              10.0,
-              4.0
+              -69.5,
+              -18.0,
+              26.0
             ],
             [
-              -46.0,
+              -59.5,
               18.0,
-              38.0
+              53.5
             ]
           ],
           "extents_mm": [
-            8.0,
-            8.0,
-            34.0
+            10.0,
+            36.0,
+            27.5
           ],
           "center_mm": [
-            -50.0,
-            14.0,
-            21.0
+            -64.5,
+            0.0,
+            39.75
           ],
-          "triangles": 768,
-          "volume_mm3": 1399.33,
-          "bytes": 38484
+          "triangles": 13060,
+          "volume_mm3": 2997.0,
+          "bytes": 653084
         },
         {
           "id": "cute_comp_21",
           "index": 21,
-          "name": "Deck Standoff (Rear-Left)",
-          "module": "standoff",
-          "group": "Chassis",
-          "material": "PETG / Nylon Spacer",
-          "color": "#a16207",
-          "roughness": 0.4,
-          "metalness": 0.25,
+          "name": "Rear ESP32-C3 Controller Cradle",
+          "module": "esp32_controller_mount",
+          "group": "Electronics Compartment",
+          "material": "PETG (USB-C Aligned Cradle)",
+          "color": "#475569",
+          "roughness": 0.42,
+          "metalness": 0.14,
+          "opacity": 1.0,
           "explode": [
-            8,
-            -6,
-            18
+            14,
+            0,
+            36
           ],
           "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_21.stl",
           "bounds_mm": [
             [
-              46.0,
-              -18.0,
-              4.0
+              38.5,
+              -31.0,
+              26.0
             ],
             [
-              54.0,
-              -10.0,
-              38.0
+              73.5,
+              3.0,
+              31.5
             ]
           ],
           "extents_mm": [
-            8.0,
-            8.0,
-            34.0
+            35.0,
+            34.0,
+            5.5
           ],
           "center_mm": [
-            50.0,
+            56.0,
             -14.0,
-            21.0
+            28.75
           ],
-          "triangles": 768,
-          "volume_mm3": 1399.33,
-          "bytes": 38484
+          "triangles": 14048,
+          "volume_mm3": 2818.99,
+          "bytes": 702484
         },
         {
           "id": "cute_comp_22",
           "index": 22,
-          "name": "Deck Standoff (Rear-Right)",
-          "module": "standoff",
-          "group": "Chassis",
-          "material": "PETG / Nylon Spacer",
-          "color": "#a16207",
-          "roughness": 0.4,
-          "metalness": 0.25,
-          "explode": [
-            8,
-            6,
-            18
-          ],
-          "openHide": false,
-          "isEnvelope": false,
-          "modelPath": "models/cute/component_22.stl",
-          "bounds_mm": [
-            [
-              46.0,
-              10.0,
-              4.0
-            ],
-            [
-              54.0,
-              18.0,
-              38.0
-            ]
-          ],
-          "extents_mm": [
-            8.0,
-            8.0,
-            34.0
-          ],
-          "center_mm": [
-            50.0,
-            14.0,
-            21.0
-          ],
-          "triangles": 768,
-          "volume_mm3": 1399.33,
-          "bytes": 38484
-        },
-        {
-          "id": "cute_comp_23",
-          "index": 23,
-          "name": "ESP32-S3 Carrier Tray",
-          "module": "esp32_tray",
-          "group": "Electronics",
-          "material": "PETG (3D Printed)",
-          "color": "#f97316",
-          "roughness": 0.42,
-          "metalness": 0.12,
+          "name": "Angular Enclosed Upper Body Shell",
+          "module": "upper_body_shell",
+          "group": "Removable Enclosure",
+          "material": "ASA (Outdoor UV-Stable Graphite)",
+          "color": "#2b303a",
+          "roughness": 0.5,
+          "metalness": 0.08,
+          "opacity": 1.0,
           "explode": [
             0,
             0,
             62
           ],
           "openHide": true,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
+          "isEnvelope": false,
+          "modelPath": "models/cute/component_22.stl",
+          "bounds_mm": [
+            [
+              -77.0,
+              -53.5,
+              20.2
+            ],
+            [
+              77.0,
+              53.5,
+              60.0
+            ]
+          ],
+          "extents_mm": [
+            154.0,
+            107.0,
+            39.8
+          ],
+          "center_mm": [
+            0.0,
+            0.0,
+            40.1
+          ],
+          "triangles": 42580,
+          "volume_mm3": 97556.84,
+          "bytes": 2129084
+        },
+        {
+          "id": "cute_comp_23",
+          "index": 23,
+          "name": "Protective Transparent Camera Window",
+          "module": "camera_window",
+          "group": "Sensors & Optics",
+          "material": "Clear Polycarbonate / Optical PETG",
+          "color": "#7dd3fc",
+          "roughness": 0.12,
+          "metalness": 0.05,
+          "opacity": 0.52,
+          "explode": [
+            -30,
+            0,
+            62
+          ],
+          "openHide": true,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_23.stl",
           "bounds_mm": [
             [
-              -13.0,
-              -16.0,
-              41.0
+              -72.8,
+              -14.5,
+              40.5
             ],
             [
-              45.0,
-              16.0,
-              44.0
+              -70.8,
+              14.5,
+              51.1
             ]
           ],
           "extents_mm": [
-            58.0,
-            32.0,
-            3.0
+            2.0,
+            29.0,
+            10.6
           ],
           "center_mm": [
-            16.0,
+            -71.8,
             0.0,
-            42.5
+            45.8
           ],
-          "triangles": 1988,
-          "volume_mm3": 5137.02,
-          "bytes": 99484
+          "triangles": 2512,
+          "volume_mm3": 613.08,
+          "bytes": 125684
         },
         {
           "id": "cute_comp_24",
           "index": 24,
-          "name": "Forward Camera Bracket",
-          "module": "camera_mount",
-          "group": "Sensors",
-          "material": "PETG (3D Printed)",
-          "color": "#f97316",
-          "roughness": 0.42,
-          "metalness": 0.12,
+          "name": "Quick-Access Top Battery Cover",
+          "module": "battery_access_cover",
+          "group": "Removable Enclosure",
+          "material": "ASA (4 \u00d7 M3 Flush Hatch)",
+          "color": "#1f232a",
+          "roughness": 0.54,
+          "metalness": 0.06,
+          "opacity": 1.0,
           "explode": [
-            -14,
             0,
-            66
+            0,
+            96
           ],
           "openHide": true,
+          "batteryLift": [
+            0,
+            0,
+            54
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_24.stl",
           "bounds_mm": [
             [
-              -60.0,
-              -18.0,
-              41.0
+              -42.6,
+              -27.1,
+              55.2
             ],
             [
-              -36.0,
-              18.0,
-              67.0
+              42.6,
+              27.1,
+              60.0
             ]
           ],
           "extents_mm": [
-            24.0,
-            36.0,
-            26.0
+            85.2,
+            54.2,
+            4.8
           ],
           "center_mm": [
-            -48.0,
             0.0,
-            54.0
+            0.0,
+            57.6
           ],
-          "triangles": 1864,
-          "volume_mm3": 4170.56,
-          "bytes": 93284
+          "triangles": 6002,
+          "volume_mm3": 15304.03,
+          "bytes": 300184
         },
         {
           "id": "cute_comp_25",
           "index": 25,
-          "name": "3x ToF Sensor Bar",
-          "module": "tof_sensor_bar",
-          "group": "Sensors",
-          "material": "PETG (3D Printed)",
-          "color": "#ea580c",
-          "roughness": 0.42,
-          "metalness": 0.12,
+          "name": "Dust-Baffled Side Service Panel (Right)",
+          "module": "side_service_panel",
+          "group": "Removable Enclosure",
+          "material": "ASA (S-Labyrinth Louvers \u00b7 Dark Grey)",
+          "color": "#454b54",
+          "roughness": 0.48,
+          "metalness": 0.1,
+          "opacity": 1.0,
           "explode": [
-            -26,
             0,
-            10
+            54,
+            0
           ],
-          "openHide": false,
+          "openHide": true,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_25.stl",
           "bounds_mm": [
             [
-              -82.0,
-              -45.0,
-              4.0
+              -24.6,
+              47.7,
+              7.5
             ],
             [
-              -65.0,
-              45.0,
-              34.0
+              24.6,
+              53.5,
+              39.1
             ]
           ],
           "extents_mm": [
-            17.0,
-            90.0,
-            30.0
+            49.2,
+            5.8,
+            31.6
           ],
           "center_mm": [
-            -73.5,
             0.0,
-            19.0
+            50.6,
+            23.3
           ],
-          "triangles": 2488,
-          "volume_mm3": 9206.36,
-          "bytes": 124484
+          "triangles": 8418,
+          "volume_mm3": 6836.84,
+          "bytes": 420984
         },
         {
           "id": "cute_comp_26",
           "index": 26,
-          "name": "Front Impact Bumper",
-          "module": "front_bumper",
-          "group": "Chassis",
-          "material": "PETG / TPU",
-          "color": "#eab308",
-          "roughness": 0.45,
+          "name": "Dust-Baffled Side Service Panel (Left)",
+          "module": "side_service_panel",
+          "group": "Removable Enclosure",
+          "material": "ASA (S-Labyrinth Louvers \u00b7 Dark Grey)",
+          "color": "#454b54",
+          "roughness": 0.48,
           "metalness": 0.1,
+          "opacity": 1.0,
           "explode": [
-            -44,
+            0,
+            -54,
+            0
+          ],
+          "openHide": true,
+          "batteryLift": [
+            0,
             0,
             0
           ],
-          "openHide": false,
           "isEnvelope": false,
           "modelPath": "models/cute/component_26.stl",
           "bounds_mm": [
             [
-              -89.0,
-              -55.0,
-              4.0
+              -24.6,
+              -53.5,
+              7.5
             ],
             [
-              -59.0,
-              55.0,
-              20.0
+              24.6,
+              -47.7,
+              39.1
             ]
           ],
           "extents_mm": [
-            30.0,
-            110.0,
-            16.0
+            49.2,
+            5.8,
+            31.6
           ],
           "center_mm": [
-            -74.0,
             0.0,
-            12.0
+            -50.6,
+            23.3
           ],
-          "triangles": 1188,
-          "volume_mm3": 7866.48,
-          "bytes": 59484
+          "triangles": 8418,
+          "volume_mm3": 6836.84,
+          "bytes": 420984
         },
         {
           "id": "cute_comp_27",
           "index": 27,
-          "name": "USB-C 2S Charger Cradle",
-          "module": "usb_c_charger_mount",
-          "group": "Power",
-          "material": "PETG (3D Printed)",
-          "color": "#0284c7",
-          "roughness": 0.38,
-          "metalness": 0.15,
+          "name": "Rear Maintenance & Switch/Charge Cover",
+          "module": "rear_maintenance_panel",
+          "group": "Rear Enclosure",
+          "material": "ASA (Protected Switch + XT30 + USB-C)",
+          "color": "#454b54",
+          "roughness": 0.48,
+          "metalness": 0.1,
+          "opacity": 1.0,
           "explode": [
-            12,
-            12,
-            64
+            48,
+            0,
+            12
           ],
           "openHide": true,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
           "isEnvelope": false,
           "modelPath": "models/cute/component_27.stl",
           "bounds_mm": [
             [
-              16.6,
-              17.6,
-              41.0
+              75.4,
+              -49.5,
+              20.2
             ],
             [
-              61.4,
-              47.4,
-              58.0
+              83.0,
+              49.5,
+              39.2
             ]
           ],
           "extents_mm": [
-            44.8,
-            29.8,
-            17.0
+            7.6,
+            99.0,
+            19.0
           ],
           "center_mm": [
-            39.0,
-            32.5,
-            49.5
+            79.2,
+            0.0,
+            29.7
           ],
-          "triangles": 1382,
-          "volume_mm3": 5965.13,
-          "bytes": 69184
+          "triangles": 12412,
+          "volume_mm3": 8274.48,
+          "bytes": 620684
+        },
+        {
+          "id": "cute_comp_28",
+          "index": 28,
+          "name": "Integrated Ultrasonic Front Bumper",
+          "module": "front_bumper",
+          "group": "Impact Protection & Sensors",
+          "material": "TPU 95A (2 \u00d7 M4 Crush Ribs + L/R Pods)",
+          "color": "#1a1d23",
+          "roughness": 0.68,
+          "metalness": 0.05,
+          "opacity": 1.0,
+          "explode": [
+            -58,
+            0,
+            -10
+          ],
+          "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
+          "isEnvelope": false,
+          "modelPath": "models/cute/component_28.stl",
+          "bounds_mm": [
+            [
+              -91.0,
+              -53.5,
+              0.0
+            ],
+            [
+              -77.0,
+              53.5,
+              25.5
+            ]
+          ],
+          "extents_mm": [
+            14.0,
+            107.0,
+            25.5
+          ],
+          "center_mm": [
+            -84.0,
+            0.0,
+            12.75
+          ],
+          "triangles": 25520,
+          "volume_mm3": 23528.19,
+          "bytes": 1276084
+        },
+        {
+          "id": "cute_comp_29",
+          "index": 29,
+          "name": "Recessed Ultrasonic Sensor (Front-Left)",
+          "module": "ultrasonic_transducer_ref",
+          "group": "Sensors (Envelope)",
+          "material": "\u00d816 mm Dual-Canister Ultrasonic Ref",
+          "color": "#64748b",
+          "roughness": 0.28,
+          "metalness": 0.76,
+          "opacity": 1.0,
+          "explode": [
+            -36,
+            0,
+            -10
+          ],
+          "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
+          "isEnvelope": true,
+          "modelPath": "models/cute/component_29.stl",
+          "bounds_mm": [
+            [
+              -86.3,
+              -35.5,
+              4.5
+            ],
+            [
+              -74.3,
+              -17.5,
+              22.5
+            ]
+          ],
+          "extents_mm": [
+            12.0,
+            18.0,
+            18.0
+          ],
+          "center_mm": [
+            -80.3,
+            -26.5,
+            13.5
+          ],
+          "triangles": 8320,
+          "volume_mm3": 3053.63,
+          "bytes": 416084
+        },
+        {
+          "id": "cute_comp_30",
+          "index": 30,
+          "name": "Recessed Ultrasonic Sensor (Front-Right)",
+          "module": "ultrasonic_transducer_ref",
+          "group": "Sensors (Envelope)",
+          "material": "\u00d816 mm Dual-Canister Ultrasonic Ref",
+          "color": "#64748b",
+          "roughness": 0.28,
+          "metalness": 0.76,
+          "opacity": 1.0,
+          "explode": [
+            -36,
+            0,
+            -10
+          ],
+          "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
+          "isEnvelope": true,
+          "modelPath": "models/cute/component_30.stl",
+          "bounds_mm": [
+            [
+              -86.3,
+              17.5,
+              4.5
+            ],
+            [
+              -74.3,
+              35.5,
+              22.5
+            ]
+          ],
+          "extents_mm": [
+            12.0,
+            18.0,
+            18.0
+          ],
+          "center_mm": [
+            -80.3,
+            26.5,
+            13.5
+          ],
+          "triangles": 8320,
+          "volume_mm3": 3053.63,
+          "bytes": 416084
+        },
+        {
+          "id": "cute_comp_31",
+          "index": 31,
+          "name": "Lower Rear Impact Bumper",
+          "module": "rear_bumper",
+          "group": "Impact Protection",
+          "material": "TPU 95A (2 \u00d7 M4 Lower Guard)",
+          "color": "#1a1d23",
+          "roughness": 0.68,
+          "metalness": 0.05,
+          "opacity": 1.0,
+          "explode": [
+            58,
+            0,
+            -14
+          ],
+          "openHide": false,
+          "batteryLift": [
+            0,
+            0,
+            0
+          ],
+          "isEnvelope": false,
+          "modelPath": "models/cute/component_31.stl",
+          "bounds_mm": [
+            [
+              77.0,
+              -53.5,
+              0.0
+            ],
+            [
+              89.0,
+              53.5,
+              19.8
+            ]
+          ],
+          "extents_mm": [
+            12.0,
+            107.0,
+            19.8
+          ],
+          "center_mm": [
+            83.0,
+            0.0,
+            9.9
+          ],
+          "triangles": 17460,
+          "volume_mm3": 18308.21,
+          "bytes": 873084
         }
       ]
     },

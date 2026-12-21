@@ -1,0 +1,1060 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHELL_L",
+        "expression": "154 mm",
+        "comment": "Upper body shell overall length (<=260 mm Kobra X)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHELL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHELL_W",
+        "expression": "107 mm",
+        "comment": "Upper body shell width (0.5 mm/side drip edge over lower hull)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHELL_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BELT_H",
+        "expression": "11.5 mm",
+        "comment": "Vertical armored beltline height before angular roof bevel"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHELL_H",
+        "expression": "20.5 mm",
+        "comment": "Upper shell crown height above Z=39.5 split (roof at Z=60.0 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SHELL_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BEVEL_IN",
+        "expression": "8 mm",
+        "comment": "45-deg angular industrial roof bevel inset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SKIRT_DROP",
+        "expression": "19.3 mm",
+        "comment": "Downward wheel-arch motor dirt-shield skirt drop (to world Z=20.2 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_OPEN_L",
+        "expression": "76 mm",
+        "comment": "Central top battery hatch clear opening length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_OPEN_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_OPEN_W",
+        "expression": "45 mm",
+        "comment": "Central top battery hatch clear opening width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_OPEN_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_INS_D",
+        "expression": "4.2 mm",
+        "comment": "M3 brass heat-set insert bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "ASA_DarkGraphite",
+        "density_g_cm3": 1.07,
+        "color": "#23272e",
+        "pbr": {
+          "metallic": 0.06,
+          "roughness": 0.52,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellBeltSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-SHELL_L/2",
+          "-SHELL_W/2"
+        ],
+        "p1": [
+          "SHELL_L/2",
+          "SHELL_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShellBeltExt",
+        "distance": "BELT_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "UpperBodyShell"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellLoftBaseSk",
+        "plane": "XY",
+        "offset": "BELT_H"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-SHELL_L/2",
+          "-SHELL_W/2"
+        ],
+        "p1": [
+          "SHELL_L/2",
+          "SHELL_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellLoftRoofSk",
+        "plane": "XY",
+        "offset": "SHELL_H"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-(SHELL_L/2 - BEVEL_IN)",
+          "-(SHELL_W/2 - BEVEL_IN)"
+        ],
+        "p1": [
+          "SHELL_L/2 - BEVEL_IN",
+          "SHELL_W/2 - BEVEL_IN"
+        ],
+        "radius": "ZERO + (4 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "name": "ShellAngularCrownLoft",
+        "sections": [
+          {
+            "sketch": "ShellLoftBaseSk"
+          },
+          {
+            "sketch": "ShellLoftRoofSk"
+          }
+        ],
+        "operation": "join"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MotorDirtSkirtsSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*37.3 mm)",
+          "ZERO + ((-1)*50 mm)"
+        ],
+        "p1": [
+          "ZERO + ((-1)*66.7 mm)",
+          "ZERO + ((-1)*52.5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*37.3 mm)",
+          "ZERO + ((1)*50 mm)"
+        ],
+        "p1": [
+          "ZERO + ((-1)*66.7 mm)",
+          "ZERO + ((1)*52.5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*37.3 mm)",
+          "ZERO + ((-1)*50 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*66.7 mm)",
+          "ZERO + ((-1)*52.5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*37.3 mm)",
+          "ZERO + ((1)*50 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*66.7 mm)",
+          "ZERO + ((1)*52.5 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MotorDirtSkirtsExt",
+        "distance": "SKIRT_DROP",
+        "operation": "join",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellHollowBaysSk",
+        "plane": "XY",
+        "offset": "-0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-70.5 mm)",
+          "ZERO + (-44 mm)"
+        ],
+        "p1": [
+          "ZERO + (-46.5 mm)",
+          "ZERO + (44 mm)"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-43.5 mm)",
+          "ZERO + (-45 mm)"
+        ],
+        "p1": [
+          "ZERO + (43.5 mm)",
+          "ZERO + (45 mm)"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (46.5 mm)",
+          "ZERO + (-44 mm)"
+        ],
+        "p1": [
+          "ZERO + (70.5 mm)",
+          "ZERO + (44 mm)"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShellHollowBaysCut",
+        "distance": "17 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RibPassArchSk",
+        "plane": "XY",
+        "offset": "-0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-47 mm)",
+          "ZERO + (-39 mm)"
+        ],
+        "p1": [
+          "ZERO + (47 mm)",
+          "ZERO + (39 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RibPassArchCut",
+        "distance": "13 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattHatchThroughSk",
+        "plane": "XY",
+        "offset": "10 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BATT_OPEN_L/2",
+          "-BATT_OPEN_W/2"
+        ],
+        "p1": [
+          "BATT_OPEN_L/2",
+          "BATT_OPEN_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattHatchThroughCut",
+        "distance": "12 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattHatchRabbetSk",
+        "plane": "XY",
+        "offset": "SHELL_H - 3.2 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-43 mm)",
+          "ZERO + (-27.5 mm)"
+        ],
+        "p1": [
+          "ZERO + (43 mm)",
+          "ZERO + (27.5 mm)"
+        ],
+        "radius": "ZERO + (3 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattHatchRabbetCut",
+        "distance": "4 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BattHatchInsertsSk",
+        "plane": "XY",
+        "offset": "SHELL_H - 3.2 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "M3_INS_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "M3_INS_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (-24.8 mm)"
+        ],
+        "diameter": "M3_INS_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (40.2 mm)",
+          "ZERO + (24.8 mm)"
+        ],
+        "diameter": "M3_INS_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BattHatchInsertsCut",
+        "distance": "6.5 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamOuterHoodSk",
+        "plane": "YZ",
+        "offset": "-SHELL_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-16.5 mm)",
+          "ZERO + (0.8 mm)"
+        ],
+        "p1": [
+          "ZERO + (16.5 mm)",
+          "ZERO + (11.8 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamOuterHoodCut",
+        "distance": "4.8 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamOpticalApertureSk",
+        "plane": "YZ",
+        "offset": "-SHELL_L/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-12.5 mm)",
+          "ZERO + (2 mm)"
+        ],
+        "p1": [
+          "ZERO + (12.5 mm)",
+          "ZERO + (10.6 mm)"
+        ],
+        "radius": "ZERO + (1.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamOpticalApertureCut",
+        "distance": "9 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamWindowPocketSk",
+        "plane": "XY",
+        "offset": "-0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-73.1 mm)",
+          "ZERO + (-14.8 mm)"
+        ],
+        "p1": [
+          "ZERO + (-70.0 mm)",
+          "ZERO + (14.8 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamWindowPocketCut",
+        "distance": "12.3 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellBoltThroughSk",
+        "plane": "XY",
+        "offset": "SHELL_H"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-72 mm)",
+          "ZERO + (-48 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-72 mm)",
+          "ZERO + (48 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (72 mm)",
+          "ZERO + (-48 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (72 mm)",
+          "ZERO + (48 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-31 mm)",
+          "ZERO + (-49 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-31 mm)",
+          "ZERO + (49 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (31 mm)",
+          "ZERO + (-49 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (31 mm)",
+          "ZERO + (49 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShellBoltThroughCut",
+        "distance": "SHELL_H + 2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShellBoltCbSk",
+        "plane": "XY",
+        "offset": "8 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-72 mm)",
+          "ZERO + (-48 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-72 mm)",
+          "ZERO + (48 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (72 mm)",
+          "ZERO + (-48 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (72 mm)",
+          "ZERO + (48 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-31 mm)",
+          "ZERO + (-49 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (-31 mm)",
+          "ZERO + (49 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (31 mm)",
+          "ZERO + (-49 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (31 mm)",
+          "ZERO + (49 mm)"
+        ],
+        "diameter": "ZERO + (6.2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShellBoltCbCut",
+        "distance": "SHELL_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "UpperDustGrooveSk1",
+        "plane": "XZ",
+        "offset": "-54 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-15 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-15 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((15 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((15 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "UpperDustGrooveCut1",
+        "distance": "2.2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "UpperDustGrooveSk2",
+        "plane": "XZ",
+        "offset": "54 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-15 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-15 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((0 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((0 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((15 mm) - (10 mm)/2)",
+          "ZERO + ((-5.5 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((15 mm) + (10 mm)/2)",
+          "ZERO + ((-5.5 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "UpperDustGrooveCut2",
+        "distance": "2.2 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "UpperBodyShell"
+        ],
+        "material": "ASA_DarkGraphite"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "UpperBodyShell",
+        "point": [
+          55,
+          0,
+          20.5
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-11",
+          "description": "Design 1 Angular Enclosed Upper Body Shell (ASA Matte Dark Graphite \u2014 Zero LiDAR)"
+        }
+      }
+    }
+  ]
+}

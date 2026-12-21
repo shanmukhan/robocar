@@ -409,7 +409,9 @@ def snapshot_cli(design_path: Path, out_png: Path, view: str = "iso", script_pat
         cmd.extend([str(script_path), "--in", str(design_path)])
     else:
         cmd.extend(["--in", str(design_path)])
-    cmd.extend(["--out", str(out_png), "--view", view, "--width", str(width), "--height", str(height), "--quality", "fine"])
+    cmd.extend(["--out", str(out_png), "--width", str(width), "--height", str(height), "--quality", "fine"])
+    if view is not None:
+        cmd.extend(["--view", view])
     if extra_args:
         cmd.extend(extra_args)
     run = subprocess.run(cmd, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=60)

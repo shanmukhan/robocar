@@ -1,0 +1,131 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WIN_T",
+        "expression": "2 mm",
+        "comment": "Protective transparent polycarbonate/acrylic window thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WIN_W",
+        "expression": "29 mm",
+        "comment": "Window width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WIN_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WIN_H",
+        "expression": "10.6 mm",
+        "comment": "Window height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WIN_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Clear_Polycarbonate",
+        "density_g_cm3": 1.2,
+        "color": "#93c5fd",
+        "pbr": {
+          "metallic": 0.05,
+          "roughness": 0.12,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CamWinSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-WIN_W/2",
+          "-WIN_H/2"
+        ],
+        "p1": [
+          "WIN_W/2",
+          "WIN_H/2"
+        ],
+        "radius": "ZERO + (1 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CamWinExt",
+        "distance": "WIN_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "CameraWindow"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "CameraWindow"
+        ],
+        "material": "Clear_Polycarbonate"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "CameraWindow",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "D1-12",
+          "description": "Recessed Protective Transparent Camera Window (Clear PC / Clear PETG)"
+        }
+      }
+    }
+  ]
+}
