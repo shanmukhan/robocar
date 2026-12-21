@@ -1,0 +1,613 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_GBOX_L",
+        "expression": "9 mm",
+        "comment": "Configurable N20 gearbox length (6..13 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_GBOX_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_GBOX_W",
+        "expression": "12 mm",
+        "comment": "Configurable N20 gearbox width (11.8..12.6 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_GBOX_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_GBOX_H",
+        "expression": "10 mm",
+        "comment": "Configurable N20 gearbox height (10..12 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_GBOX_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_CAN_L",
+        "expression": "16 mm",
+        "comment": "Configurable N20 motor can length (14..26 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_CAN_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_CAN_W",
+        "expression": "12 mm",
+        "comment": "Configurable N20 motor can width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_CAN_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "N20_CAN_H",
+        "expression": "10 mm",
+        "comment": "Configurable N20 motor can height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "N20_CAN_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SIDE_CLR",
+        "expression": "0.25 mm",
+        "comment": "Per-side lateral FDM fit clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "AXIAL_CLR",
+        "expression": "0.4 mm",
+        "comment": "Axial motor length fit clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRONT_FACE_Y",
+        "expression": "1 mm",
+        "comment": "Outboard front datum faceplate Y"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRONT_WALL",
+        "expression": "1.8 mm",
+        "comment": "Front gearbox register wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "REAR_WALL",
+        "expression": "2 mm",
+        "comment": "Rear motor stop & wire-hood wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SIDE_WALL",
+        "expression": "3 mm",
+        "comment": "Reinforced saddle sidewall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_W",
+        "expression": "29 mm",
+        "comment": "Base mounting flange width along X"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "FLANGE_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLANGE_T",
+        "expression": "3.2 mm",
+        "comment": "Base mounting flange thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "AXIS_Z",
+        "expression": "9 mm",
+        "comment": "Motor shaft centerline Z above chassis top"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "AXIS_Z",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_TOP_Z",
+        "expression": "15.5 mm",
+        "comment": "Sidewall top height (encloses motor top + strap retention)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_X",
+        "expression": "11.2 mm",
+        "comment": "Top-accessible M3 mounting screw X offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_Y",
+        "expression": "-13 mm",
+        "comment": "Top-accessible M3 mounting screw Y coordinate"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting screw clearance diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Amber",
+        "density_g_cm3": 1.27,
+        "color": "#d97706",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BracketFlangeSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-FLANGE_W/2",
+          "-(FRONT_WALL - FRONT_FACE_Y + N20_GBOX_L + N20_CAN_L + AXIAL_CLR + REAR_WALL)"
+        ],
+        "p1": [
+          "FLANGE_W/2",
+          "FRONT_FACE_Y"
+        ],
+        "radius": "ZERO + (2 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BracketFlangeExt",
+        "distance": "FLANGE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "N20MotorBracket"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BracketHousingSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+          "-(FRONT_WALL - FRONT_FACE_Y + N20_GBOX_L + N20_CAN_L + AXIAL_CLR + REAR_WALL)"
+        ],
+        "p1": [
+          "(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+          "FRONT_FACE_Y"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BracketHousingExt",
+        "distance": "WALL_TOP_Z",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BracketGussetSk",
+        "plane": "XZ",
+        "offset": "-5.5 mm"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+            "-FLANGE_T"
+          ],
+          [
+            "FLANGE_W/2 - 0.5 mm",
+            "-FLANGE_T"
+          ],
+          [
+            "(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+            "-WALL_TOP_Z + 1.5 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+            "-FLANGE_T"
+          ],
+          [
+            "-FLANGE_W/2 + 0.5 mm",
+            "-FLANGE_T"
+          ],
+          [
+            "-(N20_GBOX_W/2 + SIDE_CLR + SIDE_WALL)",
+            "-WALL_TOP_Z + 1.5 mm"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BracketGussetExt",
+        "distance": "3 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "MotorCavitySk",
+        "plane": "XY",
+        "offset": "AXIS_Z - N20_GBOX_H/2 - 0.2 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-(N20_GBOX_W/2 + SIDE_CLR)",
+          "-(FRONT_WALL - FRONT_FACE_Y + N20_GBOX_L + N20_CAN_L + AXIAL_CLR)"
+        ],
+        "p1": [
+          "N20_GBOX_W/2 + SIDE_CLR",
+          "FRONT_FACE_Y - FRONT_WALL"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "MotorCavityCut",
+        "distance": "WALL_TOP_Z",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontShaftSlotSk",
+        "plane": "XY",
+        "offset": "AXIS_Z - 2.8 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-2.8 mm)",
+          "FRONT_FACE_Y - FRONT_WALL - 0.5 mm"
+        ],
+        "p1": [
+          "ZERO + (2.8 mm)",
+          "FRONT_FACE_Y + 0.5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontShaftSlotCut",
+        "distance": "WALL_TOP_Z",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RearWireSlotSk",
+        "plane": "XY",
+        "offset": "AXIS_Z - 4 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-3.5 mm)",
+          "-(FRONT_WALL - FRONT_FACE_Y + N20_GBOX_L + N20_CAN_L + AXIAL_CLR + REAR_WALL) - 0.5 mm"
+        ],
+        "p1": [
+          "ZERO + (3.5 mm)",
+          "-(FRONT_WALL - FRONT_FACE_Y + N20_GBOX_L + N20_CAN_L + AXIAL_CLR) + 0.5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RearWireSlotCut",
+        "distance": "WALL_TOP_Z",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "StrapTunnelsSk",
+        "plane": "YZ",
+        "offset": "-FLANGE_W/2 - 1 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-8 mm)",
+          "ZERO + (1.2 mm)"
+        ],
+        "p1": [
+          "ZERO + (-4.8 mm)",
+          "ZERO + (3.0 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-22 mm)",
+          "ZERO + (1.2 mm)"
+        ],
+        "p1": [
+          "ZERO + (-18.8 mm)",
+          "ZERO + (3.0 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "StrapTunnelsCut",
+        "distance": "FLANGE_W + 2 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BracketBoltSk",
+        "plane": "XY",
+        "offset": "FLANGE_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_X",
+          "BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_X",
+          "BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BracketBoltCut",
+        "distance": "FLANGE_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "N20MotorBracket"
+        ],
+        "material": "PETG_Amber"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "N20MotorBracket",
+        "point": [
+          0,
+          -13,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-02",
+          "description": "Configurable Reinforced N20 Motor Bracket with Front Datum Stop & Wire Guard"
+        }
+      }
+    }
+  ]
+}

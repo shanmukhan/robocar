@@ -1,0 +1,399 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PLATE_SIZE",
+        "expression": "86 mm",
+        "comment": "Modular 360-deg LiDAR platform width/length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "PLATE_SIZE",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PLATE_T",
+        "expression": "4 mm",
+        "comment": "LiDAR platform structural thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LIDAR_SPAN",
+        "expression": "40 mm",
+        "comment": "4x M3 riser bolt square pitch (40x40 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "LIDAR_SPAN",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CABLE_PORT_D",
+        "expression": "18 mm",
+        "comment": "Central cable pass-through bore to electronics deck"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CABLE_PORT_D",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SLOT_R_IN",
+        "expression": "15 mm",
+        "comment": "Universal radial slot inner radius (30 mm BCD)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SLOT_R_OUT",
+        "expression": "36 mm",
+        "comment": "Universal radial slot outer radius (72 mm BCD)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "SLOT_R_OUT",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.5 mm",
+        "comment": "Universal M3 sensor slot & hole width"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Slate",
+        "density_g_cm3": 1.27,
+        "color": "#1e293b",
+        "pbr": {
+          "metallic": 0.12,
+          "roughness": 0.34,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LidarPlateSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-PLATE_SIZE/2",
+          "-PLATE_SIZE/2"
+        ],
+        "p1": [
+          "PLATE_SIZE/2",
+          "PLATE_SIZE/2"
+        ],
+        "radius": "ZERO + (10 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "CABLE_PORT_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(LIDAR_SPAN/2)",
+          "(-1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "ZERO + (3.4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*27 mm)",
+          "ZERO + ((-1)*27 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((-1)*30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*30 mm)",
+          "ZERO + ((-1)*15 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(LIDAR_SPAN/2)",
+          "(1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "ZERO + (3.4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*27 mm)",
+          "ZERO + ((1)*27 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((1)*30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*30 mm)",
+          "ZERO + ((1)*15 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(LIDAR_SPAN/2)",
+          "(-1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "ZERO + (3.4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*27 mm)",
+          "ZERO + ((-1)*27 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((-1)*30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*30 mm)",
+          "ZERO + ((-1)*15 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(LIDAR_SPAN/2)",
+          "(1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "ZERO + (3.4 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*27 mm)",
+          "ZERO + ((1)*27 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((1)*30 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*30 mm)",
+          "ZERO + ((1)*15 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "SLOT_R_IN",
+          "-M3_D/2"
+        ],
+        "p1": [
+          "SLOT_R_OUT",
+          "M3_D/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-SLOT_R_OUT",
+          "-M3_D/2"
+        ],
+        "p1": [
+          "-SLOT_R_IN",
+          "M3_D/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-M3_D/2",
+          "SLOT_R_IN"
+        ],
+        "p1": [
+          "M3_D/2",
+          "SLOT_R_OUT"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-M3_D/2",
+          "-SLOT_R_OUT"
+        ],
+        "p1": [
+          "M3_D/2",
+          "-SLOT_R_IN"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LidarPlateExt",
+        "distance": "PLATE_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "LidarExpansionPlate"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "LidarExpansionPlate"
+        ],
+        "material": "PETG_Slate"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "LidarExpansionPlate",
+        "point": [
+          28,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-18",
+          "description": "Removable Universal 360-deg LiDAR Expansion Platform (\u00d830-76mm Multi-Pattern)"
+        }
+      }
+    }
+  ]
+}

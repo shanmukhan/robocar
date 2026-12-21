@@ -7,12 +7,34 @@ exploded views, B-Rep interference/kinematic validations, STEP/STL exports, and 
 """
 import json
 import math
+import os
+import shutil
 import subprocess
 import time
 import urllib.request
 from pathlib import Path
 
-SOLIDCRAFT_CLI = Path("/tmp/solidcraft-app/squashfs-root/usr/bin/solidcraft-cli")
+
+def _resolve_solidcraft_cli() -> Path:
+    candidates = []
+    if os.environ.get("SOLIDCRAFT_CLI"):
+        candidates.append(Path(os.environ["SOLIDCRAFT_CLI"]))
+    which_cli = shutil.which("solidcraft-cli")
+    if which_cli:
+        candidates.append(Path(which_cli))
+    candidates.extend([
+        Path("/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli"),
+        Path.home() / "Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
+        Path("/opt/solidcraft/solidcraft-cli"),
+        Path("/tmp/solidcraft-app/squashfs-root/usr/bin/solidcraft-cli"),
+    ])
+    for c in candidates:
+        if c.exists():
+            return c
+    return candidates[0]
+
+
+SOLIDCRAFT_CLI = _resolve_solidcraft_cli()
 
 
 class PartScript:

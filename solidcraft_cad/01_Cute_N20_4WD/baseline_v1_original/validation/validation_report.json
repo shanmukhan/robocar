@@ -1,0 +1,707 @@
+{
+  "vehicle": "Car 1 \u2014 Cute N20 4WD Rover",
+  "native_assembly": "cute_rover_assembly.scasm",
+  "assembly_bounds_mm": {
+    "min": [
+      -89.0,
+      -68.5,
+      -7.0
+    ],
+    "max": [
+      75.0,
+      68.5,
+      67.0
+    ],
+    "extents": [
+      164.0,
+      137.0,
+      74.0
+    ]
+  },
+  "total_bodies": 28,
+  "total_volume_mm3": 264297.08,
+  "estimated_mass_g": 436.0,
+  "static_interference": {
+    "count": 0,
+    "unchecked": [],
+    "pairs_candidate": 47,
+    "pass": true
+  },
+  "kinematics": {
+    "grounded": [
+      0,
+      2
+    ],
+    "joint_count": 27,
+    "motion_links": 2,
+    "conflicts": [],
+    "floating": [],
+    "wheel_360_sweep_clear": true,
+    "pass": true
+  },
+  "stability": {
+    "stable": true,
+    "margin_mm": 48.35
+  },
+  "parametric_rebuild_test": {
+    "tested": "base_plate.scprt CHASSIS_L = 160 mm",
+    "errors": [],
+    "pass": true
+  },
+  "bom": {
+    "component": 0,
+    "group_by": [
+      "part_number"
+    ],
+    "group_children": false,
+    "levels": "flat",
+    "mass": false,
+    "numbered": false,
+    "rows": [
+      {
+        "bom_type": "normal",
+        "components": [
+          1
+        ],
+        "count": 1,
+        "definition": "base_plate",
+        "description": "Cute N20 4WD Main Base Chassis Plate (150x105x4 mm PETG)",
+        "finish": "",
+        "item": 1,
+        "material": "PETG",
+        "part_number": "C1-01",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          4
+        ],
+        "count": 4,
+        "definition": "n20_motor_mount",
+        "description": "Cute N20 Open-Top Motor Saddle with Calibrated Axial Clearance",
+        "finish": "",
+        "item": 2,
+        "material": "PETG (linked 1)",
+        "part_number": "C1-02",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          10
+        ],
+        "count": 4,
+        "definition": "n20_motor_envelope",
+        "description": "Generic N20 Geared Motor Clearance Envelope (Reference Only \u2014 Do Not Print)",
+        "finish": "",
+        "item": 3,
+        "material": "Steel",
+        "part_number": "C1-03",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          16
+        ],
+        "count": 4,
+        "definition": "wheel_hub_adapter",
+        "description": "Cute N20 Connected Wheel Hub Adapter with 30-deg Radial M3 Lock",
+        "finish": "",
+        "item": 4,
+        "material": "PETG (linked 2)",
+        "part_number": "C1-04",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          22
+        ],
+        "count": 4,
+        "definition": "wheel",
+        "description": "Cute N20 45x14 mm 12-Lug Grooved Wheel",
+        "finish": "",
+        "item": 5,
+        "material": "TPU_PETG",
+        "part_number": "C1-05",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          28
+        ],
+        "count": 1,
+        "definition": "battery_tray",
+        "description": "Cute N20 Lower Battery Tray with Solid Floor & External Tabs",
+        "finish": "",
+        "item": 6,
+        "material": "PETG (linked 3)",
+        "part_number": "C1-06",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          31
+        ],
+        "count": 4,
+        "definition": "standoff",
+        "description": "Cute N20 34 mm Upper Deck Standoff Spacer (Qty 4)",
+        "finish": "",
+        "item": 7,
+        "material": "Nylon",
+        "part_number": "C1-07",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          37
+        ],
+        "count": 1,
+        "definition": "top_deck",
+        "description": "Cute N20 Upper Electronics & Expansion Deck (120x98x3 mm)",
+        "finish": "",
+        "item": 8,
+        "material": "PETG (linked 4)",
+        "part_number": "C1-08",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          40
+        ],
+        "count": 1,
+        "definition": "esp32_tray",
+        "description": "Cute N20 ESP32-S3 Generic Controller Carrier",
+        "finish": "",
+        "item": 9,
+        "material": "PETG (linked 5)",
+        "part_number": "C1-09",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          43
+        ],
+        "count": 1,
+        "definition": "camera_mount",
+        "description": "Cute N20 Forward Upright Camera Carrier",
+        "finish": "",
+        "item": 10,
+        "material": "PETG (linked 5)",
+        "part_number": "C1-10",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          46
+        ],
+        "count": 1,
+        "definition": "tof_sensor_bar",
+        "description": "Cute N20 Forward 3-Position VL53L0X ToF Sensor Carrier",
+        "finish": "",
+        "item": 11,
+        "material": "PETG (linked 3)",
+        "part_number": "C1-11",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          49
+        ],
+        "count": 1,
+        "definition": "front_bumper",
+        "description": "Cute N20 Front Impact Bumper",
+        "finish": "",
+        "item": 12,
+        "material": "TPU_95A",
+        "part_number": "C1-12",
+        "properties": {},
+        "revision": ""
+      },
+      {
+        "bom_type": "normal",
+        "components": [
+          52
+        ],
+        "count": 1,
+        "definition": "usb_c_charger_mount",
+        "description": "Cute N20 Rear-Right USB-C 2S Charger Cradle (SoBotz SBTZ00017)",
+        "finish": "",
+        "item": 13,
+        "material": "PETG (linked 6)",
+        "part_number": "C1-13",
+        "properties": {},
+        "revision": ""
+      }
+    ],
+    "show_purchased_contents": false,
+    "show_suppressed_parts": false,
+    "total_occurrences": 28
+  },
+  "parts": [
+    {
+      "part": "base_plate",
+      "scprt": "parts/base_plate.scprt",
+      "step": "exports/step/base_plate.step",
+      "stl": "exports/stl/base_plate.stl",
+      "sketch_count": 2,
+      "all_sketches_dof_zero": true,
+      "feature_count": 4,
+      "parameter_count": 12,
+      "bbox_min_mm": [
+        -75.0,
+        -52.5,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        75.0,
+        52.5,
+        4.0
+      ],
+      "extents_mm": [
+        150.0,
+        105.0,
+        4.0
+      ],
+      "volume_mm3": 59102.722,
+      "area_mm2": 33832.692,
+      "faces": 64,
+      "edges": 186,
+      "closed": true,
+      "print_face": "F2:cap:low:a3e7a295fa9bf6b7a256e7d3b849923e57f8421922a09d698258a14af631f3cd"
+    },
+    {
+      "part": "n20_motor_mount",
+      "scprt": "parts/n20_motor_mount.scprt",
+      "step": "exports/step/n20_motor_mount.step",
+      "stl": "exports/stl/n20_motor_mount.stl",
+      "sketch_count": 8,
+      "all_sketches_dof_zero": true,
+      "feature_count": 16,
+      "parameter_count": 17,
+      "bbox_min_mm": [
+        -16.0,
+        -33.4,
+        0.0
+      ],
+      "bbox_max_mm": [
+        16.0,
+        1.5,
+        14.5
+      ],
+      "extents_mm": [
+        32.0,
+        34.9,
+        14.5
+      ],
+      "volume_mm3": 6931.634,
+      "area_mm2": 4797.081,
+      "faces": 44,
+      "edges": 136,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "n20_motor_envelope",
+      "scprt": "parts/n20_motor_envelope.scprt",
+      "step": "exports/step/n20_motor_envelope.step",
+      "stl": null,
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 9,
+      "bbox_min_mm": [
+        -6.0,
+        -31.0,
+        5.5
+      ],
+      "bbox_max_mm": [
+        6.0,
+        8.0,
+        17.5
+      ],
+      "extents_mm": [
+        12.0,
+        39.0,
+        12.0
+      ],
+      "volume_mm3": 3920.549,
+      "area_mm2": 1751.398,
+      "faces": 12,
+      "edges": 27,
+      "closed": true,
+      "print_face": null
+    },
+    {
+      "part": "wheel_hub_adapter",
+      "scprt": "parts/wheel_hub_adapter.scprt",
+      "step": "exports/step/wheel_hub_adapter.step",
+      "stl": "exports/stl/wheel_hub_adapter.stl",
+      "sketch_count": 6,
+      "all_sketches_dof_zero": true,
+      "feature_count": 14,
+      "parameter_count": 10,
+      "bbox_min_mm": [
+        -15.0,
+        -15.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        15.0,
+        15.0,
+        10.0
+      ],
+      "extents_mm": [
+        30.0,
+        30.0,
+        10.0
+      ],
+      "volume_mm3": 5815.997,
+      "area_mm2": 2900.974,
+      "faces": 41,
+      "edges": 105,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "wheel",
+      "scprt": "parts/wheel.scprt",
+      "step": "exports/step/wheel.step",
+      "stl": "exports/stl/wheel.stl",
+      "sketch_count": 6,
+      "all_sketches_dof_zero": true,
+      "feature_count": 14,
+      "parameter_count": 11,
+      "bbox_min_mm": [
+        -22.5,
+        -22.5,
+        0.0
+      ],
+      "bbox_max_mm": [
+        22.5,
+        22.5,
+        14.0
+      ],
+      "extents_mm": [
+        45.0,
+        45.0,
+        14.0
+      ],
+      "volume_mm3": 13752.624,
+      "area_mm2": 7048.876,
+      "faces": 59,
+      "edges": 165,
+      "closed": true,
+      "print_face": "F2:cap:high:8076742905b38d53ed4f29ec2f780edd48440dc59894b2ed31d515efff7b6d12"
+    },
+    {
+      "part": "battery_tray",
+      "scprt": "parts/battery_tray.scprt",
+      "step": "exports/step/battery_tray.step",
+      "stl": "exports/stl/battery_tray.stl",
+      "sketch_count": 4,
+      "all_sketches_dof_zero": true,
+      "feature_count": 8,
+      "parameter_count": 8,
+      "bbox_min_mm": [
+        -45.0,
+        -21.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        45.0,
+        21.0,
+        7.0
+      ],
+      "extents_mm": [
+        90.0,
+        42.0,
+        7.0
+      ],
+      "volume_mm3": 11810.329,
+      "area_mm2": 9303.164,
+      "faces": 55,
+      "edges": 168,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "standoff",
+      "scprt": "parts/standoff.scprt",
+      "step": "exports/step/standoff.step",
+      "stl": "exports/stl/standoff.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 3,
+      "bbox_min_mm": [
+        -4.0,
+        -4.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        4.0,
+        4.0,
+        34.0
+      ],
+      "extents_mm": [
+        8.0,
+        8.0,
+        34.0
+      ],
+      "volume_mm3": 1400.334,
+      "area_mm2": 1300.054,
+      "faces": 4,
+      "edges": 6,
+      "closed": true,
+      "print_face": "F2:cap:low:8076742905b38d53ed4f29ec2f780edd48440dc59894b2ed31d515efff7b6d12"
+    },
+    {
+      "part": "top_deck",
+      "scprt": "parts/top_deck.scprt",
+      "step": "exports/step/top_deck.step",
+      "stl": "exports/stl/top_deck.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 6,
+      "bbox_min_mm": [
+        -60.0,
+        -49.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        60.0,
+        49.0,
+        3.0
+      ],
+      "extents_mm": [
+        120.0,
+        98.0,
+        3.0
+      ],
+      "volume_mm3": 33747.031,
+      "area_mm2": 24566.215,
+      "faces": 32,
+      "edges": 90,
+      "closed": true,
+      "print_face": "F2:cap:low:b4512b259f717d5b4be11299181aad803349a153403edcb1e6caefd42457ecb0"
+    },
+    {
+      "part": "esp32_tray",
+      "scprt": "parts/esp32_tray.scprt",
+      "step": "exports/step/esp32_tray.step",
+      "stl": "exports/stl/esp32_tray.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 4,
+      "bbox_min_mm": [
+        -29.0,
+        -16.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        29.0,
+        16.0,
+        3.0
+      ],
+      "extents_mm": [
+        58.0,
+        32.0,
+        3.0
+      ],
+      "volume_mm3": 5137.046,
+      "area_mm2": 4319.473,
+      "faces": 22,
+      "edges": 60,
+      "closed": true,
+      "print_face": "F2:cap:low:4aff4626981dbad4d9c07aadca186320618cfa999567f06f9bdd9cb466201ae3"
+    },
+    {
+      "part": "camera_mount",
+      "scprt": "parts/camera_mount.scprt",
+      "step": "exports/step/camera_mount.step",
+      "stl": "exports/stl/camera_mount.stl",
+      "sketch_count": 5,
+      "all_sketches_dof_zero": true,
+      "feature_count": 10,
+      "parameter_count": 5,
+      "bbox_min_mm": [
+        -12.0,
+        -18.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        12.0,
+        18.0,
+        26.0
+      ],
+      "extents_mm": [
+        24.0,
+        36.0,
+        26.0
+      ],
+      "volume_mm3": 4170.499,
+      "area_mm2": 3767.956,
+      "faces": 33,
+      "edges": 92,
+      "closed": true,
+      "print_face": "F2:side:l4"
+    },
+    {
+      "part": "tof_sensor_bar",
+      "scprt": "parts/tof_sensor_bar.scprt",
+      "step": "exports/step/tof_sensor_bar.step",
+      "stl": "exports/stl/tof_sensor_bar.stl",
+      "sketch_count": 4,
+      "all_sketches_dof_zero": true,
+      "feature_count": 8,
+      "parameter_count": 6,
+      "bbox_min_mm": [
+        -2.0,
+        -45.0,
+        0.0
+      ],
+      "bbox_max_mm": [
+        15.0,
+        45.0,
+        30.0
+      ],
+      "extents_mm": [
+        17.0,
+        90.0,
+        30.0
+      ],
+      "volume_mm3": 9210.514,
+      "area_mm2": 6841.964,
+      "faces": 51,
+      "edges": 143,
+      "closed": true,
+      "print_face": "F2:side:l4"
+    },
+    {
+      "part": "front_bumper",
+      "scprt": "parts/front_bumper.scprt",
+      "step": "exports/step/front_bumper.step",
+      "stl": "exports/stl/front_bumper.stl",
+      "sketch_count": 3,
+      "all_sketches_dof_zero": true,
+      "feature_count": 6,
+      "parameter_count": 7,
+      "bbox_min_mm": [
+        -2.0,
+        -55.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        28.0,
+        55.0,
+        16.0
+      ],
+      "extents_mm": [
+        30.0,
+        110.0,
+        16.0
+      ],
+      "volume_mm3": 7869.299,
+      "area_mm2": 5275.679,
+      "faces": 16,
+      "edges": 42,
+      "closed": true,
+      "print_face": "F2:start"
+    },
+    {
+      "part": "usb_c_charger_mount",
+      "scprt": "parts/usb_c_charger_mount.scprt",
+      "step": "exports/step/usb_c_charger_mount.step",
+      "stl": "exports/stl/usb_c_charger_mount.stl",
+      "sketch_count": 8,
+      "all_sketches_dof_zero": true,
+      "feature_count": 16,
+      "parameter_count": 10,
+      "bbox_min_mm": [
+        -22.4,
+        -14.9,
+        0.0
+      ],
+      "bbox_max_mm": [
+        22.4,
+        14.9,
+        17.0
+      ],
+      "extents_mm": [
+        44.8,
+        29.8,
+        17.0
+      ],
+      "volume_mm3": 5965.094,
+      "area_mm2": 5131.224,
+      "faces": 50,
+      "edges": 150,
+      "closed": true,
+      "print_face": "F2:cap:low:f7aa7741be57f7518b626c092491c9b68c95ce101e46c8c4340b7298bf55b644"
+    },
+    {
+      "part": "fit_coupon",
+      "scprt": "parts/fit_coupon.scprt",
+      "step": "exports/step/fit_coupon.step",
+      "stl": "exports/stl/fit_coupon.stl",
+      "sketch_count": 1,
+      "all_sketches_dof_zero": true,
+      "feature_count": 2,
+      "parameter_count": 3,
+      "bbox_min_mm": [
+        -30.0,
+        -10.0,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        30.0,
+        10.0,
+        5.0
+      ],
+      "extents_mm": [
+        60.0,
+        20.0,
+        5.0
+      ],
+      "volume_mm3": 5775.241,
+      "area_mm2": 3348.183,
+      "faces": 15,
+      "edges": 39,
+      "closed": true,
+      "print_face": "F2:cap:low:ca2c103e7d868f12906012ae6cf53317a8d730083301df7854c2463555299063"
+    }
+  ],
+  "renders": [
+    "01_isometric.png",
+    "02_front.png",
+    "03_rear.png",
+    "04_left.png",
+    "05_right.png",
+    "06_top.png",
+    "07_exploded.png",
+    "08_internal_components.png"
+  ]
+}

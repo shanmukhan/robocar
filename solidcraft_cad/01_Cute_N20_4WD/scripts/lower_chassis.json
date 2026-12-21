@@ -1,0 +1,1136 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHASSIS_L",
+        "expression": "150 mm",
+        "comment": "Preserved lower chassis length (140..180 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHASSIS_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHASSIS_W",
+        "expression": "105 mm",
+        "comment": "Preserved lower chassis width (98..130 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHASSIS_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CHASSIS_T",
+        "expression": "4 mm",
+        "comment": "Lower chassis structural plate thickness (3.5..6 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "CHASSIS_T",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WHEELBASE",
+        "expression": "104 mm",
+        "comment": "Front-to-rear axle wheelbase (90..130 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "WHEELBASE",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CORNER_R",
+        "expression": "6 mm",
+        "comment": "Rounded protective outer corner radius (4..10 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_CB_D",
+        "expression": "6.4 mm",
+        "comment": "Underside flush M3 head/insert recess diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_CB_H",
+        "expression": "1.6 mm",
+        "comment": "Underside flush M3 recess depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOTOR_BOLT_DX",
+        "expression": "11.2 mm",
+        "comment": "Motor bracket M3 bolt half-pitch along X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MOTOR_BOLT_Y",
+        "expression": "39.5 mm",
+        "comment": "Motor bracket M3 bolt Y offset from centerline"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_X",
+        "expression": "32.5 mm",
+        "comment": "Main inter-deck standoff X offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "STAND_Y",
+        "expression": "43.5 mm",
+        "comment": "Main inter-deck standoff Y offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_GUIDE_Y0",
+        "expression": "20.3 mm",
+        "comment": "Battery drawer guide rail inner Y face"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_GUIDE_W",
+        "expression": "1.8 mm",
+        "comment": "Battery drawer guide rail width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_GUIDE_H",
+        "expression": "2.5 mm",
+        "comment": "Battery drawer guide rail height"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Slate",
+        "density_g_cm3": 1.27,
+        "color": "#1e293b",
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LowerChassisProfileSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-CHASSIS_L/2",
+          "-CHASSIS_W/2"
+        ],
+        "p1": [
+          "CHASSIS_L/2",
+          "CHASSIS_W/2"
+        ],
+        "radius": "CORNER_R"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (14 mm)/2)",
+          "ZERO + ((0 mm) - (16 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (14 mm)/2)",
+          "ZERO + ((0 mm) + (16 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((16 mm) - (14 mm)/2)",
+          "ZERO + ((0 mm) - (16 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((16 mm) + (14 mm)/2)",
+          "ZERO + ((0 mm) + (16 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (10 mm)/2)",
+          "ZERO + ((-14 mm) - (4.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (10 mm)/2)",
+          "ZERO + ((-14 mm) + (4.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (10 mm)/2)",
+          "ZERO + ((14 mm) - (4.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (10 mm)/2)",
+          "ZERO + ((14 mm) + (4.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((16 mm) - (10 mm)/2)",
+          "ZERO + ((-14 mm) - (4.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((16 mm) + (10 mm)/2)",
+          "ZERO + ((-14 mm) + (4.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((16 mm) - (10 mm)/2)",
+          "ZERO + ((14 mm) - (4.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((16 mm) + (10 mm)/2)",
+          "ZERO + ((14 mm) + (4.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-WHEELBASE/2 + 7 mm) - (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(-WHEELBASE/2 + 7 mm) + (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-WHEELBASE/2 + 7 mm) - (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(-WHEELBASE/2 + 7 mm) + (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-WHEELBASE/2 - 7 mm) - (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(-WHEELBASE/2 - 7 mm) + (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(-WHEELBASE/2 - 7 mm) - (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(-WHEELBASE/2 - 7 mm) + (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(WHEELBASE/2 - 7 mm) - (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(WHEELBASE/2 - 7 mm) + (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(WHEELBASE/2 - 7 mm) - (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(WHEELBASE/2 - 7 mm) + (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(WHEELBASE/2 + 7 mm) - (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(WHEELBASE/2 + 7 mm) + (4.5 mm)/2",
+          "ZERO + (((-1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "(WHEELBASE/2 + 7 mm) - (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) - (1.6 mm)/2)"
+        ],
+        "p1": [
+          "(WHEELBASE/2 + 7 mm) + (4.5 mm)/2",
+          "ZERO + (((1)*23.1 mm) + (1.6 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LowerChassisPlateExt",
+        "distance": "CHASSIS_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "LowerChassis"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BatteryGuideRailsSk",
+        "plane": "XY",
+        "offset": "CHASSIS_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-36 mm)",
+          "(-1)*RAIL_GUIDE_Y0"
+        ],
+        "p1": [
+          "ZERO + (58 mm)",
+          "(-1)*(RAIL_GUIDE_Y0 + RAIL_GUIDE_W)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-36 mm)",
+          "(1)*RAIL_GUIDE_Y0"
+        ],
+        "p1": [
+          "ZERO + (58 mm)",
+          "(1)*(RAIL_GUIDE_Y0 + RAIL_GUIDE_W)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (-38.5 mm)",
+          "ZERO + (-14 mm)"
+        ],
+        "p1": [
+          "ZERO + (-36.3 mm)",
+          "ZERO + (14 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BatteryGuideRailsExt",
+        "distance": "RAIL_GUIDE_H",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LowerChassisHolesSk",
+        "plane": "XY",
+        "offset": "CHASSIS_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((-1)*47.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*21 mm)",
+          "ZERO + ((-1)*33.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*71 mm)",
+          "ZERO + ((-1)*34 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*69 mm)",
+          "ZERO + ((-1)*17.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((1)*47.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*21 mm)",
+          "ZERO + ((1)*33.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*71 mm)",
+          "ZERO + ((1)*34 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*69 mm)",
+          "ZERO + ((1)*17.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((-1)*47.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*21 mm)",
+          "ZERO + ((-1)*33.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*71 mm)",
+          "ZERO + ((-1)*34 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*69 mm)",
+          "ZERO + ((-1)*17.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((1)*47.8 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*21 mm)",
+          "ZERO + ((1)*33.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*71 mm)",
+          "ZERO + ((1)*34 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*69 mm)",
+          "ZERO + ((1)*17.5 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (64 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (64 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LowerChassisHolesCut",
+        "distance": "CHASSIS_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LowerChassisUnderRecessSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((-1)*47.8 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*21 mm)",
+          "ZERO + ((-1)*33.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*71 mm)",
+          "ZERO + ((-1)*34 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*69 mm)",
+          "ZERO + ((-1)*17.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*15 mm)",
+          "ZERO + ((1)*47.8 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*21 mm)",
+          "ZERO + ((1)*33.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*71 mm)",
+          "ZERO + ((1)*34 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((-1)*69 mm)",
+          "ZERO + ((1)*17.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(-1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(-1)*STAND_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((-1)*47.8 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*21 mm)",
+          "ZERO + ((-1)*33.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*71 mm)",
+          "ZERO + ((-1)*34 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*69 mm)",
+          "ZERO + ((-1)*17.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (-MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*(WHEELBASE/2) + (MOTOR_BOLT_DX)",
+          "(1)*MOTOR_BOLT_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*STAND_X",
+          "(1)*STAND_Y"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*15 mm)",
+          "ZERO + ((1)*47.8 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*21 mm)",
+          "ZERO + ((1)*33.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*71 mm)",
+          "ZERO + ((1)*34 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + ((1)*69 mm)",
+          "ZERO + ((1)*17.5 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (64 mm)",
+          "ZERO + (-12 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (64 mm)",
+          "ZERO + (12 mm)"
+        ],
+        "diameter": "M3_CB_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LowerChassisUnderRecessCut",
+        "distance": "M3_CB_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "LowerChassis"
+        ],
+        "material": "PETG_Slate"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "LowerChassis",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-01",
+          "description": "Semi-Open Modular 4WD Lower Chassis Plate (150x105x4 mm + Battery Drawer Guides)"
+        }
+      }
+    }
+  ]
+}

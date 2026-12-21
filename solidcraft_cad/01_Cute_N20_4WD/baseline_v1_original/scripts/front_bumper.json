@@ -1,0 +1,245 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BUMP_W",
+        "expression": "110 mm",
+        "comment": "Front bumper span along Y"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BUMP_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BUMP_T",
+        "expression": "4 mm",
+        "comment": "Bumper wall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BUMP_H",
+        "expression": "16 mm",
+        "comment": "Bumper wall height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BUMP_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_L",
+        "expression": "28 mm",
+        "comment": "Central mounting tongue length"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_W",
+        "expression": "12 mm",
+        "comment": "Central mounting tongue width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FOOT_T",
+        "expression": "3 mm",
+        "comment": "Central mounting tongue thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 mounting hole diameter"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "TPU_95A",
+        "density_g_cm3": 1.21,
+        "color": "#eab308",
+        "pbr": {
+          "metallic": 0.05,
+          "roughness": 0.55,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BumperWallSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-2 mm)",
+          "-BUMP_W/2"
+        ],
+        "p1": [
+          "ZERO + (2 mm)",
+          "BUMP_W/2"
+        ],
+        "radius": "ZERO + (1.95 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BumperWallExt",
+        "distance": "BUMP_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "FrontBumper"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BumperFootSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (0 mm)",
+          "-FOOT_W/2"
+        ],
+        "p1": [
+          "FOOT_L",
+          "FOOT_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BumperFootExt",
+        "distance": "FOOT_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "BumperHolesSk",
+        "plane": "XY",
+        "offset": "FOOT_T"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (16 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (24 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "BumperHolesCut",
+        "distance": "FOOT_T + 1 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "FrontBumper"
+        ],
+        "material": "TPU_95A"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "FrontBumper",
+        "point": [
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-12",
+          "description": "Cute N20 Front Impact Bumper"
+        }
+      }
+    }
+  ]
+}

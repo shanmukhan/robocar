@@ -1,0 +1,405 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COVER_L",
+        "expression": "114 mm",
+        "comment": "Removable upper protective cover length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "COVER_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COVER_W",
+        "expression": "92 mm",
+        "comment": "Removable upper protective cover width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "COVER_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "COVER_T",
+        "expression": "3 mm",
+        "comment": "Upper protective cover thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "UP_STAND_X",
+        "expression": "52 mm",
+        "comment": "Cover corner pillar X offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "UP_STAND_Y",
+        "expression": "41 mm",
+        "comment": "Cover corner pillar Y offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LIDAR_CX",
+        "expression": "6 mm",
+        "comment": "LiDAR mount center X offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LIDAR_SPAN",
+        "expression": "40 mm",
+        "comment": "LiDAR riser square mounting pitch (40x40 mm)"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "LIDAR_SPAN",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LIDAR_PORT_D",
+        "expression": "18 mm",
+        "comment": "Central LiDAR cable conduit bore"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_SlateLight",
+        "density_g_cm3": 1.27,
+        "color": "#475569",
+        "pbr": {
+          "metallic": 0.12,
+          "roughness": 0.34,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "UpperCoverSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-COVER_L/2",
+          "-COVER_W/2"
+        ],
+        "p1": [
+          "COVER_L/2",
+          "COVER_W/2"
+        ],
+        "radius": "ZERO + (5 mm)"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "LIDAR_CX",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "LIDAR_PORT_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (36 mm)",
+          "ZERO + (-26.5 mm)"
+        ],
+        "p1": [
+          "ZERO + (53 mm)",
+          "ZERO + (-10.5 mm)"
+        ],
+        "radius": "ZERO + (2.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (22 mm)/2)",
+          "ZERO + (((-1)*28 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (22 mm)/2)",
+          "ZERO + (((-1)*28 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (22 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (22 mm)/2)",
+          "ZERO + (((-1)*33.5 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (22 mm)/2)",
+          "ZERO + (((1)*28 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (22 mm)/2)",
+          "ZERO + (((1)*28 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-16 mm) - (22 mm)/2)",
+          "ZERO + (((1)*33.5 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((-16 mm) + (22 mm)/2)",
+          "ZERO + (((1)*33.5 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((28 mm) - (20 mm)/2)",
+          "ZERO + ((28 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((28 mm) + (20 mm)/2)",
+          "ZERO + ((28 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((28 mm) - (20 mm)/2)",
+          "ZERO + ((33.5 mm) - (3.2 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + ((28 mm) + (20 mm)/2)",
+          "ZERO + ((33.5 mm) + (3.2 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*UP_STAND_X",
+          "(-1)*UP_STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "LIDAR_CX + (-1)*(LIDAR_SPAN/2)",
+          "(-1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*UP_STAND_X",
+          "(1)*UP_STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "LIDAR_CX + (-1)*(LIDAR_SPAN/2)",
+          "(1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*UP_STAND_X",
+          "(-1)*UP_STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "LIDAR_CX + (1)*(LIDAR_SPAN/2)",
+          "(-1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*UP_STAND_X",
+          "(1)*UP_STAND_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "LIDAR_CX + (1)*(LIDAR_SPAN/2)",
+          "(1)*(LIDAR_SPAN/2)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "UpperCoverExt",
+        "distance": "COVER_T",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "UpperCover"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CoverCamBaySk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-COVER_L/2 - 1 mm",
+          "ZERO + (-25 mm)"
+        ],
+        "p1": [
+          "ZERO + (-44 mm)",
+          "ZERO + (25 mm)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CoverCamBayCut",
+        "distance": "COVER_T + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "UpperCover"
+        ],
+        "material": "PETG_SlateLight"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "UpperCover",
+        "point": [
+          25,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-13",
+          "description": "Removable Semi-Open Ventilated Upper Electronics Cover with Button Access"
+        }
+      }
+    }
+  ]
+}

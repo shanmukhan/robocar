@@ -1,0 +1,280 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RAIL_L",
+        "expression": "45 mm",
+        "comment": "Side rail rock-slider length between front & rear tyres"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RAIL_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GUARD_OUT",
+        "expression": "5.5 mm",
+        "comment": "Outboard protective projection past chassis edge"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "GUARD_OUT",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LIP_IN",
+        "expression": "7.5 mm",
+        "comment": "Inboard top mounting flange overlap onto lower chassis"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "GUARD_H",
+        "expression": "18 mm",
+        "comment": "Side rail vertical armor height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "GUARD_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_X",
+        "expression": "15 mm",
+        "comment": "M3 chassis bolt X offset"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BOLT_Y",
+        "expression": "-4.7 mm",
+        "comment": "M3 chassis bolt local Y coordinate (world +-47.8 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "TPU_Amber",
+        "density_g_cm3": 1.21,
+        "color": "#d97706",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideRailBeamSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-RAIL_L/2",
+          "ZERO + (0 mm)"
+        ],
+        "p1": [
+          "RAIL_L/2",
+          "GUARD_OUT"
+        ],
+        "radius": "ZERO + (2.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideRailBeamExt",
+        "distance": "GUARD_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "SideRailGuard"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideRailLipSk",
+        "plane": "XY",
+        "offset": "4 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-RAIL_L/2",
+          "-LIP_IN"
+        ],
+        "p1": [
+          "RAIL_L/2",
+          "ZERO + (3 mm)"
+        ],
+        "radius": "ZERO + (2.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideRailLipExt",
+        "distance": "3.2 mm",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SideRailHolesSk",
+        "plane": "XY",
+        "offset": "8 mm"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*BOLT_X",
+          "BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*6 mm) - (4.5 mm)/2)",
+          "ZERO + ((-3 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((-1)*6 mm) + (4.5 mm)/2)",
+          "ZERO + ((-3 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*BOLT_X",
+          "BOLT_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*6 mm) - (4.5 mm)/2)",
+          "ZERO + ((-3 mm) - (1.8 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((1)*6 mm) + (4.5 mm)/2)",
+          "ZERO + ((-3 mm) + (1.8 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SideRailHolesCut",
+        "distance": "5 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "SideRailGuard"
+        ],
+        "material": "TPU_Amber"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "SideRailGuard",
+        "point": [
+          0,
+          5.5,
+          9
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-21",
+          "description": "Protective Side Rail & Lower Cable Guard (Qty 2 \u2014 Left & Right)"
+        }
+      }
+    }
+  ]
+}

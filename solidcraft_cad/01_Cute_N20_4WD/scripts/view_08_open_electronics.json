@@ -1,0 +1,22 @@
+{
+  "commands": [
+    {
+      "command": "browser.visibility",
+      "params": {
+        "items": [
+          "UpperStandoff",
+          "UpperStandoff (upper_standoff:2)",
+          "UpperStandoff (upper_standoff:3)",
+          "UpperStandoff (upper_standoff:4)",
+          "UpperCover",
+          "LidarRiser",
+          "LidarRiser (lidar_riser:2)",
+          "LidarRiser (lidar_riser:3)",
+          "LidarRiser (lidar_riser:4)",
+          "LidarExpansionPlate"
+        ],
+        "visible": false
+      }
+    }
+  ]
+}

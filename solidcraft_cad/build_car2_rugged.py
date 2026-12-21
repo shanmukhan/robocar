@@ -19,7 +19,7 @@ from sc_builder import (
     snapshot_cli,
 )
 
-OUT_ROOT = Path("/home/kesava/Repo/robocar/solidcraft_cad/02_Rugged_37D_Future_Proof")
+OUT_ROOT = Path(__file__).resolve().parent / "02_Rugged_37D_Future_Proof"
 
 
 def make_side_rail() -> tuple[PartScript, tuple]:

@@ -1,0 +1,130 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RISER_D",
+        "expression": "8 mm",
+        "comment": "LiDAR riser outer diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RISER_H",
+        "expression": "10 mm",
+        "comment": "LiDAR platform elevation above upper cover"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RISER_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 through-bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG_Amber",
+        "density_g_cm3": 1.27,
+        "color": "#d97706",
+        "pbr": {
+          "metallic": 0.18,
+          "roughness": 0.36,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "LidarRiserSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "RISER_D"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "ZERO + (0 mm)",
+          "ZERO + (0 mm)"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "LidarRiserExt",
+        "distance": "RISER_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "LidarRiser"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "LidarRiser"
+        ],
+        "material": "PETG_Amber"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "LidarRiser",
+        "point": [
+          2.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-17",
+          "description": "10 mm Modular LiDAR Expansion Riser Spacer (Qty 4)"
+        }
+      }
+    }
+  ]
+}

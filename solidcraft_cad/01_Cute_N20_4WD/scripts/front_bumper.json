@@ -12,8 +12,8 @@
       "command": "parameters.add",
       "params": {
         "name": "BUMP_W",
-        "expression": "110 mm",
-        "comment": "Front bumper span along Y"
+        "expression": "106 mm",
+        "comment": "Front bumper overall width (protects chassis, clears tyres)"
       }
     },
     {
@@ -26,17 +26,24 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "BUMP_T",
-        "expression": "4 mm",
-        "comment": "Bumper wall thickness"
+        "name": "BUMP_D",
+        "expression": "12 mm",
+        "comment": "Bumper energy-absorbing depth along X"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BUMP_D",
+        "favorite": true
       }
     },
     {
       "command": "parameters.add",
       "params": {
         "name": "BUMP_H",
-        "expression": "16 mm",
-        "comment": "Bumper wall height"
+        "expression": "18 mm",
+        "comment": "Outer corner bumper height"
       }
     },
     {
@@ -49,25 +56,17 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "FOOT_L",
-        "expression": "28 mm",
-        "comment": "Central mounting tongue length"
+        "name": "SADDLE_H",
+        "expression": "7.5 mm",
+        "comment": "Lowered central acoustic clear saddle height below ultrasonic cones"
       }
     },
     {
       "command": "parameters.add",
       "params": {
-        "name": "FOOT_W",
-        "expression": "12 mm",
-        "comment": "Central mounting tongue width"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "FOOT_T",
-        "expression": "3 mm",
-        "comment": "Central mounting tongue thickness"
+        "name": "BOLT_Y",
+        "expression": "34 mm",
+        "comment": "Chassis mounting tab M3 bolt Y offset"
       }
     },
     {
@@ -75,18 +74,18 @@
       "params": {
         "name": "M3_D",
         "expression": "3.4 mm",
-        "comment": "M3 mounting hole diameter"
+        "comment": "M3 clearance bore"
       }
     },
     {
       "command": "material.create",
       "params": {
-        "name": "TPU_95A",
+        "name": "TPU_Amber",
         "density_g_cm3": 1.21,
         "color": "#eab308",
         "pbr": {
-          "metallic": 0.05,
-          "roughness": 0.55,
+          "metallic": 0.06,
+          "roughness": 0.52,
           "dielectric_ior": 1.5
         }
       }
@@ -94,7 +93,7 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "BumperWallSk",
+        "name": "FrontBumpBeamSk",
         "plane": "XY"
       }
     },
@@ -102,14 +101,14 @@
       "command": "sketch.rectangle.rounded",
       "params": {
         "p0": [
-          "ZERO + (-2 mm)",
+          "-BUMP_D",
           "-BUMP_W/2"
         ],
         "p1": [
-          "ZERO + (2 mm)",
+          "ZERO + (0 mm)",
           "BUMP_W/2"
         ],
-        "radius": "ZERO + (1.95 mm)"
+        "radius": "ZERO + (4 mm)"
       }
     },
     {
@@ -123,7 +122,7 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "BumperWallExt",
+        "name": "FrontBumpBeamExt",
         "distance": "BUMP_H",
         "operation": "new",
         "direction": "positive",
@@ -133,20 +132,21 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "BumperFootSk",
-        "plane": "XY"
+        "name": "FrontBumpSaddleSk",
+        "plane": "XY",
+        "offset": "SADDLE_H"
       }
     },
     {
       "command": "sketch.rectangle.two_point",
       "params": {
         "p0": [
-          "ZERO + (0 mm)",
-          "-FOOT_W/2"
+          "-BUMP_D - 1 mm",
+          "ZERO + (-27.5 mm)"
         ],
         "p1": [
-          "FOOT_L",
-          "FOOT_W/2"
+          "ZERO + (1 mm)",
+          "ZERO + (27.5 mm)"
         ]
       }
     },
@@ -161,8 +161,61 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "BumperFootExt",
-        "distance": "FOOT_T",
+        "name": "FrontBumpSaddleCut",
+        "distance": "BUMP_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontBumpTabsSk",
+        "plane": "XY",
+        "offset": "4 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-3 mm)",
+          "ZERO + ((-1)*28.5 mm)"
+        ],
+        "p1": [
+          "ZERO + (7.5 mm)",
+          "ZERO + ((-1)*39.5 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + (-3 mm)",
+          "ZERO + ((1)*28.5 mm)"
+        ],
+        "p1": [
+          "ZERO + (7.5 mm)",
+          "ZERO + ((1)*39.5 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontBumpTabsExt",
+        "distance": "3.5 mm",
         "operation": "join",
         "direction": "positive"
       }
@@ -170,17 +223,17 @@
     {
       "command": "sketch.create",
       "params": {
-        "name": "BumperHolesSk",
+        "name": "FrontBumpHolesSk",
         "plane": "XY",
-        "offset": "FOOT_T"
+        "offset": "8 mm"
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "ZERO + (16 mm)",
-          "ZERO + (0 mm)"
+          "ZERO + (4 mm)",
+          "(-1)*BOLT_Y"
         ],
         "diameter": "M3_D"
       }
@@ -189,8 +242,8 @@
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "ZERO + (24 mm)",
-          "ZERO + (0 mm)"
+          "ZERO + (4 mm)",
+          "(1)*BOLT_Y"
         ],
         "diameter": "M3_D"
       }
@@ -206,8 +259,61 @@
     {
       "command": "solid.extrude",
       "params": {
-        "name": "BumperHolesCut",
-        "distance": "FOOT_T + 1 mm",
+        "name": "FrontBumpHolesCut",
+        "distance": "5 mm",
+        "operation": "cut",
+        "direction": "negative"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FrontBumpCrushSk",
+        "plane": "YZ",
+        "offset": "0.5 mm"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*31 mm)",
+          "ZERO + (9.5 mm)"
+        ],
+        "p1": [
+          "ZERO + ((-1)*48 mm)",
+          "ZERO + (15 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*31 mm)",
+          "ZERO + (9.5 mm)"
+        ],
+        "p1": [
+          "ZERO + ((1)*48 mm)",
+          "ZERO + (15 mm)"
+        ],
+        "radius": "ZERO + (1.5 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FrontBumpCrushCut",
+        "distance": "9 mm",
         "operation": "cut",
         "direction": "negative"
       }
@@ -218,7 +324,7 @@
         "bodies": [
           "FrontBumper"
         ],
-        "material": "TPU_95A"
+        "material": "TPU_Amber"
       }
     },
     {
@@ -226,9 +332,9 @@
       "params": {
         "body": "FrontBumper",
         "point": [
-          10,
+          -12,
           0,
-          0
+          3.5
         ]
       }
     },
@@ -236,8 +342,8 @@
       "command": "document.metadata.set",
       "params": {
         "values": {
-          "part_number": "C1-12",
-          "description": "Cute N20 Front Impact Bumper"
+          "part_number": "R3-19",
+          "description": "Energy-Absorbing Front Impact Bumper with Ultrasonic Acoustic Saddle"
         }
       }
     }

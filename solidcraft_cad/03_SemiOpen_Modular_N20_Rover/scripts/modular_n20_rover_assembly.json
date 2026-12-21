@@ -1,0 +1,1349 @@
+{
+  "commands": [
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lower_chassis.scprt",
+        "name": "lower_chassis"
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_bracket.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_bracket.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_ref.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          -52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/n20_motor_ref.scprt",
+        "reuse": true,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          52.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          4.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_hub.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          -52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_hub.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_tyre.scprt",
+        "reuse": false,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          -52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          0.0,
+          0.0,
+          52.0,
+          0.0,
+          0.0,
+          -1.0,
+          -55.5,
+          0.0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          -52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/wheel_tyre.scprt",
+        "reuse": true,
+        "matrix": [
+          1,
+          0,
+          0,
+          52.0,
+          0,
+          0.0,
+          1.0,
+          55.5,
+          0,
+          -1.0,
+          0.0,
+          13.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/battery_tray.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/battery_pack_ref.scprt",
+        "translate": [
+          4.0,
+          0.0,
+          6.6
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/bms_mount_plate.scprt",
+        "translate": [
+          0.0,
+          33.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/deck_standoff.scprt",
+        "reuse": false,
+        "translate": [
+          -32.5,
+          -43.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          -32.5,
+          43.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          32.5,
+          -43.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/deck_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          32.5,
+          43.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/electronics_deck.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          40.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/esp32_c3_mount.scprt",
+        "translate": [
+          33.0,
+          -18.5,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/upper_standoff.scprt",
+        "reuse": false,
+        "translate": [
+          -52.0,
+          -41.0,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/upper_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          -52.0,
+          41.0,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/upper_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          52.0,
+          -41.0,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/upper_standoff.scprt",
+        "reuse": true,
+        "translate": [
+          52.0,
+          41.0,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/upper_cover.scprt",
+        "translate": [
+          0.0,
+          0.0,
+          65.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/camera_tilt_base.scprt",
+        "translate": [
+          -48.0,
+          0.0,
+          43.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/camera_tilt_cradle.scprt",
+        "translate": [
+          -57.0,
+          0.0,
+          55.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/ultrasonic_bracket.scprt",
+        "translate": [
+          -69.0,
+          0.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lidar_riser.scprt",
+        "reuse": false,
+        "translate": [
+          -14.0,
+          -20.0,
+          68.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lidar_riser.scprt",
+        "reuse": true,
+        "translate": [
+          -14.0,
+          20.0,
+          68.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lidar_riser.scprt",
+        "reuse": true,
+        "translate": [
+          26.0,
+          -20.0,
+          68.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lidar_riser.scprt",
+        "reuse": true,
+        "translate": [
+          26.0,
+          20.0,
+          68.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/lidar_expansion_plate.scprt",
+        "translate": [
+          6.0,
+          0.0,
+          78.5
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/front_bumper.scprt",
+        "translate": [
+          -75.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/rear_bumper.scprt",
+        "translate": [
+          75.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/side_rail_guard.scprt",
+        "reuse": false,
+        "matrix": [
+          1.0,
+          -0.0,
+          0,
+          0.0,
+          0.0,
+          1.0,
+          0,
+          52.5,
+          0,
+          0,
+          1,
+          0.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "component.insert_design",
+      "params": {
+        "path": "/Users/shanmukhan/Developer/repo/robocar/solidcraft_cad/03_SemiOpen_Modular_N20_Rover/parts/side_rail_guard.scprt",
+        "reuse": true,
+        "matrix": [
+          -1.0,
+          -0.0,
+          0,
+          0.0,
+          0.0,
+          -1.0,
+          0,
+          -52.5,
+          0,
+          0,
+          1,
+          0.0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "command": "occurrence.ground",
+      "params": {
+        "occurrence": "lower_chassis:1",
+        "grounded": true
+      }
+    },
+    {
+      "command": "joint.rigid_group",
+      "params": {
+        "occurrences": [
+          "lower_chassis:1",
+          "n20_motor_bracket:1",
+          "n20_motor_bracket:2",
+          "n20_motor_bracket:3",
+          "n20_motor_bracket:4",
+          "n20_motor_ref:1",
+          "n20_motor_ref:2",
+          "n20_motor_ref:3",
+          "n20_motor_ref:4",
+          "bms_mount_plate:1",
+          "deck_standoff:1",
+          "deck_standoff:2",
+          "deck_standoff:3",
+          "deck_standoff:4",
+          "electronics_deck:1",
+          "esp32_c3_mount:1",
+          "upper_standoff:1",
+          "upper_standoff:2",
+          "upper_standoff:3",
+          "upper_standoff:4",
+          "upper_cover:1",
+          "camera_tilt_base:1",
+          "ultrasonic_bracket:1",
+          "lidar_riser:1",
+          "lidar_riser:2",
+          "lidar_riser:3",
+          "lidar_riser:4",
+          "lidar_expansion_plate:1",
+          "front_bumper:1",
+          "rear_bumper:1",
+          "side_rail_guard:1",
+          "side_rail_guard:2"
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_FL",
+        "a": "n20_motor_ref:1",
+        "b": "wheel_hub:1",
+        "at": {
+          "occurrence": "n20_motor_ref:1",
+          "point": [
+            -52.0,
+            -55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_FL",
+        "a": "wheel_hub:1",
+        "b": "wheel_tyre:1"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_RL",
+        "a": "n20_motor_ref:2",
+        "b": "wheel_hub:2",
+        "at": {
+          "occurrence": "n20_motor_ref:2",
+          "point": [
+            52.0,
+            -55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_RL",
+        "a": "wheel_hub:2",
+        "b": "wheel_tyre:2"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_FR",
+        "a": "n20_motor_ref:3",
+        "b": "wheel_hub:3",
+        "at": {
+          "occurrence": "n20_motor_ref:3",
+          "point": [
+            -52.0,
+            55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_FR",
+        "a": "wheel_hub:3",
+        "b": "wheel_tyre:3"
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Axle_RR",
+        "a": "n20_motor_ref:4",
+        "b": "wheel_hub:4",
+        "at": {
+          "occurrence": "n20_motor_ref:4",
+          "point": [
+            52.0,
+            55.5,
+            13.0
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "WheelBolts_RR",
+        "a": "wheel_hub:4",
+        "b": "wheel_tyre:4"
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle_FL",
+        "b": "Axle_RL",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "joint.motion_link",
+      "params": {
+        "a": "Axle_FR",
+        "b": "Axle_RR",
+        "ratio": 1.0
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "revolute",
+        "name": "Camera_Tilt_Hinge",
+        "a": "camera_tilt_base:1",
+        "b": "camera_tilt_cradle:1",
+        "at": {
+          "occurrence": "camera_tilt_base:1",
+          "point": [
+            -57.0,
+            0.0,
+            55.5
+          ],
+          "z": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "limits": [
+          [
+            -25.0,
+            35.0
+          ]
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "slider",
+        "name": "Battery_Drawer_Slide",
+        "a": "lower_chassis:1",
+        "b": "battery_tray:1",
+        "at": {
+          "occurrence": "lower_chassis:1",
+          "point": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "limits": [
+          [
+            0.0,
+            72.0
+          ]
+        ]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "type": "rigid",
+        "name": "BatteryPack_Strap",
+        "a": "battery_tray:1",
+        "b": "battery_pack_ref:1"
+      }
+    },
+    {
+      "command": "explode.create",
+      "params": {
+        "name": "Exploded Assembly",
+        "moves": [
+          {
+            "occurrence": "lower_chassis:1",
+            "translate": [
+              0,
+              0,
+              -24
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:1",
+            "translate": [
+              -8,
+              -14,
+              -10
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:2",
+            "translate": [
+              8,
+              -14,
+              -10
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:3",
+            "translate": [
+              -8,
+              14,
+              -10
+            ]
+          },
+          {
+            "occurrence": "n20_motor_bracket:4",
+            "translate": [
+              8,
+              14,
+              -10
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:1",
+            "translate": [
+              -8,
+              -14,
+              4
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:2",
+            "translate": [
+              8,
+              -14,
+              4
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:3",
+            "translate": [
+              -8,
+              14,
+              4
+            ]
+          },
+          {
+            "occurrence": "n20_motor_ref:4",
+            "translate": [
+              8,
+              14,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:1",
+            "translate": [
+              -8,
+              -42,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:2",
+            "translate": [
+              8,
+              -42,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:3",
+            "translate": [
+              -8,
+              42,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_hub:4",
+            "translate": [
+              8,
+              42,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:1",
+            "translate": [
+              -8,
+              -74,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:2",
+            "translate": [
+              8,
+              -74,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:3",
+            "translate": [
+              -8,
+              74,
+              4
+            ]
+          },
+          {
+            "occurrence": "wheel_tyre:4",
+            "translate": [
+              8,
+              74,
+              4
+            ]
+          },
+          {
+            "occurrence": "battery_tray:1",
+            "translate": [
+              76,
+              0,
+              -16
+            ]
+          },
+          {
+            "occurrence": "battery_pack_ref:1",
+            "translate": [
+              76,
+              0,
+              2
+            ]
+          },
+          {
+            "occurrence": "bms_mount_plate:1",
+            "translate": [
+              0,
+              22,
+              -6
+            ]
+          },
+          {
+            "occurrence": "side_rail_guard:1",
+            "translate": [
+              0,
+              36,
+              -22
+            ]
+          },
+          {
+            "occurrence": "side_rail_guard:2",
+            "translate": [
+              0,
+              -36,
+              -22
+            ]
+          },
+          {
+            "occurrence": "front_bumper:1",
+            "translate": [
+              -54,
+              0,
+              -24
+            ]
+          },
+          {
+            "occurrence": "rear_bumper:1",
+            "translate": [
+              42,
+              0,
+              -24
+            ]
+          },
+          {
+            "occurrence": "ultrasonic_bracket:1",
+            "translate": [
+              -32,
+              0,
+              -10
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:1",
+            "translate": [
+              -6,
+              -6,
+              8
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:2",
+            "translate": [
+              -6,
+              6,
+              8
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:3",
+            "translate": [
+              6,
+              -6,
+              8
+            ]
+          },
+          {
+            "occurrence": "deck_standoff:4",
+            "translate": [
+              6,
+              6,
+              8
+            ]
+          },
+          {
+            "occurrence": "electronics_deck:1",
+            "translate": [
+              0,
+              0,
+              32
+            ]
+          },
+          {
+            "occurrence": "esp32_c3_mount:1",
+            "translate": [
+              14,
+              -10,
+              54
+            ]
+          },
+          {
+            "occurrence": "camera_tilt_base:1",
+            "translate": [
+              -14,
+              0,
+              52
+            ]
+          },
+          {
+            "occurrence": "camera_tilt_cradle:1",
+            "translate": [
+              -36,
+              0,
+              56
+            ]
+          },
+          {
+            "occurrence": "upper_standoff:1",
+            "translate": [
+              -6,
+              -6,
+              64
+            ]
+          },
+          {
+            "occurrence": "upper_standoff:2",
+            "translate": [
+              -6,
+              6,
+              64
+            ]
+          },
+          {
+            "occurrence": "upper_standoff:3",
+            "translate": [
+              6,
+              -6,
+              64
+            ]
+          },
+          {
+            "occurrence": "upper_standoff:4",
+            "translate": [
+              6,
+              6,
+              64
+            ]
+          },
+          {
+            "occurrence": "upper_cover:1",
+            "translate": [
+              0,
+              0,
+              86
+            ]
+          },
+          {
+            "occurrence": "lidar_riser:1",
+            "translate": [
+              -4,
+              -4,
+              106
+            ]
+          },
+          {
+            "occurrence": "lidar_riser:2",
+            "translate": [
+              -4,
+              4,
+              106
+            ]
+          },
+          {
+            "occurrence": "lidar_riser:3",
+            "translate": [
+              4,
+              -4,
+              106
+            ]
+          },
+          {
+            "occurrence": "lidar_riser:4",
+            "translate": [
+              4,
+              4,
+              106
+            ]
+          },
+          {
+            "occurrence": "lidar_expansion_plate:1",
+            "translate": [
+              0,
+              0,
+              126
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "R3-ASM-001",
+          "description": "Semi-Open Modular 4WD N20 Robotic Rover \u2014 Complete Constrained SolidCraft Assembly"
+        }
+      }
+    }
+  ]
+}

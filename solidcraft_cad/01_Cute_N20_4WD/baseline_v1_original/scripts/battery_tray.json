@@ -1,0 +1,448 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "ZERO",
+        "expression": "0 mm",
+        "comment": "Origin datum anchor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_L",
+        "expression": "62 mm",
+        "comment": "Clear internal battery cavity length"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_L",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BATT_W",
+        "expression": "32 mm",
+        "comment": "Clear internal battery cavity width"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "BATT_W",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL",
+        "expression": "5 mm",
+        "comment": "Sidewall thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FLOOR_T",
+        "expression": "2.4 mm",
+        "comment": "Solid tray floor thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RIM_H",
+        "expression": "7 mm",
+        "comment": "Overall tray height"
+      }
+    },
+    {
+      "command": "parameters.favorite",
+      "params": {
+        "name": "RIM_H",
+        "favorite": true
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TAB_X",
+        "expression": "40 mm",
+        "comment": "External M3 mounting ear X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "TAB_Y",
+        "expression": "10 mm",
+        "comment": "External M3 mounting ear Y"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_D",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance bore"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PETG",
+        "density_g_cm3": 1.27,
+        "color": "#ea580c",
+        "pbr": {
+          "metallic": 0.08,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TrayOuterSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "-(BATT_L + 2*WALL)/2",
+          "-(BATT_W + 2*WALL)/2"
+        ],
+        "p1": [
+          "(BATT_L + 2*WALL)/2",
+          "(BATT_W + 2*WALL)/2"
+        ],
+        "radius": "ZERO + (4 mm)"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TrayBodyExt",
+        "distance": "RIM_H",
+        "operation": "new",
+        "direction": "positive",
+        "body_name": "BatteryTray"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TrayTabsSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (10 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*32 mm)",
+          "(-1)*TAB_Y - 5 mm"
+        ],
+        "p1": [
+          "(-1)*TAB_X",
+          "(-1)*TAB_Y + 5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (10 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((-1)*32 mm)",
+          "(1)*TAB_Y - 5 mm"
+        ],
+        "p1": [
+          "(-1)*TAB_X",
+          "(1)*TAB_Y + 5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (10 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*32 mm)",
+          "(-1)*TAB_Y - 5 mm"
+        ],
+        "p1": [
+          "(1)*TAB_X",
+          "(-1)*TAB_Y + 5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "ZERO + (10 mm)"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + ((1)*32 mm)",
+          "(1)*TAB_Y - 5 mm"
+        ],
+        "p1": [
+          "(1)*TAB_X",
+          "(1)*TAB_Y + 5 mm"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TrayTabsExt",
+        "distance": "FLOOR_T",
+        "operation": "join",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TrayCavitySk",
+        "plane": "XY",
+        "offset": "FLOOR_T"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "-BATT_L/2",
+          "-BATT_W/2"
+        ],
+        "p1": [
+          "BATT_L/2",
+          "BATT_W/2"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TrayCavityCut",
+        "distance": "RIM_H",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "TrayHolesSk",
+        "plane": "XY"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*20 mm) - (8 mm)/2)",
+          "ZERO + (((-1)*17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((-1)*20 mm) + (8 mm)/2)",
+          "ZERO + (((-1)*17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(-1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((-1)*20 mm) - (8 mm)/2)",
+          "ZERO + (((1)*17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((-1)*20 mm) + (8 mm)/2)",
+          "ZERO + (((1)*17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(-1)*TAB_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*20 mm) - (8 mm)/2)",
+          "ZERO + (((-1)*17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((1)*20 mm) + (8 mm)/2)",
+          "ZERO + (((-1)*17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          "(1)*TAB_X",
+          "(1)*TAB_Y"
+        ],
+        "diameter": "M3_D"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "ZERO + (((1)*20 mm) - (8 mm)/2)",
+          "ZERO + (((1)*17 mm) - (4.4 mm)/2)"
+        ],
+        "p1": [
+          "ZERO + (((1)*20 mm) + (8 mm)/2)",
+          "ZERO + (((1)*17 mm) + (4.4 mm)/2)"
+        ]
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "TrayHolesCut",
+        "distance": "RIM_H + 1 mm",
+        "operation": "cut",
+        "direction": "positive"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "BatteryTray"
+        ],
+        "material": "PETG"
+      }
+    },
+    {
+      "command": "body.print_face",
+      "params": {
+        "body": "BatteryTray",
+        "point": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "command": "document.metadata.set",
+      "params": {
+        "values": {
+          "part_number": "C1-06",
+          "description": "Cute N20 Lower Battery Tray with Solid Floor & External Tabs"
+        }
+      }
+    }
+  ]
+}
